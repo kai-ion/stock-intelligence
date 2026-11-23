@@ -1,13 +1,13 @@
 {
   "date": "2026-11-20",
-  "total_value": 6322.98,
+  "total_value": 6001.09,
   "cash": 0.0,
   "positions_count": 5,
   "positions": {
-    "CHA": 1321.03,
+    "CHA": 1272.57,
     "MGRT": 1282.81,
-    "CRWD": 1277.12,
-    "PANW": 1181.41,
-    "TU": 1260.61
+    "TU": 1294.49,
+    "PDD": 1078.79,
+    "VRDN": 1072.42
   }
 }
