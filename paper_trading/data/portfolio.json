@@ -1,14 +1,6 @@
 {
   "cash": 0.0,
   "positions": {
-    "CHA": {
-      "shares": 96.9209,
-      "entry_price": 13.51,
-      "exit_target": 14.59,
-      "stop_loss": 12.57,
-      "entry_date": "2026-11-13",
-      "cost": 1309.4
-    },
     "MGRT": {
       "shares": 9.5023,
       "entry_price": 130.0,
@@ -16,14 +8,6 @@
       "stop_loss": 118.34,
       "entry_date": "2026-11-17",
       "cost": 1235.29
-    },
-    "TU": {
-      "shares": 116.9393,
-      "entry_price": 10.78,
-      "exit_target": 13.26,
-      "stop_loss": 10.41,
-      "entry_date": "2026-11-20",
-      "cost": 1260.61
     },
     "PDD": {
       "shares": 12.772,
@@ -40,6 +24,22 @@
       "stop_loss": 27.73,
       "entry_date": "2026-11-20",
       "cost": 1107.29
+    },
+    "TENB": {
+      "shares": 25.4472,
+      "entry_price": 45.81,
+      "exit_target": 59.21,
+      "stop_loss": 45.33,
+      "entry_date": "2026-11-24",
+      "cost": 1165.74
+    },
+    "GCT": {
+      "shares": 17.1414,
+      "entry_price": 66.16,
+      "exit_target": 76.18,
+      "stop_loss": 59.544,
+      "entry_date": "2026-11-24",
+      "cost": 1134.07
     }
   },
   "start_date": "2026-06-02",

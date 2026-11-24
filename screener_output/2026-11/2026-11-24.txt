@@ -1,0 +1,434 @@
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CIG.C"}}}
+$CIG.C: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['CIG.C']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: MOG.B"}}}
+$MOG.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MOG.B']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$UHAL.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$LEN.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+2 Failed downloads:
+['UHAL.B', 'LEN.B']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$MKC.V: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MKC.V']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$GEF.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['GEF.B']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$OXY.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$NE.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+2 Failed downloads:
+['OXY.WS', 'NE.WS']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$OXY.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$CIG.C: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$MKC.V: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$UHAL.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$MOG.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$LEN.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$NE.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$GEF.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+8 Failed downloads:
+['OXY.WS', 'CIG.C', 'MKC.V', 'UHAL.B', 'MOG.B', 'LEN.B', 'NE.WS', 'GEF.B']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+=== Stock Screener — 2026-11-24 13:30 ===
+Criteria: Above 50d EMA | Positive weekly gain | Market cap > $1B
+Fetching universe...
+
+  NASDAQ screener: 2627 stocks with market cap > $1B
+  Top 5 by daily gain: NVDA(+31.5%), KYMR(+30.4%), AXTI(+24.4%), IREN(+23.9%), ALAB(+23.2%)
+  S&P 500 loaded: 503 tickers
+Screening 2629 stocks via batched downloads...
+
+  Screened 200/2629 (18 passed, 4 no-data)
+  Screened 400/2629 (54 passed, 6 no-data)
+  Screened 600/2629 (86 passed, 7 no-data)
+  Screened 800/2629 (121 passed, 9 no-data)
+  Screened 1000/2629 (161 passed, 11 no-data)
+  Screened 1200/2629 (181 passed, 11 no-data)
+  Screened 1400/2629 (216 passed, 11 no-data)
+  Screened 1600/2629 (244 passed, 12 no-data)
+  Screened 1800/2629 (262 passed, 12 no-data)
+  Screened 2000/2629 (283 passed, 12 no-data)
+  Screened 2200/2629 (307 passed, 15 no-data)
+  Screened 2400/2629 (341 passed, 19 no-data)
+  Screened 2600/2629 (352 passed, 21 no-data)
+  Screened 2629/2629 (355 passed, 24 no-data)
+
+  Retrying 24 tickers with no data...
+  After retry: 355 passed
+
+  Final: 355 stocks passed all filters
+
+  Enriching 162 of 355 passers with sector/rating (top 150 momentum + top 30 movers)...
+
+================================================================================
+  355 stocks passed all filters
+  Sorted by composite momentum (MACD 35 | ROC 30 | Volume 25 | EMA 10)
+  Rating: 5=Strong Buy → 1=Strong Sell | Vol Ratio: >1 = above avg volume
+================================================================================
+
+    Ticker    Price   Day%  Week%  MCap($B)                  Sector                                  Industry  Above EMA%   RSI  MACD  MACD Hist  ROC20%  Vol Ratio  Momentum  Rating
+1      BIP    45.24   5.68  14.36      20.5               Utilities                   Utilities - Diversified       17.50  80.1  Bull       0.52   23.10       4.28      91.9    4.33
+2    DGICB    34.15  -2.40  19.61       1.3      Financial Services           Insurance - Property & Casualty       39.40  74.2  Bull       0.60   42.70       1.79      89.9     NaN
+3     BILL    61.61   0.28   6.91       5.3              Technology                    Software - Application       19.51  68.4  Bull       0.83   23.39       2.58      89.6    3.05
+4     KRSA    42.50  13.15  30.05       1.9              Healthcare                             Biotechnology       33.01  78.4  Bull       1.03   32.44       1.72      89.3    5.00
+5     CODI    13.46  12.26  16.44       1.0             Industrials                             Conglomerates       17.73  67.9  Bull       0.11   31.19       1.65      87.6    4.29
+6     TGLS    50.56   5.95   9.20       2.2         Basic Materials                        Building Materials       20.91  71.3  Bull       0.33   33.02       1.49      87.5    4.25
+7     PLBL     7.96 -18.28   7.71       2.9       Consumer Cyclical                         Department Stores       25.15  61.2  Bull       0.33   44.73       1.37      86.4     NaN
+8     BRBR    15.22   4.46  44.27       1.8      Consumer Defensive                            Packaged Foods       47.15  80.1  Bull       0.58   59.21       1.16      84.7    3.93
+9     XERS    17.52   3.24   4.91       3.2              Healthcare  Drug Manufacturers - Specialty & Generic       41.49  83.5  Bull       0.17   71.60       1.16      84.7    4.57
+10    INSM   149.09   5.49  21.33      32.7              Healthcare                             Biotechnology       29.38  76.6  Bull       3.67   59.74       1.04      83.7    4.71
+11     ENR    28.97   1.44  19.02       2.0             Industrials              Electrical Equipment & Parts       22.01  77.1  Bull       0.44   29.97       0.97      83.0    3.33
+12     VIA    45.80   0.00   4.78       3.8              Technology                    Software - Application       26.59  72.6  Bull       0.23   28.80       0.94      81.7    4.60
+13     ALH    25.75   6.10  10.00       5.1       Consumer Cyclical        Furnishings, Fixtures & Appliances       12.40  70.4  Bull       0.16   21.75       2.23      81.5    4.62
+14     ACM    80.75   2.67  11.38      10.4             Industrials                Engineering & Construction       19.72  75.5  Bull       1.13   32.99       0.74      81.0    4.46
+15    ALGT    97.35   6.73   3.11       2.7             Industrials                                  Airlines       16.34  63.0  Bull       0.52   41.93       0.90      80.7    4.43
+16     HDB    27.13  -1.06   3.20     139.2      Financial Services                          Banks - Regional       12.23  74.3  Bull       0.20   24.97       1.67      80.0    4.25
+17    AXGN    58.66   5.22   5.92       3.5              Healthcare                           Medical Devices       23.34  71.0  Bull       0.30   54.29       0.52      79.3    4.82
+18    PTRN    20.71  11.89   1.37       3.7       Consumer Cyclical                           Internet Retail        9.58  61.2  Bull       0.11   30.50       1.08      78.8    4.78
+19    AZTA    47.78   6.65   1.19       2.0              Healthcare            Medical Instruments & Supplies       21.82  60.4  Bull       0.37   28.54       0.55      78.1    3.83
+20     WWW    25.79   4.16   1.98       2.1       Consumer Cyclical                    Footwear & Accessories       20.07  67.6  Bull       0.26   27.17       0.69      77.9    4.00
+21    TMDX    92.73   8.77   0.56       3.2              Healthcare                           Medical Devices       12.53  59.7  Bull       0.89   31.29       0.78      77.8    4.15
+22    ULCC     8.58  11.86   7.79       2.0             Industrials                                  Airlines       27.64  65.1  Bull       0.04   74.75       0.84      77.4    2.92
+23   NFEGP   292.00   3.55  22.95       4.8                     N/A                                       N/A       19.91  61.9  Bull       8.62   30.89       0.08      75.6     NaN
+24    VCEL    59.00   2.57   2.64       3.0              Healthcare                             Biotechnology       23.16  73.3  Bull       0.25   37.08       0.75      75.5    4.75
+25    ATEN    32.04   5.53  10.18       2.3              Technology                 Software - Infrastructure       16.37  64.8  Bull       0.62   24.49       0.77      74.1    4.17
+26   SENEB    35.23   0.63   3.46       1.2      Consumer Defensive                            Packaged Foods        3.11  59.8  Bull       0.65   12.20       3.63      73.8     NaN
+27    PRCT    24.52  -0.73   4.16       1.4              Healthcare                           Medical Devices       15.80  64.9  Bull       0.23   23.65       0.83      73.4    3.47
+28     STN    86.67   3.13   3.08       9.6             Industrials                Engineering & Construction       15.61  72.6  Bull       0.72   22.05       1.01      73.3    4.27
+29     WEN     8.54  -0.70   0.83       1.6       Consumer Cyclical                               Restaurants       13.15  67.1  Bull       0.04   37.96       0.58      72.2    3.00
+30      TU    10.50  -5.15   9.72      16.7  Communication Services                          Telecom Services       15.26  65.2  Bull       0.20   20.83       0.94      71.3    3.29
+31     PRG    40.42   2.72   2.41       1.6             Industrials                 Rental & Leasing Services       11.92  63.1  Bull       0.16   37.60       0.63      69.7    4.57
+32    SRRK    50.72   5.38  13.88       6.2              Healthcare                             Biotechnology        9.05  60.7  Bull       0.60   21.60       0.98      69.3    4.67
+33    EROK    21.22   7.72   3.11       2.8                  Energy            Oil & Gas Equipment & Services        1.85  54.9  Bull       0.11    7.88       9.40      68.8    4.00
+34     VIK   100.47   6.86  11.29      44.8       Consumer Cyclical                           Travel Services       13.19  66.3  Bull       0.97   18.65       0.99      68.5    4.78
+35     SLS    13.28  -2.78  77.78       2.7              Healthcare                             Biotechnology       16.72  55.3  Bull       0.70   17.11       0.95      68.4    4.50
+36      WD    40.37   2.10   5.79       1.4      Financial Services                          Mortgage Finance        7.97  63.5  Bull       0.23   20.11       0.83      66.0    4.00
+37    MIRM    98.67   2.64   7.74       6.4              Healthcare                             Biotechnology        7.96  66.5  Bull       0.57   18.49       0.95      65.4    4.67
+38    KYMR   150.37  30.40  19.48      12.8              Healthcare                             Biotechnology       24.62  68.7  Bear      -0.05   30.94       5.64      65.0    4.62
+39     GME    27.30   2.40   6.64      13.8       Consumer Cyclical                          Specialty Retail       10.84  65.3  Bull       0.18   14.23       1.18      64.5    5.00
+40     WWD   349.11   6.91  12.43      20.4             Industrials                       Aerospace & Defense        6.19  60.0  Bull       2.35   14.33       1.44      64.4    4.62
+41     TOP    17.30  10.12   4.41       2.1      Financial Services                           Capital Markets       18.07  60.5  Bull       0.33   13.44       0.80      64.2     NaN
+42     PDD    87.14   4.13  11.56     124.0       Consumer Cyclical                           Internet Retail        7.75  63.5  Bull       0.70   11.53       1.65      64.2    4.26
+43     IBN    35.47   0.00   3.05     127.0      Financial Services                          Banks - Regional       13.26  80.5  Bull       0.12   21.14       1.46      63.9     NaN
+44     TFX   163.78   1.36   4.25       6.5              Healthcare            Medical Instruments & Supplies       14.60  73.6  Bull       0.71   19.99       0.72      63.4    3.67
+45    PENN    18.45   2.22   3.77       2.5       Consumer Cyclical                         Resorts & Casinos        8.57  62.9  Bull       0.07   23.83       1.12      62.7    4.15
+46     CMG    36.25   1.97   0.86      45.9       Consumer Cyclical                               Restaurants        8.02  61.2  Bull       0.12   27.60       0.88      62.5    4.17
+47     CAR   125.13   0.59   1.85       4.4             Industrials                 Rental & Leasing Services        4.96  60.6  Bull       0.43   22.85       1.50      61.8    2.62
+48    VSEC   183.28   7.62   0.75       5.1             Industrials                       Aerospace & Defense        4.40  56.8  Bull       0.74   23.95       0.81      61.1    4.42
+49    BMRN    62.58   3.59   7.92      12.1              Healthcare                             Biotechnology        6.58  65.3  Bull       0.68   12.25       1.27      61.1    4.32
+50   HBANP    15.30   4.94   4.01      30.8      Financial Services                          Banks - Regional        1.15  57.4  Bull       0.07    3.45       3.24      60.9     NaN
+51     TGT   168.19   1.42   4.91      76.4      Consumer Defensive                           Discount Stores        7.22  62.7  Bull       0.86   14.03       0.95      60.5    3.51
+52    JJSF    94.56   0.24   7.14       1.8      Consumer Defensive                            Packaged Foods       10.01  64.0  Bull       0.46   13.90       0.94      60.5    5.00
+53    MGRT   136.05   1.89   4.65       1.9              Technology           Information Technology Services       16.99  72.2  Bull       1.51   13.19       0.39      59.9     NaN
+54     MGM    33.69   4.11   1.38       8.5       Consumer Cyclical                         Resorts & Casinos        1.05  59.1  Bull       0.22   18.04       0.76      59.9    3.70
+55    NTSK    25.82   7.90  18.12      10.5              Technology                 Software - Infrastructure       23.68  63.2  Bull       0.15    2.42       1.42      59.3    4.47
+56     CRI    35.52  -0.03   1.20       1.3       Consumer Cyclical                            Apparel Retail        5.74  57.5  Bull       0.21   11.66       1.17      59.3     NaN
+57    RYTM   112.00  -0.32   4.21       7.8              Healthcare                             Biotechnology        9.05  56.8  Bull       0.39   25.18       0.60      59.1    4.53
+58    BRVE    23.23  13.93  19.19       2.1              Healthcare                             Biotechnology        7.69  61.9  Bull       0.32    6.22       1.66      58.9    5.00
+59     VVV    37.68   3.94  10.01       4.8       Consumer Cyclical                  Auto & Truck Dealerships       13.05  65.7  Bull       0.12   17.97       1.39      58.8    4.31
+60    CRAI   221.55   0.27   5.03       1.4             Industrials                       Consulting Services       15.85  77.6  Bull       1.43    9.90       0.67      58.4    3.50
+61     DPZ   355.25   1.90   2.55      11.7       Consumer Cyclical                               Restaurants        8.95  69.8  Bull       1.69   13.38       0.83      58.1    3.83
+62    CALM    70.20  -2.94   5.50       3.3      Consumer Defensive                             Farm Products        2.90  57.3  Bull       0.76   12.64       1.07      58.0     NaN
+63    SPHR   127.39   6.81   1.51       4.6  Communication Services                             Entertainment        3.59  58.5  Bull       1.17   15.35       0.67      57.7    4.38
+64     RCI    35.47   0.06   2.37      19.2  Communication Services                          Telecom Services        6.14  64.7  Bull       0.21    9.68       1.15      57.3    3.94
+65    UPBD    26.60   4.56   6.74       1.6              Technology                    Software - Application       27.97  70.2  Bull       0.03   56.56       1.02      55.6    4.17
+66    RSKD    10.10   6.77   7.22       1.4              Technology                    Software - Application       20.13  63.4  Bull       0.04    9.54       1.03      55.5    3.67
+67    AAON    80.16   6.58   2.51       6.6             Industrials             Building Products & Equipment        3.47  56.7  Bull       1.41   13.22       0.60      55.0    4.50
+68    JBIO    16.17   5.62   5.45       1.1              Healthcare                             Biotechnology        2.48  57.6  Bull       0.08   11.52       1.09      54.4    5.00
+69    DMRA    23.35   0.56   3.80       1.4              Healthcare                             Biotechnology        1.93  54.7  Bull       0.10    9.83       1.48      54.1    4.90
+70    ECCC    24.95   0.00   0.08       1.5      Financial Services                          Asset Management        2.46  62.1  Bull       0.11    2.00       2.40      53.9     NaN
+71    SAIL    22.01   3.24   4.46      12.6              Technology                 Software - Infrastructure        9.06  57.5  Bull       0.17    1.20       1.53      53.5    4.19
+72    COLM    75.77   1.04   0.58       3.8       Consumer Cyclical                     Apparel Manufacturing       15.21  71.2  Bull       0.11   25.07       1.28      53.5    3.43
+73     PCG    14.08   2.18   2.92      37.8               Utilities            Utilities - Regulated Electric        3.53  63.9  Bull       0.10    9.57       0.80      53.0    3.94
+74    GNRC   204.75   5.97  10.31      12.1             Industrials            Specialty Industrial Machinery        2.89  54.7  Bull       2.00    8.20       0.93      52.4    4.36
+75    RARE    17.42   5.70   9.56       1.8              Healthcare                             Biotechnology        2.00  56.4  Bull       0.11    8.33       0.84      51.4    3.86
+76     MFP    46.67   5.61   7.46       2.1             Industrials            Specialty Industrial Machinery        5.04  57.1  Bull       0.29    7.61       0.72      51.1    4.00
+77    DNTH    91.65   8.40   2.35       5.2              Healthcare                             Biotechnology        4.10  59.7  Bull       0.34   15.53       0.79      50.2    4.94
+78     HRL    23.08  -1.95   1.63      12.7      Consumer Defensive                            Packaged Foods        6.65  63.2  Bull       0.09   10.17       1.01      49.9     NaN
+79    BJRI    60.90   5.91   9.18       1.3       Consumer Cyclical                               Restaurants        2.86  55.6  Bull       0.29    5.16       1.10      49.6    4.11
+80      ZS   229.24  17.67  20.12      37.6              Technology                 Software - Infrastructure       11.06  59.2  Bull       0.62  -11.98       6.07      49.5    4.30
+81    VGNT    44.20   5.89   7.44       3.1       Consumer Cyclical                                Auto Parts        2.40  57.3  Bull       0.33    6.76       0.71      48.9    4.70
+82    UNFI    50.49  -0.10   4.34       3.0      Consumer Defensive                         Food Distribution        6.30  59.1  Bull       0.32    4.64       0.72      48.8    3.64
+83    JCAP    21.24   2.51   2.76       1.2      Financial Services                           Credit Services        4.43  58.0  Bull       0.11    5.46       0.71      48.6    4.40
+84    PLMR   164.44   0.52   2.29       4.3      Financial Services           Insurance - Property & Casualty       13.86  71.4  Bull       0.39   16.79       0.98      48.5    4.38
+85   LBTYB    12.97   0.00   2.53       4.1  Communication Services                          Telecom Services        5.82  63.2  Bull       0.17   10.29       0.00      48.2     NaN
+86    CBRL    74.82   5.75  10.06       1.7       Consumer Cyclical                               Restaurants       17.31  64.4  Bull       0.22    8.69       1.22      48.2    2.89
+87     PBH    49.86   0.46   3.88       2.4              Healthcare  Drug Manufacturers - Specialty & Generic        3.72  56.4  Bull       0.46    3.55       0.85      47.5    4.43
+88    IPAR   136.39  -0.75   1.55       4.4      Consumer Defensive             Household & Personal Products       11.04  67.1  Bull       0.26   18.23       1.27      47.5    3.33
+89    ARMK    56.75   5.40   2.49      15.0             Industrials               Specialty Business Services        2.96  56.7  Bull       0.29    4.34       0.79      47.4    4.50
+90    LUXE    10.86   5.03   1.02       1.5       Consumer Cyclical                              Luxury Goods       10.83  57.1  Bull       0.01   19.34       2.12      47.2    4.00
+91     ZIM    29.94   2.11   2.85       3.6             Industrials                           Marine Shipping        3.39  56.7  Bull       0.14    1.35       1.44      47.0    3.25
+92      CR   215.87   6.80   4.31      12.5             Industrials            Specialty Industrial Machinery        5.16  58.2  Bull       0.55   13.33       1.58      46.9    4.70
+93       S    24.49   6.90  11.57       8.5              Technology                 Software - Infrastructure        6.48  55.4  Bull       0.11   -3.96       1.39      46.8    3.97
+94   VSECU    46.71   5.68   0.45       1.3             Industrials                       Aerospace & Defense        2.50  55.0  Bull       0.09   17.36       1.82      46.8     NaN
+95    ESTA    70.50   1.97   0.97       2.1              Healthcare                           Medical Devices        3.75  57.0  Bull       0.31    7.18       0.74      46.2    4.80
+96    VRDN    31.89   6.44   7.01       3.6              Healthcare                             Biotechnology       25.68  69.9  Bear      -0.01   36.63       0.74      46.1    4.83
+97     TDC    36.63   3.33   4.30       3.3              Technology                 Software - Infrastructure       12.23  67.6  Bull       0.15    5.11       0.82      45.8    3.12
+98    CRCT     8.74   4.67   1.04       1.8              Technology                         Computer Hardware       22.29  66.0  Bear      -0.02   37.85       0.66      45.5     NaN
+99    OKTA   206.28   7.74  15.74      36.1              Technology                 Software - Infrastructure        8.28  56.0  Bull       2.40   -6.24       0.72      45.1    4.34
+100   CHKP   159.25   2.82   7.79      16.3              Technology                 Software - Infrastructure       10.58  68.7  Bull       0.74   -0.24       0.86      45.0    3.63
+101   MSGE    83.15   6.78   4.05       3.9  Communication Services                             Entertainment        4.88  59.7  Bull       0.27    8.45       1.31      44.7     NaN
+102   KNSA    98.69   5.11   4.73       7.8              Healthcare  Drug Manufacturers - Specialty & Generic       14.11  61.9  Bear      -0.35   35.23       0.90      44.6    4.86
+103     MH    12.56   4.23   5.63       2.4      Consumer Defensive             Education & Training Services        0.52  52.9  Bull       0.12  -13.02       1.10      44.5    4.62
+104   LSCC   112.95  14.89   4.42      16.1              Technology                            Semiconductors        0.36  52.2  Bull       0.37   14.82       0.75      44.2    4.57
+105   PSMT   174.85   2.81   6.34       5.4      Consumer Defensive                           Discount Stores        3.44  63.7  Bull       1.09    1.01       0.77      44.1    3.67
+106   GPGI    14.42  11.18   6.76       4.2             Industrials                         Metal Fabrication       10.68  58.8  Bear      -0.01   34.92       1.06      44.1     NaN
+107   KRYS   321.26   4.00   7.84       9.5              Healthcare                             Biotechnology        0.42  54.6  Bull       2.31    2.42       0.77      44.1    4.75
+108   GKOS   249.59   5.17   1.92      14.8              Healthcare                           Medical Devices       21.81  66.4  Bear      -1.41   40.01       0.47      43.9    4.62
+109   LCLN    27.58   3.88   0.84       2.9      Financial Services                           Capital Markets        8.14  58.5  Bull       0.03   17.66       1.72      43.8    3.71
+110    TNC    76.47   3.35   2.63       1.3             Industrials            Specialty Industrial Machinery        7.24  64.8  Bull       0.19   16.57       0.64      43.3    5.00
+111   STOK    28.13   4.92   5.63       1.8              Healthcare                             Biotechnology        4.45  59.9  Bull       0.09   10.49       0.80      42.0    4.86
+112   CVCO   675.02   5.38   5.69       5.2       Consumer Cyclical                  Residential Construction       13.02  64.1  Bear      -0.60   27.00       0.94      41.3    4.80
+113   SUPN    29.53   3.22   2.43       6.1              Healthcare  Drug Manufacturers - Specialty & Generic        5.17  59.7  Bull       0.09   10.12       0.91      40.8    4.75
+114   HAYW    16.36   3.28   0.99       3.4             Industrials              Electrical Equipment & Parts       11.19  60.8  Bear      -0.15   27.61       0.85      40.3    3.60
+115   ADMA    13.50   2.51   0.22       3.0              Healthcare                             Biotechnology       17.56  65.0  Bull       0.01   22.01       0.64      38.8    4.25
+116    PNR    69.94   1.91   2.19      11.2             Industrials            Specialty Industrial Machinery       10.77  66.4  Bear      -0.37   26.66       0.79      38.6    3.94
+117   CBLL    29.29   6.94  10.86       1.1              Healthcare                           Medical Devices       13.55  63.6  Bull       0.03    8.36       1.84      38.6    4.88
+118   KVYO    23.30   4.77   1.79       6.6              Technology                    Software - Application       17.84  66.2  Bull       0.02   12.51       1.15      37.7    4.57
+119    BSP    47.27  15.15  15.35      32.8              Technology                    Software - Application       12.49  60.9  Bull       0.03    1.37       3.06      37.4    4.17
+120    KOD   105.53   8.60   4.77       6.9              Healthcare                             Biotechnology       22.79  59.9  Bear      -1.45   17.78       1.15      37.3    4.57
+121     SG    12.20   0.33   0.74       1.5       Consumer Cyclical                               Restaurants       15.79  57.5  Bear      -0.13   23.48       0.66      36.9    3.64
+122    TBB    18.60   3.91   5.26     133.1                     N/A                                       N/A        1.88  62.6  Bull       0.05    5.50       1.40      36.3     NaN
+123    TNL    80.85   4.47   2.08       4.9       Consumer Cyclical                           Travel Services       12.17  66.7  Bear      -0.11   23.21       0.83      36.2    4.54
+124   PRCH    21.22   6.74   1.43       2.8      Financial Services           Insurance - Property & Casualty       12.59  58.2  Bear      -0.16   22.16       0.89      35.9     NaN
+125    ASR   278.27   2.08   3.47       8.3             Industrials                   Airports & Air Services        7.79  68.8  Bull       0.42   10.38       1.26      35.4    4.00
+126    EIX    62.42   0.29   0.73      24.0               Utilities            Utilities - Regulated Electric        4.39  65.6  Bull       0.15    8.03       1.00      35.2    2.81
+127   SKWD    65.04   0.95   1.45       2.9      Financial Services           Insurance - Property & Casualty        7.64  64.3  Bull       0.15    8.17       0.78      35.1    4.08
+128    PII    67.38   5.73   3.79       3.8       Consumer Cyclical                     Recreational Vehicles       10.55  63.9  Bear      -0.12   22.18       0.81      34.2     NaN
+129   SIBN    24.77   4.38   5.81       1.1              Healthcare                           Medical Devices       14.42  63.3  Bear      -0.13   16.24       1.28      34.1    4.67
+130   AQNB    25.83   2.79   1.89      19.8                     N/A                                       N/A        0.99  58.9  Bull       0.03    1.41       2.90      34.0     NaN
+131    AEO    22.18   3.69   4.33       3.7       Consumer Cyclical                            Apparel Retail       15.02  65.1  Bear      -0.03   17.92       0.95      33.4    3.07
+132   ATMU    54.35   5.02   1.25       4.4       Consumer Cyclical                                Auto Parts       10.80  63.6  Bear      -0.03   22.24       0.66      33.2    4.40
+133   GMAB    53.17   5.08   3.10      33.2              Healthcare                             Biotechnology       17.60  61.8  Bear      -0.82   18.99       0.63      33.1    4.58
+134    RKT    13.89   1.02   1.02      39.4      Financial Services                          Mortgage Finance        6.32  56.7  Bear      -0.10   20.89       1.07      32.9    3.81
+135     HR    19.76   2.07   2.28       6.7             Real Estate              REIT - Healthcare Facilities        6.41  71.3  Bull       0.03   11.28       0.89      32.9    3.62
+136    ADC    71.17   0.37   2.62       9.3             Real Estate                             REIT - Retail        3.15  64.6  Bull       0.16    6.03       1.08      32.1    4.15
+137    JAN    32.34   2.18   0.75      11.0             Real Estate                        REIT - Residential        6.76  62.0  Bull       0.06   13.20       0.34      31.8    4.33
+138    VOR    19.97   4.06   5.27       1.2              Healthcare                             Biotechnology        1.93  54.1  Bull       0.01    8.95       2.03      31.1    4.70
+139    FLS    82.32   7.30   2.13      10.4             Industrials            Specialty Industrial Machinery        6.61  56.8  Bear      -0.44   18.38       1.13      31.1    4.18
+140   BANF   120.96   1.94   1.46       4.1      Financial Services                          Banks - Regional        6.72  73.1  Bull       0.17    8.98       0.96      30.1     NaN
+141    GCT    66.16  14.42   3.13       2.4              Technology                 Software - Infrastructure       14.21  58.8  Bear      -0.13   11.38       1.36      29.8    4.00
+142  POWWP    24.20   1.89   0.75       2.7             Industrials                       Aerospace & Defense        1.06  53.9  Bull       0.01    1.47       3.18      29.7     NaN
+143   AMPH    29.70   5.13   1.82       1.3              Healthcare  Drug Manufacturers - Specialty & Generic       11.59  62.5  Bear      -0.04   16.61       0.88      29.7     NaN
+144   EXPO    89.77   0.68   1.80       4.3             Industrials                Engineering & Construction       14.35  76.9  Bear      -0.10   15.59       0.76      29.1    4.25
+145   PATK    83.41   4.20   2.69       2.7       Consumer Cyclical                     Recreational Vehicles        9.55  62.6  Bear      -0.00   19.15       0.58      28.7    4.25
+146    SKY    94.12   3.08   2.28       5.1       Consumer Cyclical                  Residential Construction        8.08  60.2  Bear      -0.00   18.76       0.70      28.6    4.00
+147    HOG    33.71   3.66   1.48       3.4       Consumer Cyclical                     Recreational Vehicles       12.07  63.3  Bear      -0.20   16.85       0.66      28.4    3.56
+148   DLTR   139.10   0.83   0.29      26.1      Consumer Defensive                           Discount Stores        6.79  55.9  Bear      -0.54   11.35       1.61      28.2    3.47
+149    CHE   559.93   2.07   1.91       7.3              Healthcare                   Medical Care Facilities        6.05  65.4  Bull       0.62    9.31       0.93      27.8    4.20
+150     VZ    46.45  -0.06   0.24     192.6  Communication Services                          Telecom Services        1.54  56.3  Bull       0.08    7.77       0.93      27.7     NaN
+151    ITT   215.75   7.29   3.99      19.2                     N/A                                       N/A        5.65  58.9  Bull       0.09   13.08       1.03      27.4     NaN
+152    WMG    32.76   0.12   1.58      17.2                     N/A                                       N/A        7.97  66.7  Bull       0.02    8.82       1.12      27.1     NaN
+153   SONY    27.85   2.05   3.00     164.0                     N/A                                       N/A        9.36  69.2  Bull       0.03    6.99       1.04      27.0     NaN
+154    SYY    80.30   2.72   2.63      39.6                     N/A                                       N/A        1.41  55.3  Bull       0.20   -2.26       1.04      26.9     NaN
+155   NTST    18.89   1.89   1.78       2.4                     N/A                                       N/A        2.66  60.5  Bull       0.03    8.00       0.79      26.6     NaN
+156    ABG   203.86   2.47   3.38       3.7                     N/A                                       N/A        5.16  58.9  Bear      -0.68   17.87       0.73      26.5     NaN
+157   WYNN    83.34   3.66   1.36       8.5                     N/A                                       N/A        1.85  55.2  Bull       0.08   12.65       0.72      26.4     NaN
+158  NMFCZ    25.09   0.38   0.46       2.7                     N/A                                       N/A        0.69  59.6  Bear      -0.01    0.77       5.01      26.1     NaN
+159     SN   225.37   5.99   0.93      31.7                     N/A                                       N/A       11.75  59.2  Bear      -1.40   13.46       0.81      26.1     NaN
+160   TGTX    63.99   1.03   1.96       9.7                     N/A                                       N/A        9.01  58.6  Bear      -0.02   16.79       0.57      26.1     NaN
+161    BCO   118.52   4.98   1.36       4.9                     N/A                                       N/A        7.77  62.5  Bull       0.15    7.15       0.76      26.0     NaN
+162     DD   151.25   4.00   0.84      20.1                     N/A                                       N/A        6.64  58.9  Bear      -0.79   11.01       1.38      25.8     NaN
+163    APG    45.60   8.39   6.67      19.4             Industrials                Engineering & Construction        9.54  62.8  Bear      -0.02   13.24       0.90      25.5    4.73
+164   MPWR  1333.88  16.80   1.51      65.1              Technology                            Semiconductors        2.83  52.3  Bear      -5.46   14.27       1.17      25.4    4.81
+165    LOW   226.14   2.40   0.54     126.9                     N/A                                       N/A        7.61  61.3  Bear      -1.21   14.09       0.86      25.0     NaN
+166    TAK    22.07   1.38   2.22      69.7                     N/A                                       N/A       10.14  72.3  Bull       0.01    8.03       0.99      24.8     NaN
+167    MAS    85.15   3.09   0.66      16.4                     N/A                                       N/A        9.32  62.7  Bear      -0.43   13.20       0.79      24.5     NaN
+168  BATRK    52.33   2.75   2.31       3.4                     N/A                                       N/A        2.16  55.5  Bull       0.08    6.82       0.72      24.5     NaN
+169   FBIN    48.48   4.37   2.13       5.7                     N/A                                       N/A        9.07  61.6  Bear      -0.23   13.29       0.76      24.2     NaN
+170    YMM     8.89   0.79   3.86       9.2                     N/A                                       N/A        3.53  55.2  Bull       0.01    6.47       1.27      24.0     NaN
+171   AERO    16.35   6.86   0.12       2.4                     N/A                                       N/A        2.93  52.3  Bear      -0.09   16.54       0.72      24.0     NaN
+172   ITRI    99.11   2.03   3.66       4.3                     N/A                                       N/A        5.73  59.6  Bear      -0.19   12.97       0.97      23.9     NaN
+173    CSL   390.99   3.20   0.66      15.1                     N/A                                       N/A        7.78  58.6  Bear      -1.87   13.38       0.80      23.9     NaN
+174  BATRA    57.46   2.70   2.02       3.7                     N/A                                       N/A        2.13  55.7  Bull       0.10    5.80       0.64      23.9     NaN
+175   RDWR    34.04   5.65   9.81       1.4                     N/A                                       N/A        8.94  57.7  Bull       0.05    5.39       0.34      23.6     NaN
+176   ELVN    48.33   3.87   1.49       3.6                     N/A                                       N/A        2.84  55.5  Bear      -0.07   16.49       0.69      23.6     NaN
+177    DRI   232.27   2.89   0.58      26.3                     N/A                                       N/A        6.11  58.9  Bear      -0.32    8.92       1.33      23.1     NaN
+178    BMI   163.10   5.72   2.43       4.7                     N/A                                       N/A       12.19  62.1  Bear      -0.66    4.58       1.48      23.0     NaN
+179    RDY    15.11   1.48   2.79      12.6                     N/A                                       N/A        9.82  71.5  Bear      -0.04    9.89       0.97      22.9     NaN
+180    PVH    95.45   5.89   2.34       4.4                     N/A                                       N/A       10.10  58.7  Bear      -0.32   10.30       0.89      22.8     NaN
+181   LCII   101.61   2.95   2.59       2.5                     N/A                                       N/A        7.59  62.1  Bear      -0.24   15.60       0.39      22.7     NaN
+182     LH   372.56   1.48   0.03      30.3                     N/A                                       N/A        8.41  66.2  Bear      -1.32   12.93       0.67      22.7     NaN
+183   ORLY    93.62   1.05   0.99      75.1                     N/A                                       N/A        4.34  62.8  Bull       0.14    2.82       0.86      22.5     NaN
+184   BBIO    79.12   4.07   2.28      15.4                     N/A                                       N/A        7.54  62.3  Bear      -0.05   16.10       0.24      21.9     NaN
+185   FERG   252.79   5.06   0.20      48.9                     N/A                                       N/A        6.56  57.9  Bear      -0.92   10.54       0.97      21.9     NaN
+186   DNLI    19.86   7.64   9.85       3.2                     N/A                                       N/A        0.61  55.5  Bull       0.01    6.43       1.38      21.8     NaN
+187    BOX    45.55   3.78   3.95       6.3                     N/A                                       N/A       13.86  71.7  Bear      -0.12    5.42       1.14      21.8     NaN
+188   HWKN   151.12   3.02   1.65       3.1                     N/A                                       N/A        6.58  57.9  Bear      -1.04   11.72       0.82      21.8     NaN
+189   CDNA    75.75   8.21   2.75       4.0              Healthcare                    Diagnostics & Research        9.98  52.4  Bear      -1.55    9.62       0.84      21.6    4.38
+190    ZBH   105.98   4.83   4.51      20.1                     N/A                                       N/A        7.33  59.7  Bear      -0.40    8.76       1.08      21.5     NaN
+191    MIR    17.08   6.29   0.23       4.2                     N/A                                       N/A        2.17  50.1  Bear      -0.23   14.48       0.70      21.4     NaN
+192    TLN   364.83   9.58   1.41      15.9               Utilities   Utilities - Independent Power Producers        5.29  53.9  Bear      -1.15    8.01       1.27      21.2    4.50
+193   ADPT    28.99   3.80   4.02       4.7                     N/A                                       N/A        7.41  56.5  Bear      -0.02   10.35       0.86      21.2     NaN
+194   ROIV    39.63   2.52   2.64      28.7                     N/A                                       N/A        5.85  57.2  Bear      -0.06    9.93       0.99      21.1     NaN
+195   CTRI    22.11  12.12   3.37       2.2               Utilities                 Utilities - Regulated Gas        3.91  55.0  Bear      -0.06    9.84       1.07      20.7    3.75
+196   RPRX    69.58   1.65   1.54      39.9                     N/A                                       N/A        8.68  68.0  Bear      -0.22    7.81       1.03      20.7     NaN
+197    TJX   139.25  -0.27   6.22     153.2                     N/A                                       N/A        0.45  52.3  Bull       0.24   -2.75       1.02      20.7     NaN
+198   SONO    17.90   4.80   2.76       2.1                     N/A                                       N/A        5.18  54.8  Bull       0.02    1.76       0.90      20.7     NaN
+199    DIS   120.27   1.94   1.32     205.5                     N/A                                       N/A        6.88  60.8  Bear      -0.09    8.94       0.97      20.5     NaN
+200    WMT   129.58   1.27   0.91    1028.1                     N/A                                       N/A        8.14  67.1  Bear      -0.30    7.72       1.04      20.5     NaN
+201    PRS    19.78   1.49   2.49       7.0                     N/A                                       N/A        0.65  57.0  Bull       0.02    3.34       1.18      20.5     NaN
+202    CPA   144.83   5.21   4.71       6.0                     N/A                                       N/A        5.80  57.3  Bear      -0.30   11.40       0.73      20.4     NaN
+203   PVLA   146.82   2.78   1.54       2.1                     N/A                                       N/A        0.94  49.3  Bear      -2.06   16.31       0.41      20.2     NaN
+204    THO    77.83   3.88   0.70       4.0                     N/A                                       N/A        4.89  55.3  Bear      -0.52   11.78       0.72      20.2     NaN
+205    DGX   263.12   1.87   0.35      29.0                     N/A                                       N/A        6.78  66.3  Bear      -0.16    8.30       1.01      20.1     NaN
+206    GPN    91.47  -0.39   1.84      24.2                     N/A                                       N/A        3.52  52.3  Bear      -0.86   11.74       0.79      20.1     NaN
+207    CCC     7.72   0.78   0.52       4.6                     N/A                                       N/A        4.71  64.5  Bear      -0.03    0.26       2.08      19.9     NaN
+208   APLE    19.53   2.79   0.41       4.6                     N/A                                       N/A        8.88  62.2  Bear      -0.10    7.41       0.96      19.9     NaN
+209   EPRT    28.43   1.54   2.56       6.3                     N/A                                       N/A        3.33  62.4  Bull       0.02    4.64       0.89      19.9     NaN
+210   GILD   170.59   2.50   1.80     211.6                     N/A                                       N/A        7.21  60.5  Bear      -0.70    7.50       1.03      19.7     NaN
+211    YUM   164.44   2.33   1.37      44.1                     N/A                                       N/A        6.89  66.1  Bear      -0.31   10.02       0.73      19.6     NaN
+212    RTO    24.36   1.71   0.70      12.3                     N/A                                       N/A        5.51  65.0  Bear      -0.03    7.74       1.07      19.4     NaN
+213    KHC    25.10  -1.14   0.12      29.7                     N/A                                       N/A        3.03  55.8  Bull       0.02    1.50       1.18      19.1     NaN
+214    AHR    58.56   1.77   0.84      13.6                     N/A                                       N/A        6.31  63.0  Bear      -0.04    9.36       0.78      19.0     NaN
+215  LLYVK   106.33   3.49   0.16       9.8                     N/A                                       N/A        3.14  55.0  Bear      -0.43    6.79       1.27      19.0     NaN
+216    KTB    82.08   3.14   2.15       4.5                     N/A                                       N/A        8.17  57.9  Bear      -0.16    8.51       0.76      18.9     NaN
+217     AN   180.03   2.59   1.10       5.8                     N/A                                       N/A        1.75  54.8  Bear      -0.62   12.38       0.67      18.8     NaN
+218    ALC    75.31   1.35   2.27      37.6                     N/A                                       N/A        6.32  61.2  Bear      -0.12    7.60       0.96      18.7     NaN
+219   SITE   112.29   4.24   1.25       4.8                     N/A                                       N/A        7.63  57.9  Bear      -1.08   10.62       0.51      18.7     NaN
+220    VMC   281.96   4.09   1.70      36.2                     N/A                                       N/A        4.51  56.5  Bear      -1.77    8.03       1.00      18.6     NaN
+221    PRH    20.89   1.51   3.42       7.3                     N/A                                       N/A        1.58  58.1  Bull       0.03    3.15       0.66      18.6     NaN
+222    MCD   276.38   1.15   0.62     195.2                     N/A                                       N/A        5.79  63.8  Bear      -0.77   10.19       0.66      18.6     NaN
+223   OBDC    10.85   2.36   0.18       5.3                     N/A                                       N/A        2.36  56.7  Bear      -0.02    8.83       1.03      18.5     NaN
+224   LNTH   102.34   0.24   0.61       6.7                     N/A                                       N/A        1.37  71.4  Bull       0.11    2.42       0.91      18.3     NaN
+225    GFF   106.56   4.03   6.60       4.8                     N/A                                       N/A        6.72  57.0  Bear      -0.17    9.10       0.67      18.0     NaN
+226    DOO    63.59   2.73   0.11       4.5                     N/A                                       N/A        4.29  55.4  Bear      -0.37    8.81       0.82      17.8     NaN
+227  LLYVA   103.75   3.72   0.52       9.5                     N/A                                       N/A        4.06  56.9  Bear      -0.29    8.07       0.92      17.8     NaN
+228    MMM   184.44   3.62   1.52      95.3                     N/A                                       N/A        5.25  58.3  Bear      -0.92    7.19       0.95      17.7     NaN
+229   AMRX    21.90   3.69   3.16       7.6                     N/A                                       N/A        8.41  60.1  Bull       0.01    4.19       0.72      17.2     NaN
+230    LTH    47.32   2.14   2.25      10.6                     N/A                                       N/A        7.47  59.7  Bear      -0.11    7.89       0.66      17.1     NaN
+231   HLMN     7.99   4.65   0.06       1.6                     N/A                                       N/A        3.36  54.2  Bear      -0.06   10.29       0.52      16.3     NaN
+232   SBRA    20.83   2.16   2.36       5.5                     N/A                                       N/A        4.55  60.6  Bear      -0.00    6.87       0.86      16.3     NaN
+233    DBX    35.37   4.31   3.18       7.9                     N/A                                       N/A        2.19  54.3  Bull       0.04   -6.25       0.82      16.2     NaN
+234   FIZZ    37.59   0.35   0.32       3.5                     N/A                                       N/A        7.95  61.6  Bear      -0.12    4.94       0.87      16.2     NaN
+235  MBINM    25.15   0.36   0.12       1.2                     N/A                                       N/A        0.03  50.6  Bear      -0.01   -0.63       1.89      15.8     NaN
+236    LYV   180.88   3.38   1.80      42.6                     N/A                                       N/A        2.79  56.3  Bear      -0.15    4.81       1.14      15.7     NaN
+237    MWA    24.30   2.88   0.96       3.8                     N/A                                       N/A        4.24  60.8  Bear      -0.04    8.55       0.58      15.5     NaN
+238   GLOB    45.57   9.46   1.79       2.0              Technology           Information Technology Services        8.52  55.3  Bear      -0.72    1.27       1.20      15.5    3.61
+239    CDW   170.06   5.12   2.56      21.2                     N/A                                       N/A        9.01  57.3  Bear      -0.50    4.18       0.81      15.4     NaN
+240    DOC    20.01   4.00   0.86      13.8                     N/A                                       N/A        1.96  56.8  Bear      -0.04    3.88       1.26      15.4     NaN
+241   MGEE    78.90   0.38   0.41       3.0                     N/A                                       N/A        3.71  59.7  Bear      -0.07    7.29       0.75      15.4     NaN
+242   USFD   109.11   1.64   0.85      23.4                     N/A                                       N/A        5.49  59.8  Bear      -0.25    7.65       0.60      15.4     NaN
+243   ICLR   195.45   4.68   2.12      15.0                     N/A                                       N/A        5.33  53.1  Bear      -2.40    6.35       0.73      15.1     NaN
+244    NPK   147.36   4.71   7.66       1.1                     N/A                                       N/A        1.37  53.5  Bull       0.14   -2.91       0.88      14.8     NaN
+245   NXPI   256.03   8.88   0.72      64.5              Technology                            Semiconductors        3.43  53.0  Bear      -2.15    4.15       1.04      14.6    4.16
+246    LPX    75.71   3.78   1.01       5.3                     N/A                                       N/A        5.00  56.1  Bear      -0.39    5.54       0.77      14.5     NaN
+247   BIIB   256.71   2.85   2.01      37.9                     N/A                                       N/A        7.14  60.7  Bear      -0.83    1.76       1.10      14.5     NaN
+248   NATL    48.51   2.04   0.64       3.6                     N/A                                       N/A        3.53  63.6  Bull       0.01    3.23       0.95      14.4     NaN
+249   VEON    81.56   8.31   3.32       5.6  Communication Services                          Telecom Services        7.87  57.1  Bear      -0.20   -3.48       1.25      14.4    5.00
+250    TME     8.97   0.67   1.01      14.1                     N/A                                       N/A        2.21  51.0  Bear      -0.05    5.78       0.89      14.3     NaN
+251   APOS    25.52   1.59   1.27      14.5                     N/A                                       N/A        1.04  57.8  Bull       0.01    1.84       1.03      14.2     NaN
+252  WSBCO    25.40  -0.08   0.40       2.4                     N/A                                       N/A        0.73  56.8  Bull       0.02    0.47       1.10      14.2     NaN
+253    AOS    65.00   2.78   1.72       8.7                     N/A                                       N/A        5.40  58.6  Bear      -0.26    5.62       0.71      14.2     NaN
+254    RPM   105.30   2.69   1.45      13.4                     N/A                                       N/A        2.56  55.5  Bear      -0.20    7.51       0.64      14.1     NaN
+255   DORM   133.82   1.74   1.48       3.9                     N/A                                       N/A        2.54  53.0  Bear      -0.54    7.28       0.66      14.0     NaN
+256   PAYO     7.23   0.56   0.42       2.5                     N/A                                       N/A        1.34  68.2  Bull       0.00    1.12       0.99      14.0     NaN
+257    HZO    52.96   0.27   0.28       1.2                     N/A                                       N/A        2.43  71.4  Bear      -0.02    0.97       1.39      13.8     NaN
+258    HNI    49.21   3.67   2.25       3.6                     N/A                                       N/A        4.42  56.0  Bear      -0.02    3.93       0.92      13.8     NaN
+259   ALRM    66.84   2.85   0.80       3.3                     N/A                                       N/A        8.54  62.8  Bear      -0.37    3.48       0.71      13.7     NaN
+260    OSK   140.47   7.63   0.52       8.6                     N/A                                       N/A        1.98  54.0  Bear      -0.35    5.77       0.83      13.7     NaN
+261   COAG    39.55   0.66   1.25       1.8                     N/A                                       N/A        1.76  51.0  Bear      -0.44    9.80       0.35      13.6     NaN
+262   URBN    85.29   0.84   2.07       7.3                     N/A                                       N/A        1.58  49.4  Bear      -0.53   -5.85       1.53      13.6     NaN
+263   PLUS    96.40   4.63   1.15       2.5                     N/A                                       N/A        3.54  54.3  Bull       0.08   -0.11       0.69      13.6     NaN
+264   AVNT    44.26   3.31   0.66       4.1                     N/A                                       N/A        3.86  53.8  Bear      -0.29    7.22       0.52      13.5     NaN
+265   VRTX   538.54   4.57   0.14     136.5                     N/A                                       N/A        2.26  53.1  Bear      -2.79    4.07       1.00      13.5     NaN
+266   PTON     5.36   7.63   0.56       2.4                     N/A                                       N/A        0.50  50.3  Bear      -0.06    2.10       1.33      13.4     NaN
+267   TENB    45.81   9.10  11.65       4.8              Technology                 Software - Infrastructure       10.98  56.1  Bear      -0.19   -4.98       0.91      13.1     NaN
+268   SPNT    26.64   0.91   0.83       3.1                     N/A                                       N/A        3.99  59.1  Bear      -0.05    3.38       0.91      13.0     NaN
+269   RBLX    51.65  10.55  11.99      37.0  Communication Services            Electronic Gaming & Multimedia        7.55  55.7  Bear      -0.16   -5.00       1.11      13.0    3.63
+270    BKE    45.38   2.79   6.68       2.3                     N/A                                       N/A        3.01  54.7  Bear      -0.07   -2.58       1.38      13.0     NaN
+271    RGA   272.97   2.32   0.77      17.7                     N/A                                       N/A        4.92  60.7  Bear      -0.36    3.32       0.85      12.9     NaN
+272    BAX    26.59   4.73   4.11      13.8                     N/A                                       N/A        5.93  58.7  Bear      -0.00    5.14       0.57      12.9     NaN
+273    UVE    49.29   1.65   0.53       1.4                     N/A                                       N/A        5.68  60.8  Bear      -0.04    2.97       0.84      12.8     NaN
+274    CRL   338.26   7.62   0.82      16.2                     N/A                                       N/A        6.15  52.9  Bear      -3.44   -5.32       1.17      12.8     NaN
+275      A   176.04   3.32   1.80      49.7                     N/A                                       N/A        3.83  53.0  Bear      -0.61    0.05       1.29      12.7     NaN
+276    AZO  3285.06   0.91   0.47      52.9                     N/A                                       N/A        4.88  59.3  Bear      -7.82    2.98       0.86      12.6     NaN
+277    RXO    28.63   1.31   0.99       4.7                     N/A                                       N/A        6.94  60.7  Bear      -0.11   -0.17       1.09      12.6     NaN
+278   BRKR    60.69   7.49   0.12       9.3                     N/A                                       N/A        1.59  50.7  Bear      -0.22    4.22       0.90      12.5     NaN
+279    FND    48.96   4.44   2.43       5.1                     N/A                                       N/A        0.55  51.6  Bear      -0.34    3.33       1.06      12.5     NaN
+280    GAP    21.75   3.87  10.07       7.6                     N/A                                       N/A        0.56  51.7  Bear      -0.08   -2.29       1.45      12.4     NaN
+281    BIO   371.09   3.40   3.01      10.0                     N/A                                       N/A        0.75  50.4  Bear      -1.32   -0.36       1.43      12.3     NaN
+282    MLM   521.31   4.11   2.14      37.1                     N/A                                       N/A        1.34  52.8  Bear      -2.67    3.45       0.97      12.2     NaN
+283    JHX    27.84   5.14   2.28      16.2                     N/A                                       N/A        2.78  53.3  Bear      -0.15    6.99       0.46      12.2     NaN
+284   TSLA   385.46  11.46   1.51    1523.6       Consumer Cyclical                        Auto Manufacturers        2.45  52.1  Bear      -2.11   -1.57       1.29      12.0    3.75
+285    SHO    12.97   1.81   0.54       2.3                     N/A                                       N/A        6.10  59.9  Bear      -0.04    2.69       0.74      11.9     NaN
+286      O    58.59   0.97   0.07      55.7                     N/A                                       N/A        1.45  56.4  Bear      -0.14    2.99       0.99      11.9     NaN
+287    ARX    19.91   0.15   0.20       4.3                     N/A                                       N/A        2.28  63.1  Bear      -0.01    0.45       1.23      11.8     NaN
+288    PSN    51.68   3.26   3.40       5.5                     N/A                                       N/A        6.20  57.9  Bear      -0.15    3.38       0.64      11.8     NaN
+289    AAP    46.11   2.40   3.11       2.8                     N/A                                       N/A        1.48  53.2  Bear      -0.21   -1.05       1.31      11.7     NaN
+290   ZYME    28.03   7.23   5.97       1.9                     N/A                                       N/A        2.44  51.8  Bear      -0.28   -1.20       1.26      11.7     NaN
+291   ARLO    12.94   9.20   5.12       1.4             Industrials             Building Products & Equipment        0.76  52.3  Bear      -0.06    4.52       0.80      11.6    4.71
+292   NAVN    26.03   7.65   0.19       6.8                     N/A                                       N/A        3.96  54.0  Bear      -0.17   -4.30       1.14      11.5     NaN
+293    RPD    15.38   7.55   4.70       1.1                     N/A                                       N/A       10.15  54.6  Bear      -0.10  -14.22       0.75      11.4     NaN
+294   CRUS   117.20   5.96   0.92       5.8                     N/A                                       N/A        0.54  53.0  Bear      -0.20    3.72       0.87      11.3     NaN
+295    HON   221.97   4.39   1.84      70.4                     N/A                                       N/A        1.77  53.1  Bear      -0.91    1.54       1.06      11.2     NaN
+296   INGM    27.66   5.09   0.47       6.4                     N/A                                       N/A        1.17  52.3  Bull       0.02   -2.54       0.81      11.2     NaN
+297  IMPPP    25.83   0.93   0.31       1.2                     N/A                                       N/A        0.63  53.8  Bull       0.01    0.70       1.05      11.1     NaN
+298   TREX    51.70   3.75   0.52       5.2                     N/A                                       N/A        4.57  52.0  Bear      -0.64    4.30       0.55      11.1     NaN
+299    SLN    19.81   0.00   0.05       1.2                     N/A                                       N/A       18.53  77.6  Bear      -0.30    0.15       0.20      11.1     NaN
+300    BKT     9.74   1.67   1.35       1.4                     N/A                                       N/A        0.57  54.6  Bear      -0.02    2.06       1.04      11.0     NaN
+301      R   284.21   3.32   0.52      10.9                     N/A                                       N/A        7.69  60.9  Bear      -1.08    1.11       0.72      11.0     NaN
+302   TECH    72.80   0.18   0.01      11.4                     N/A                                       N/A        0.81  59.7  Bear      -0.01    0.26       1.23      10.9     NaN
+303    CET    53.35   3.57   1.14      12.8                     N/A                                       N/A        1.23  53.7  Bear      -0.09    0.96       1.09      10.7     NaN
+304   VRSN   313.95   2.31   2.06      28.2                     N/A                                       N/A        3.85  59.6  Bear      -0.53    1.96       0.81      10.6     NaN
+305    AES    15.03   0.07   0.60      10.7                     N/A                                       N/A        1.40  75.8  Bull       0.01    1.18       0.61      10.5     NaN
+306  BPOPM    25.28   0.52   0.72       1.6                     N/A                                       N/A        1.00  59.3  Bull       0.01    0.43       0.87      10.4     NaN
+307   UFPI    81.90   3.44   3.44       4.5                     N/A                                       N/A        1.49  54.5  Bear      -0.09    1.20       1.02      10.4     NaN
+308   UFPT   303.98   4.51   1.82       2.4                     N/A                                       N/A        2.74  52.2  Bear      -1.03    4.36       0.56      10.4     NaN
+309    ALV   119.72   4.28   2.87       8.6                     N/A                                       N/A        1.90  53.0  Bear      -0.42    4.70       0.55      10.2     NaN
+310    SYK   316.15   1.98   1.75     120.3                     N/A                                       N/A        3.14  54.2  Bear      -1.60    3.27       0.64      10.2     NaN
+311    EPC    28.63   0.56   0.88       1.3                     N/A                                       N/A        2.23  52.2  Bear      -0.06    2.43       0.79      10.1     NaN
+312   CSTL    34.09   3.74   4.09       1.1                     N/A                                       N/A        1.56  50.6  Bear      -0.12    2.37       0.83      10.1     NaN
+313    HAE   121.42   1.05   0.07       5.5                     N/A                                       N/A        5.60  54.4  Bear      -0.56    1.87       0.64      10.0     NaN
+314    ABM    54.79   2.20   0.27       3.2                     N/A                                       N/A        5.37  59.5  Bear      -0.17    1.39       0.72      10.0     NaN
+315   TXNM    58.95   0.08   0.02       6.5                     N/A                                       N/A        1.10  62.9  Bull       0.02    0.94       0.73       9.9     NaN
+316   HTFC    25.19   0.08   0.56       1.1                     N/A                                       N/A        1.07  67.4  Bull       0.02    1.37       0.40       9.8     NaN
+317   RBRK   113.67   6.50   7.21      23.6                     N/A                                       N/A        2.11  50.5  Bear      -0.24  -14.79       1.01       9.5     NaN
+318   HCSG    25.05   1.33   0.76       1.7                     N/A                                       N/A        6.13  57.4  Bear      -0.15   -0.28       0.76       9.4     NaN
+319   VRNS    49.41   0.39   0.65       5.7                     N/A                                       N/A        3.07  59.3  Bear      -0.03    0.53       0.86       9.2     NaN
+320    DHT    20.91   3.87   4.31       3.4                     N/A                                       N/A        1.12  50.8  Bull       0.01   -8.88       0.83       9.2     NaN
+321    TEL   212.97   6.50   0.14      61.0                     N/A                                       N/A        0.35  50.2  Bear      -0.94   -0.05       1.08       9.1     NaN
+322   BANR    69.40   2.37   1.37       2.5                     N/A                                       N/A        1.05  53.8  Bear      -0.19   -0.82       1.02       9.0     NaN
+323   AVTR    15.59   5.05   1.76      10.6                     N/A                                       N/A        1.29  49.6  Bear      -0.07   -9.83       0.99       8.9     NaN
+324   EXPD   195.53   1.54   0.10      25.2                     N/A                                       N/A        1.78  52.8  Bear      -0.13   -0.46       0.95       8.8     NaN
+325   SLDE    25.57   3.77   4.45       3.0                     N/A                                       N/A        5.65  57.1  Bear      -0.05   -6.47       0.70       8.7     NaN
+326    MKC    47.87   0.99   1.57      12.9                     N/A                                       N/A        0.46  52.8  Bear      -0.02   -0.21       1.02       8.7     NaN
+327    PAG   212.89   0.30   0.42      14.0                     N/A                                       N/A        1.83  62.1  Bear      -0.09    1.07       0.80       8.6     NaN
+328   AVPT    16.83   2.06   2.50       3.5                     N/A                                       N/A        8.70  57.1  Bear      -0.09   -0.12       0.49       8.4     NaN
+329   TRNZ    25.33   0.00   0.16       1.8                     N/A                                       N/A        0.73  61.5  Bear      -0.00    0.52       0.86       8.1     NaN
+330   STAG    36.88   2.50   0.88       7.1                     N/A                                       N/A        0.45  52.1  Bear      -0.09    1.60       0.75       8.1     NaN
+331   VSTS    14.43   5.48   5.41       1.9                     N/A                                       N/A        2.12  53.3  Bear      -0.05   -3.54       0.84       8.0     NaN
+332   QLYS   197.69   6.33   8.61       6.9                     N/A                                       N/A        3.86  52.0  Bear      -0.36  -12.20       0.72       8.0     NaN
+333     DV    13.58   0.15   0.07       2.1                     N/A                                       N/A        1.37  62.3  Bear      -0.01    0.22       0.80       7.5     NaN
+334   CAKE   109.92   1.82   0.17       5.5                     N/A                                       N/A        1.32  49.5  Bear      -0.10    0.08       0.81       7.5     NaN
+335   CTRE    37.46   1.93   0.19       9.7                     N/A                                       N/A        0.11  51.1  Bear      -0.08    1.30       0.73       7.4     NaN
+336    ECO    78.69  -7.24   1.30       3.1                     N/A                                       N/A        1.68  48.5  Bear      -0.17  -11.27       0.77       7.3     NaN
+337   MANE   128.56   7.56   0.40       5.4                     N/A                                       N/A        2.10  48.9  Bear      -2.55   -6.43       0.73       7.2     NaN
+338   DSGR    35.02   0.06   0.06       1.6                     N/A                                       N/A        0.68  53.2  Bear      -0.00    0.03       0.81       7.2     NaN
+339    RMD   239.38   1.59   0.50      33.7                     N/A                                       N/A        2.28  52.4  Bear      -0.38   -5.20       0.70       7.0     NaN
+340    DHI   147.06   1.11   1.60      39.4                     N/A                                       N/A        1.90  52.5  Bear      -0.74    0.71       0.64       7.0     NaN
+341  HBANL    24.89   1.43   0.57      50.2                     N/A                                       N/A        0.84  56.5  Bull       0.00    1.01       0.50       6.7     NaN
+342    TDY   630.63   5.36   0.43      29.0                     N/A                                       N/A        0.16  50.1  Bear      -3.45   -2.30       0.80       6.7     NaN
+343   NDSN   322.63   5.02   0.02      18.0                     N/A                                       N/A        0.45  50.4  Bear      -0.82    0.20       0.75       6.6     NaN
+344   IRON    76.62   1.97   0.04       3.5                     N/A                                       N/A        1.76  49.4  Bear      -1.13   -1.34       0.66       6.3     NaN
+345   SAFT   104.54   0.10   0.04       1.5                     N/A                                       N/A        1.48  64.2  Bear      -0.03    0.47       0.57       6.0     NaN
+346    WTS   360.07   4.13   0.82      12.0                     N/A                                       N/A        1.11  52.6  Bear      -0.01   -2.09       0.62       5.7     NaN
+347    RZC    25.29   0.40   0.28       1.6                     N/A                                       N/A        0.42  53.0  Bear      -0.02    0.64       0.59       5.7     NaN
+348    BOW    34.27   0.06   0.44       1.1                     N/A                                       N/A        1.19  56.9  Bear      -0.00    0.38       0.49       5.1     NaN
+349   ATRC    56.74   2.44   2.59       2.9                     N/A                                       N/A        1.73  48.8  Bear      -0.48   -7.11       0.51       5.1     NaN
+350   RVTY   151.29   4.18   1.64      16.9                     N/A                                       N/A        1.32  47.9  Bear      -1.37   -5.67       0.53       5.1     NaN
+351    IHS     8.44   0.00   0.12       2.8                     N/A                                       N/A        0.18  50.3  Bear      -0.00   -0.12       0.58       4.9     NaN
+352   ECCV    24.32   0.66   0.25       1.5                     N/A                                       N/A        0.73  53.6  Bear      -0.02   -1.34       0.47       4.3     NaN
+353  DHCNI    17.11   4.33   6.01       4.1                     N/A                                       N/A        0.85  53.8  Bear      -0.00    1.66       0.22       3.9     NaN
+354  OXLCZ    25.17   0.02   0.10       4.4                     N/A                                       N/A        0.71  71.1  Bear      -0.00    0.54       0.06       1.4     NaN
+355   WLYB    51.16   0.00   2.28       2.3                     N/A                                       N/A        0.45  49.7  Bear      -0.11   -6.06       0.00       0.2     NaN
+
+CSV saved to /home/ec2-user/output.csv
