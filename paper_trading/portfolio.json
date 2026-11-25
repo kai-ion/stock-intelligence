@@ -25,21 +25,21 @@
       "entry_date": "2026-11-20",
       "cost": 1107.29
     },
-    "TENB": {
-      "shares": 25.4472,
-      "entry_price": 45.81,
-      "exit_target": 59.21,
-      "stop_loss": 45.33,
+    "ZS": {
+      "shares": 4.5325,
+      "entry_price": 229.24,
+      "exit_target": 297.62,
+      "stop_loss": 208.25,
       "entry_date": "2026-11-24",
-      "cost": 1165.74
+      "cost": 1039.03
     },
-    "GCT": {
-      "shares": 17.1414,
-      "entry_price": 66.16,
-      "exit_target": 76.18,
-      "stop_loss": 59.544,
-      "entry_date": "2026-11-24",
-      "cost": 1134.07
+    "PRAX": {
+      "shares": 2.8467,
+      "entry_price": 344.49,
+      "exit_target": 351.56,
+      "stop_loss": 310.041,
+      "entry_date": "2026-11-25",
+      "cost": 980.65
     }
   },
   "start_date": "2026-06-02",

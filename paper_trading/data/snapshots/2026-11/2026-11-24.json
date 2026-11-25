@@ -1,13 +1,13 @@
 {
   "date": "2026-11-24",
-  "total_value": 5828.69,
+  "total_value": 5685.02,
   "cash": 0.0,
   "positions_count": 5,
   "positions": {
     "MGRT": 1292.79,
-    "PDD": 1112.95,
-    "VRDN": 1123.14,
-    "TENB": 1165.74,
-    "GCT": 1134.08
+    "PDD": 1109.89,
+    "VRDN": 1250.28,
+    "ZS": 1045.94,
+    "LSCC": 986.12
   }
 }
