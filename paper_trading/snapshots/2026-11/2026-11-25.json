@@ -1,13 +1,13 @@
 {
   "date": "2026-11-25",
-  "total_value": 5694.56,
-  "cash": 0.0,
+  "total_value": 5860.18,
+  "cash": 183.65,
   "positions_count": 5,
   "positions": {
-    "MGRT": 1292.79,
-    "PDD": 1113.97,
-    "VRDN": 1257.32,
-    "ZS": 1049.82,
-    "PRAX": 980.66
+    "PDD": 1119.08,
+    "PRAX": 983.28,
+    "DKS": 1190.39,
+    "ANF": 1172.16,
+    "VRDN": 1211.63
   }
 }

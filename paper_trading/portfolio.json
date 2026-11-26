@@ -1,14 +1,6 @@
 {
   "cash": 0.0,
   "positions": {
-    "MGRT": {
-      "shares": 9.5023,
-      "entry_price": 130.0,
-      "exit_target": 149.19,
-      "stop_loss": 118.34,
-      "entry_date": "2026-11-17",
-      "cost": 1235.29
-    },
     "PDD": {
       "shares": 12.772,
       "entry_price": 86.0,
@@ -17,29 +9,37 @@
       "entry_date": "2026-11-20",
       "cost": 1098.39
     },
-    "VRDN": {
-      "shares": 35.2191,
-      "entry_price": 31.44,
-      "exit_target": 35.71,
-      "stop_loss": 27.73,
-      "entry_date": "2026-11-20",
-      "cost": 1107.29
-    },
-    "ZS": {
-      "shares": 4.5325,
-      "entry_price": 229.24,
-      "exit_target": 297.62,
-      "stop_loss": 208.25,
-      "entry_date": "2026-11-24",
-      "cost": 1039.03
-    },
-    "PRAX": {
-      "shares": 2.8467,
-      "entry_price": 344.49,
-      "exit_target": 351.56,
-      "stop_loss": 310.041,
+    "DKS": {
+      "shares": 7.4581,
+      "entry_price": 153.17,
+      "exit_target": 165.38,
+      "stop_loss": 138.83,
       "entry_date": "2026-11-25",
-      "cost": 980.65
+      "cost": 1142.35
+    },
+    "ANF": {
+      "shares": 6.7957,
+      "entry_price": 168.1,
+      "exit_target": 197.29,
+      "stop_loss": 148.36,
+      "entry_date": "2026-11-25",
+      "cost": 1142.35
+    },
+    "VRDN": {
+      "shares": 31.9986,
+      "entry_price": 35.7,
+      "exit_target": 41.13,
+      "stop_loss": 32.13,
+      "entry_date": "2026-11-25",
+      "cost": 1142.35
+    },
+    "LI": {
+      "shares": 98.6283,
+      "entry_price": 11.88,
+      "exit_target": 13.78,
+      "stop_loss": 144.43,
+      "entry_date": "2026-11-26",
+      "cost": 1171.7
     }
   },
   "start_date": "2026-06-02",
