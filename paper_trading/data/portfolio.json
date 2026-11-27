@@ -33,12 +33,12 @@
       "entry_date": "2026-11-25",
       "cost": 1142.35
     },
-    "LI": {
-      "shares": 98.6283,
-      "entry_price": 11.88,
-      "exit_target": 13.78,
-      "stop_loss": 144.43,
-      "entry_date": "2026-11-26",
+    "CNXC": {
+      "shares": 34.945,
+      "entry_price": 33.53,
+      "exit_target": 37.55,
+      "stop_loss": 30.177000000000003,
+      "entry_date": "2026-11-27",
       "cost": 1171.7
     }
   },
