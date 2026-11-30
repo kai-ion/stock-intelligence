@@ -1,13 +1,13 @@
 {
   "date": "2026-11-27",
-  "total_value": 5886.65,
-  "cash": 0.0,
+  "total_value": 6185.27,
+  "cash": 29.23,
   "positions_count": 5,
   "positions": {
-    "PDD": 1116.53,
-    "DKS": 1182.78,
-    "ANF": 1202.57,
-    "VRDN": 1213.07,
-    "CNXC": 1171.71
+    "DKS": 1226.19,
+    "ANF": 1253.33,
+    "VRDN": 1242.19,
+    "CNXC": 1236.0,
+    "RKT": 1198.33
   }
 }

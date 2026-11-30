@@ -1,14 +1,6 @@
 {
   "cash": 0.0,
   "positions": {
-    "PDD": {
-      "shares": 12.772,
-      "entry_price": 86.0,
-      "exit_target": 104.91,
-      "stop_loss": 79.41,
-      "entry_date": "2026-11-20",
-      "cost": 1098.39
-    },
     "DKS": {
       "shares": 7.4581,
       "entry_price": 153.17,
@@ -40,6 +32,14 @@
       "stop_loss": 30.177000000000003,
       "entry_date": "2026-11-27",
       "cost": 1171.7
+    },
+    "AFYA": {
+      "shares": 103.3304,
+      "entry_price": 11.88,
+      "exit_target": 13.08,
+      "stop_loss": 11.72,
+      "entry_date": "2026-11-30",
+      "cost": 1227.57
     }
   },
   "start_date": "2026-06-02",
