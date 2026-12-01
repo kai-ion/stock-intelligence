@@ -1,14 +1,6 @@
 {
   "cash": 0.0,
   "positions": {
-    "DKS": {
-      "shares": 7.4581,
-      "entry_price": 153.17,
-      "exit_target": 165.38,
-      "stop_loss": 138.83,
-      "entry_date": "2026-11-25",
-      "cost": 1142.35
-    },
     "ANF": {
       "shares": 6.7957,
       "entry_price": 168.1,
@@ -25,14 +17,6 @@
       "entry_date": "2026-11-25",
       "cost": 1142.35
     },
-    "CNXC": {
-      "shares": 34.945,
-      "entry_price": 33.53,
-      "exit_target": 37.55,
-      "stop_loss": 30.177000000000003,
-      "entry_date": "2026-11-27",
-      "cost": 1171.7
-    },
     "AFYA": {
       "shares": 103.3304,
       "entry_price": 11.88,
@@ -40,6 +24,22 @@
       "stop_loss": 11.72,
       "entry_date": "2026-11-30",
       "cost": 1227.57
+    },
+    "FIGS": {
+      "shares": 46.3602,
+      "entry_price": 22.59,
+      "exit_target": 23.4,
+      "stop_loss": 20.06,
+      "entry_date": "2026-11-30",
+      "cost": 1047.28
+    },
+    "LSCC": {
+      "shares": 10.2596,
+      "entry_price": 114.41,
+      "exit_target": 140.57,
+      "stop_loss": 102.969,
+      "entry_date": "2026-12-01",
+      "cost": 1173.8
     }
   },
   "start_date": "2026-06-02",
