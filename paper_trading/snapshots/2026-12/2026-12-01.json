@@ -1,13 +1,13 @@
 {
   "date": "2026-12-01",
-  "total_value": 5951.07,
+  "total_value": 6051.4,
   "cash": 0.0,
   "positions_count": 5,
   "positions": {
-    "ANF": 1264.82,
-    "VRDN": 1200.59,
-    "AFYA": 1258.56,
-    "FIGS": 1053.3,
-    "LSCC": 1173.8
+    "ANF": 1308.65,
+    "VRDN": 1228.43,
+    "FIGS": 1067.68,
+    "LSCC": 1243.26,
+    "CRWD": 1203.39
   }
 }

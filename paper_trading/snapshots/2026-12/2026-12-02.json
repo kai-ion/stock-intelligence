@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "total_value": 6035.51,
+  "cash": 0.0,
+  "positions_count": 5,
+  "positions": {
+    "ANF": 1300.49,
+    "VRDN": 1228.43,
+    "FIGS": 1059.79,
+    "LSCC": 1249.72,
+    "MPWR": 1197.08
+  }
+}
