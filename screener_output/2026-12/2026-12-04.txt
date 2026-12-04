@@ -1,0 +1,1086 @@
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CIG.C"}}}
+$CIG.C: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['CIG.C']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: MOG.B"}}}
+$MOG.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MOG.B']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$UHAL.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['UHAL.B']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$GEF.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['GEF.B']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$MKC.V: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MKC.V']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$NE.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['NE.WS']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$SKYD.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['SKYD.WS']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$LEN.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['LEN.B']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$OXY.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['OXY.WS']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$SKYD.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$OXY.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$NE.WS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$MOG.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$CIG.C: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$UHAL.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$GEF.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$LEN.B: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+$MKC.V: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+
+9 Failed downloads:
+['SKYD.WS', 'OXY.WS', 'NE.WS', 'MOG.B', 'CIG.C', 'UHAL.B', 'GEF.B', 'LEN.B', 'MKC.V']: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+=== Stock Screener — 2026-12-04 13:30 ===
+Criteria: Above 50d EMA | Positive weekly gain | Market cap > $1B
+Fetching universe...
+
+  NASDAQ screener: 2648 stocks with market cap > $1B
+  Top 5 by daily gain: NTSK(+30.8%), QNT(+27.6%), IONQ(+20.3%), BIIB(+18.7%), FFIV(+18.2%)
+  S&P 500 loaded: 503 tickers
+Screening 2652 stocks via batched downloads...
+
+  Screened 200/2652 (107 passed, 6 no-data)
+  Screened 400/2652 (215 passed, 9 no-data)
+  Screened 600/2652 (317 passed, 11 no-data)
+  Screened 800/2652 (410 passed, 12 no-data)
+  Screened 1000/2652 (506 passed, 14 no-data)
+  Screened 1200/2652 (600 passed, 14 no-data)
+  Screened 1400/2652 (688 passed, 18 no-data)
+  Screened 1600/2652 (743 passed, 20 no-data)
+  Screened 1800/2652 (806 passed, 21 no-data)
+  Screened 2000/2652 (869 passed, 21 no-data)
+  Screened 2200/2652 (919 passed, 21 no-data)
+  Screened 2400/2652 (950 passed, 22 no-data)
+  Screened 2600/2652 (988 passed, 25 no-data)
+  Screened 2652/2652 (992 passed, 29 no-data)
+
+  Retrying 29 tickers with no data...
+  After retry: 992 passed
+
+  Final: 992 stocks passed all filters
+
+  Enriching 153 of 992 passers with sector/rating (top 150 momentum + top 30 movers)...
+
+================================================================================
+  992 stocks passed all filters
+  Sorted by composite momentum (MACD 35 | ROC 30 | Volume 25 | EMA 10)
+  Rating: 5=Strong Buy → 1=Strong Sell | Vol Ratio: >1 = above avg volume
+================================================================================
+
+    Ticker    Price   Day%   Week%  MCap($B)                  Sector                                  Industry  Above EMA%   RSI  MACD  MACD Hist  ROC20%  Vol Ratio  Momentum  Rating
+1      QNT    56.15  27.64   72.82      14.9              Technology                    Software - Application       42.02  73.9  Bull       2.44   71.45       3.47     100.0    4.79
+2     LSCC   143.97  18.09   46.56      20.5                     N/A                                       N/A       26.95  67.3  Bull       3.34   34.24       3.70     100.0     NaN
+3     NTSK    37.03  30.76   40.05      15.4              Technology                 Software - Infrastructure       61.90  80.5  Bull       0.95   62.63       3.55     100.0    4.47
+4     MAAS    14.47  12.78   43.55       6.3              Technology           Information Technology Services       21.14  69.8  Bull       0.55   29.78       2.38      94.6     NaN
+5     ATEN    34.35   0.12   10.45       2.7              Technology                 Software - Infrastructure       18.91  68.9  Bull       0.39   44.57       2.26      93.3     NaN
+6     PANW   461.91  14.17   29.70     379.3              Technology                 Software - Infrastructure       26.98  74.0  Bull      12.95   32.72       2.20      93.3    4.36
+7      NET   373.65  13.23   31.89     133.9              Technology                 Software - Infrastructure       21.19  67.4  Bull       8.62   40.16       2.12      92.7    4.11
+8     BIIB   308.25  18.71   17.90      45.5              Healthcare              Drug Manufacturers - General       24.89  76.9  Bull       2.81   21.14       4.40      91.1    4.19
+9     SAIL    27.46  17.65   20.07      15.7              Technology                 Software - Infrastructure       30.14  75.0  Bull       0.46   39.25       1.92      91.0    4.19
+10      ZS   302.75  14.27   31.14      49.7              Technology                 Software - Infrastructure       38.52  78.0  Bull       9.60   34.89       1.72      89.3    3.86
+11    IRWD     6.08  -1.14   17.60       1.0              Healthcare  Drug Manufacturers - Specialty & Generic       34.68  84.2  Bull       0.11   61.27       1.53      87.8    4.25
+12    MLTX    15.92   9.12   20.42       1.4                     N/A                                       N/A       25.25  73.7  Bull       0.39   37.72       1.35      86.3     NaN
+13    PRCT    28.92   8.93   17.18       1.7                     N/A                                       N/A       29.45  76.4  Bull       0.22   33.52       1.33      86.1     NaN
+14     TOP    17.50  -1.13    1.21       2.2      Financial Services                           Capital Markets       14.05  60.3  Bull       0.11   61.59       1.67      85.9     NaN
+15    PTRN    23.31  -1.85   20.78       4.1                     N/A                                       N/A       19.84  67.7  Bull       0.36   31.84       1.29      85.7     NaN
+16    LIND    40.41   0.12   27.24       2.7       Consumer Cyclical                           Travel Services       18.85  66.3  Bull       0.91   20.55       2.44      85.3    3.33
+17    INSM   170.50  -0.06    0.11      37.4              Healthcare                             Biotechnology       32.47  82.5  Bull       3.19   55.00       1.17      84.7    3.29
+18    SMMT    28.32   2.28  167.42      22.7              Healthcare                             Biotechnology       78.61  79.3  Bull       1.98   75.14       1.17      84.7    4.25
+19    HAWK    20.34  -0.20   19.93       2.0             Industrials                       Aerospace & Defense       23.19  70.7  Bull       0.32   52.13       1.15      84.6    4.75
+20    ATEX   109.57  -1.32   44.80       2.2  Communication Services                          Telecom Services       30.36  69.7  Bull       4.16   40.91       1.16      84.6     NaN
+21    ARGX  1195.23   4.33   21.83      74.2              Healthcare                             Biotechnology       25.35  81.3  Bull      21.36   28.33       1.35      84.5    4.48
+22    STOK    36.27  -4.80    2.43       2.4              Healthcare                             Biotechnology       24.01  72.3  Bull       0.99   32.13       1.12      84.4    4.86
+23    PRAX   387.12  -3.63   11.53      10.8              Healthcare                             Biotechnology       22.52  68.4  Bull       7.64   35.93       1.12      84.3    4.64
+24    IMVT    39.04   0.36    9.02       8.1              Healthcare                             Biotechnology       14.85  70.4  Bull       0.57   30.57       1.38      84.0     NaN
+25    TENB    55.97  12.19   22.47       5.8              Technology                 Software - Infrastructure       29.60  71.5  Bull       0.99   18.23       2.49      83.9    3.43
+26    ANRO    32.37  -0.49    6.34       1.3              Healthcare                             Biotechnology       18.30  64.9  Bull       0.52   38.93       1.15      83.8     NaN
+27    FTNT   164.58  11.32   21.95     120.8              Technology                 Software - Infrastructure       10.65  67.3  Bull       5.10   27.20       1.94      83.7     NaN
+28    PBLS    39.47  -3.87   20.78       4.9              Healthcare                             Biotechnology       26.13  70.6  Bull       1.27   30.01       0.97      83.1     NaN
+29    LFTO    25.28  -3.55    6.26       4.3  Communication Services                      Advertising Agencies       24.24  63.5  Bull       0.18   61.12       0.98      83.1    4.39
+30      BB    10.83   1.88   27.41       6.4              Technology                 Software - Infrastructure       21.61  68.3  Bull       0.25   23.63       1.73      83.1    3.00
+31    KRSA    42.95   1.08    4.27       1.9              Healthcare                             Biotechnology       24.79  67.0  Bull       0.77   40.54       0.92      82.7     NaN
+32    FFIV   391.90  18.14   23.61      22.3              Technology                 Software - Infrastructure        7.03  66.0  Bull      10.63   18.86       3.14      82.4    3.31
+33    KYMR   178.72   0.27    2.85      17.6              Healthcare                             Biotechnology       33.38  76.5  Bull       4.17   31.17       0.89      82.4    4.59
+34      UI   750.96   4.57   17.48      45.4              Technology                   Communication Equipment       19.32  67.0  Bull       8.69   34.06       0.91      82.3     NaN
+35    RDWR    40.70   7.81   12.37       1.7              Technology                 Software - Infrastructure       24.06  74.0  Bull       0.65   23.33       1.66      82.2     NaN
+36    IONQ    34.64  20.32   47.15      16.0              Technology                         Computer Hardware        9.78  61.9  Bull       1.14   17.26       2.96      81.8     NaN
+37    SAIC   169.18  12.78   14.00       7.1              Technology           Information Technology Services       18.35  75.1  Bull       1.04   12.45       3.65      81.6    3.20
+38    CGON    85.69  -8.55    1.16       7.7              Healthcare                             Biotechnology       13.77  57.9  Bull       0.68   26.55       1.57      81.6    4.53
+39     OBX    17.98  -0.66   25.82       1.1              Healthcare                             Biotechnology       24.49  71.6  Bull       0.69   63.60       0.76      81.3    4.80
+40    LQDA    60.91   0.10    8.23       5.5              Healthcare  Drug Manufacturers - Specialty & Generic       14.46  66.1  Bull       0.30   28.56       1.37      81.2    4.38
+41    JBIO    19.47   2.42   14.53       1.3              Healthcare                             Biotechnology       19.04  70.6  Bull       0.38   29.45       0.85      81.1    5.00
+42    BRBR    16.95   4.69    8.24       2.0      Consumer Defensive                            Packaged Foods       44.32  82.4  Bull       0.31   65.85       0.67      80.6    3.93
+43    VRDN    38.59  -0.39    1.79       4.4              Healthcare                             Biotechnology       35.60  76.2  Bull       0.45   32.82       0.65      80.4     NaN
+44    AVEX    16.73   4.69   34.81       2.1             Industrials                       Aerospace & Defense       21.34  65.0  Bull       0.55   61.18       0.62      80.2     NaN
+45    RIOT    20.41  -1.45   22.58       7.7      Financial Services                           Capital Markets       15.44  64.1  Bull       0.42   32.79       0.89      80.1    4.64
+46    BORR     4.54   2.02   11.27       1.4                  Energy                        Oil & Gas Drilling       14.44  68.5  Bull       0.15   36.34       0.95      80.1    4.12
+47    FROG   119.14   2.13   13.63      14.8              Technology                    Software - Application       17.01  60.6  Bull       0.90   37.99       0.80      80.1     NaN
+48     SLS    17.66   5.94   38.29       3.6              Healthcare                             Biotechnology       43.48  66.1  Bull       0.55   93.22       0.60      80.0     NaN
+49    INFQ    10.10  10.02   55.62       2.3              Technology                 Software - Infrastructure        8.99  62.0  Bull       0.37   17.99       2.62      79.3    4.71
+50    EWTX    48.63  -0.65    2.25       5.3              Healthcare                             Biotechnology       12.76  63.9  Bull       0.47   29.58       0.98      79.1    4.64
+51    DMRA    27.99   2.90   11.78       1.7              Healthcare                             Biotechnology       18.10  71.6  Bull       0.42   22.01       1.57      79.1    4.90
+52     SEI    74.71   0.59   28.30       6.0                  Energy            Oil & Gas Equipment & Services       15.63  61.5  Bull       1.86   29.61       0.79      79.0     NaN
+53    BRVE    27.45   3.23   16.76       2.5              Healthcare                             Biotechnology       22.74  72.4  Bull       0.81   36.50       0.47      79.0    5.00
+54    OKTA   232.17  10.38   15.07      40.6              Technology                 Software - Infrastructure       18.65  63.8  Bull       4.08   21.52       1.49      78.3    4.33
+55    LYNX    14.94   1.29   21.36       1.7             Industrials                       Aerospace & Defense       15.72  63.5  Bull       0.20   59.11       0.64      78.2     NaN
+56    CHKP   176.28   8.30    7.64      18.0              Technology                 Software - Infrastructure       17.85  74.4  Bull       1.54   19.58       1.74      78.0    3.65
+57     WEN     9.54   1.06    8.38       1.8       Consumer Cyclical                               Restaurants       21.18  78.0  Bull       0.06   25.66       0.82      77.5     NaN
+58     GEO    34.68   3.86   13.19       4.6             Industrials            Security & Protection Services       13.40  67.9  Bull       0.32   25.97       1.18      77.5    5.00
+59    REPL    25.69   0.41   18.55       2.4              Healthcare                             Biotechnology       38.68  74.1  Bull       0.27   24.17       0.97      77.3     NaN
+60    COGT    39.08   0.18    8.31       6.8              Healthcare                             Biotechnology       20.40  71.4  Bull       1.21   24.10       0.98      77.3    4.67
+61    AAPG    17.30   9.08   43.29       1.6              Healthcare                             Biotechnology       16.04  67.0  Bull       0.48   14.76       2.32      77.2    4.73
+62    VKTX    34.49  -0.40    9.91       4.4              Healthcare                             Biotechnology       17.32  67.9  Bull       0.87   23.31       1.18      76.8    4.57
+63     RPD    18.14   2.89   13.87       1.2              Technology                 Software - Infrastructure       23.25  67.8  Bull       0.27   20.61       1.34      76.8     NaN
+64    ROIV    47.19   1.11   11.82      34.2              Healthcare                             Biotechnology       20.39  77.2  Bull       0.69   23.44       1.01      76.8    4.54
+65     HLF    18.66   2.30   11.40       2.0      Consumer Defensive                            Packaged Foods       24.40  76.9  Bull       0.21   21.88       1.17      76.6     NaN
+66    AVLN    34.64   0.99   14.06       1.5              Healthcare                             Biotechnology       17.55  72.6  Bull       0.55   26.10       0.78      76.4     NaN
+67    NAMS    26.09   2.66    7.92       3.1              Healthcare                             Biotechnology       17.35  70.6  Bull       0.69   24.68       0.91      75.9    4.69
+68   NFEGP   350.00   0.24   14.75       5.6                  Energy                       Oil & Gas Midstream       32.59  71.2  Bull      10.27   53.60       0.10      75.8     NaN
+69     CHA    13.00   1.64   20.71       2.5       Consumer Cyclical                               Restaurants       19.98  71.4  Bull       0.13   19.56       1.32      75.6    4.45
+70    FRVO    12.92   4.79   35.01       3.8               Utilities                     Utilities - Renewable        7.08  60.7  Bull       0.31   45.17       0.84      75.6    4.65
+71     NWL     6.68  -3.19   13.77       2.9      Consumer Defensive             Household & Personal Products       17.39  65.7  Bull       0.12   15.32       1.96      75.3    3.33
+72    COHR   270.04   3.61   37.64      53.2              Technology        Scientific & Technical Instruments       11.04  60.5  Bull       9.45   38.42       0.58      75.3    4.48
+73    LASR    42.93   6.03   25.31       2.5              Technology                            Semiconductors        8.27  58.6  Bull       0.60   30.13       0.73      75.2    4.89
+74   NAMSW    13.53   0.00    6.96       1.8                                                                         20.23  65.7  Bull       0.52   42.42       0.00      75.0     NaN
+75    AAON    84.53   1.70   11.62       7.0             Industrials             Building Products & Equipment        8.42  61.3  Bull       1.11   45.31       0.62      74.3     NaN
+76     BAH    98.06  11.34   11.55      11.6             Industrials                       Consulting Services       19.40  75.6  Bull       0.59   11.81       2.09      73.9     NaN
+77    ERAS    18.71   1.85   18.27       6.6              Healthcare                             Biotechnology       20.19  68.6  Bull       0.44   25.49       0.41      73.9    4.40
+78     IBM   274.67   8.71   12.81     259.8              Technology           Information Technology Services       13.84  72.7  Bull       3.04    8.75       2.78      73.8    3.77
+79     FLY    22.83   2.98   25.85       3.9             Industrials                       Aerospace & Defense        9.59  57.4  Bull       0.20   33.04       0.46      73.6    4.23
+80    EXTR    28.25   2.32   16.35       3.7              Technology                   Communication Equipment       13.92  63.7  Bull       0.18   23.69       0.91      73.2     NaN
+81    ENTG   170.78  11.13   33.04      26.1              Technology       Semiconductor Equipment & Materials       17.59  62.6  Bull       3.33   19.54       1.16      73.0    4.33
+82       S    26.58   3.71   10.34       9.2              Technology                 Software - Infrastructure       12.73  62.6  Bull       0.37   13.15       2.20      72.9    3.94
+83    HROW    35.84   0.42   13.56       1.3              Healthcare  Drug Manufacturers - Specialty & Generic       13.70  69.6  Bull       0.65   24.66       0.77      72.9    5.00
+84     KOD   121.11   0.61    9.72       7.9              Healthcare                             Biotechnology       29.56  68.5  Bull       0.98   22.94       0.57      72.7     NaN
+85    SOLS    71.64   3.54   12.59      11.3         Basic Materials                       Specialty Chemicals       13.54  65.6  Bull       0.65   24.31       0.78      72.6    4.50
+86     TAC    14.89   8.29   15.05       4.7               Utilities   Utilities - Independent Power Producers       15.15  72.9  Bull       0.17   12.03       2.13      72.4    4.18
+87     MWH    31.61   0.06   22.33       6.4               Utilities                     Utilities - Renewable       19.16  67.4  Bull       0.45   19.96       0.93      72.3     NaN
+88    CHTR   150.97  -0.87    2.51      17.3  Communication Services                          Telecom Services       15.98  64.8  Bull       1.31   25.55       0.44      72.2    2.95
+89     DPC    36.63  -1.24   10.20       5.5             Industrials                       Aerospace & Defense        6.02  58.2  Bull       0.72   28.89       0.61      72.0     NaN
+90     FUN    11.81   0.85    6.30       1.2       Consumer Cyclical                                   Leisure        6.06  59.6  Bull       0.07   48.93       0.48      72.0    3.86
+91    CBRS   128.03   4.69   42.76      31.2              Technology                            Semiconductors        3.13  60.3  Bull       6.02   39.39       0.64      71.9    4.73
+92     VOR    21.64   2.71    6.13       1.3              Healthcare                             Biotechnology        8.57  61.7  Bull       0.25    7.55       3.18      71.8    4.64
+93    SRRK    55.33  -1.18    3.98       6.7              Healthcare                             Biotechnology       14.42  66.8  Bull       0.74   20.05       1.14      71.8    4.67
+94    TYRA    25.10   9.18   12.76       1.7              Healthcare                             Biotechnology       14.40  69.8  Bull       0.45   16.61       1.53      71.5     NaN
+95    TNGX    27.09   2.73    8.36       4.6              Healthcare                             Biotechnology       12.22  62.0  Bull       0.40   16.87       1.60      71.4    4.75
+96    CODI    14.36  -3.56    6.37       1.1             Industrials                             Conglomerates       18.83  67.1  Bull       0.21   16.65       1.24      71.4     NaN
+97    SPHR   135.97  -1.04    4.44       4.9  Communication Services                             Entertainment        8.03  64.0  Bull       1.41   24.92       0.90      71.4     NaN
+98   SENEB    36.23   1.46    0.58       1.2      Consumer Defensive                            Packaged Foods        4.84  62.0  Bull       0.26   22.14       1.40      71.3     NaN
+99    POWL   183.13   0.63   18.12       6.7             Industrials              Electrical Equipment & Parts        9.40  63.2  Bull       4.90   28.05       0.42      71.3    3.50
+100   AMRX    23.46   1.21    9.22       8.2              Healthcare  Drug Manufacturers - Specialty & Generic       13.36  70.0  Bull       0.14   17.59       1.44      71.3    4.57
+101   GPGI    15.68  -0.44    2.82       4.5             Industrials                         Metal Fabrication       15.14  62.5  Bull       0.17   22.72       0.69      71.1    3.00
+102    BIP    46.06   0.20    4.26      36.5               Utilities                   Utilities - Diversified       15.11  67.2  Bull       0.39   21.88       0.81      71.1    4.00
+103   QLYS   243.70  15.37   24.10       8.5              Technology                 Software - Infrastructure       24.73  68.0  Bull       4.79   15.56       1.27      71.1    3.23
+104    TLN   398.27   3.24   13.27      17.3               Utilities   Utilities - Independent Power Producers       12.91  62.5  Bull       3.46   21.88       0.90      70.8    4.50
+105   CACI   705.31   3.85   13.92      15.7              Technology           Information Technology Services       12.38  70.1  Bull       8.01   11.57       2.14      70.6    4.53
+106   GNRC   234.77   2.10   15.09      13.9             Industrials            Specialty Industrial Machinery       14.94  66.2  Bull       4.65   24.01       0.48      70.5     NaN
+107    MOD   148.01   3.45    8.56       7.9             Industrials             Building Products & Equipment        1.02  57.4  Bull       4.01   50.17       0.57      70.3    5.00
+108   CRWD   271.62  13.53   29.78     279.9              Technology                 Software - Infrastructure       15.80  65.3  Bull       4.56   12.71       1.77      70.3    4.43
+109   CHYM    35.51   1.89    7.51      13.6              Technology                    Software - Application       13.93  69.0  Bull       0.24   18.88       1.13      70.3    4.58
+110   TARS    84.43   0.00    6.35       4.2              Healthcare                             Biotechnology       11.99  65.3  Bull       0.77   22.24       0.85      70.3    4.90
+111    NRG   102.90   1.10   11.92      21.6               Utilities   Utilities - Independent Power Producers        4.12  58.4  Bull       1.40   23.60       1.14      70.2    4.59
+112   PLUS   103.56   4.34    5.99       2.7              Technology                    Software - Application        9.96  64.8  Bull       0.64   14.79       1.80      69.7     NaN
+113   UPBD    29.62   0.82    8.14       1.7              Technology                    Software - Application       30.68  75.3  Bull       0.12   22.70       0.98      69.6    4.00
+114   EQPT    18.09   3.31   22.23       4.6             Industrials                 Rental & Leasing Services       11.52  61.2  Bull       0.46   19.96       1.07      69.6    4.18
+115    PAR    24.40  -1.21    3.08       1.0              Technology                    Software - Application       21.28  67.4  Bull       0.09   28.42       0.58      69.5     NaN
+116   AXGN    63.07  -1.67    6.29       3.8              Healthcare                           Medical Devices       23.65  73.1  Bull       0.26   22.82       0.92      69.1     NaN
+117   MRCY    87.68   2.63   19.99       5.3             Industrials                       Aerospace & Defense        8.76  61.4  Bull       1.20   22.19       0.90      69.1    4.08
+118     SN   257.99   0.76   10.96      36.3       Consumer Cyclical        Furnishings, Fixtures & Appliances       21.94  73.9  Bull       2.25   17.67       0.77      69.1    4.87
+119     NN    11.08  -0.72   33.98       1.9              Technology                 Software - Infrastructure        2.57  59.6  Bull       0.46   26.48       0.74      69.0     NaN
+120   VCRE    11.84   0.25    9.83       3.3              Healthcare                             Biotechnology       12.81  64.3  Bull       0.16   25.42       0.26      69.0    5.00
+121   CRAI   233.55  -0.09    1.94       1.5             Industrials                       Consulting Services       16.51  83.4  Bull       1.10   20.29       0.87      68.8    3.50
+122    GCT    69.92   0.34   13.30       2.5              Technology                 Software - Infrastructure       16.54  61.0  Bull       0.61   20.80       0.56      68.8     NaN
+123   AMTM    24.97   2.42    0.44       6.1             Industrials                Engineering & Construction       14.59  66.9  Bull       0.23   12.33       1.69      68.7    3.67
+124  GENVR     3.75  -5.06   32.51       2.2                                                                         39.32  63.1  Bull       0.03   -6.95       2.83      68.6     NaN
+125   SBGI    16.15  -2.30    9.52       1.2  Communication Services                              Broadcasting       14.99  65.1  Bull       0.17   16.35       1.17      68.6    3.00
+126    CAR   143.44  -0.36    1.14       5.1             Industrials                 Rental & Leasing Services       15.06  71.8  Bull       1.58   19.72       0.75      68.5    2.62
+127   XNCR    40.94  -4.52    6.70       3.1              Healthcare                             Biotechnology       26.45  66.7  Bull       0.27   16.87       0.77      68.3    4.50
+128   BBIO    90.56   2.97    0.86      17.6              Healthcare                             Biotechnology       17.22  69.4  Bull       0.76   16.27       0.98      68.0    4.50
+129     VC    91.74   3.65   14.37       2.3       Consumer Cyclical                                Auto Parts        8.91  65.9  Bull       1.48   14.80       1.65      68.0    4.08
+130     SG    13.66  -5.07   18.89       1.6       Consumer Cyclical                               Restaurants       23.37  62.8  Bull       0.07   15.76       0.94      68.0    3.64
+131   AMPL    19.41  -0.92   13.51       2.5              Technology                    Software - Application       19.01  68.9  Bull       0.21   12.91       1.23      67.6     NaN
+132   RGTI    12.03  16.12   53.25       4.1              Technology                         Computer Hardware        5.00  60.3  Bull       0.46    7.31       2.72      67.5    4.07
+133   NAVN    30.18   1.75   11.32       7.9              Technology                    Software - Application       16.36  70.0  Bull       0.46   11.53       1.49      67.1    4.73
+134    MDA    31.83   2.98   16.85       5.2             Industrials                       Aerospace & Defense        9.51  63.8  Bull       0.49   21.35       0.67      66.6    4.47
+135    PWR   680.28   0.08   20.30     102.4             Industrials                Engineering & Construction       10.31  61.7  Bull      12.25   17.20       1.07      66.3    4.56
+136   CRVS    12.46   0.32   13.89       1.1              Healthcare                             Biotechnology       11.95  67.5  Bull       0.27   17.88       0.84      65.9    4.83
+137   AKAM   101.44   6.81   14.41      14.6              Technology                 Software - Infrastructure        6.65  62.9  Bull       1.93   18.05       1.15      65.9    3.92
+138    PRG    44.10  -0.70    5.96       1.7             Industrials                 Rental & Leasing Services       16.86  69.1  Bull       0.27   10.95       1.38      65.9    4.50
+139   VSEC   194.48   1.99   10.46       5.5             Industrials                       Aerospace & Defense        9.27  62.9  Bull       1.21   18.61       0.89      65.7    4.42
+140   ENLT    78.03   6.45   27.04      10.9               Utilities                     Utilities - Renewable       13.13  67.5  Bull       1.56   15.34       1.02      65.4     NaN
+141    BOX    48.01  -3.09    3.54       6.6              Technology                 Software - Infrastructure       15.28  64.9  Bull       0.22    8.99       1.95      65.1    3.89
+142   KLRA    14.50   8.86   17.50       1.9              Healthcare                             Biotechnology       11.13  63.7  Bull       0.18   13.28       1.32      64.9     NaN
+143   VSTS    16.11  -1.29    9.29       2.1             Industrials                 Rental & Leasing Services       11.62  66.5  Bull       0.23    8.85       1.79      64.6    3.00
+144   CVLT   174.48   7.51   11.03       7.1              Technology                    Software - Application       11.80  63.1  Bull       1.73    7.41       1.93      64.4    4.16
+145    PSN    58.28   3.61    9.43       6.1              Technology           Information Technology Services       16.06  74.7  Bull       0.50   11.20       1.22      64.4     NaN
+146   NUVB     5.24   6.29   21.58       1.9              Healthcare                             Biotechnology       11.41  69.2  Bull       0.16   10.78       1.52      64.2    4.58
+147    MBX    60.71  -5.30    3.92       3.0              Healthcare                             Biotechnology        8.33  58.4  Bull       0.96   15.68       1.08      63.9     NaN
+148   MGRT   135.80 -10.07    1.43       1.8              Technology           Information Technology Services        9.92  53.8  Bull       1.01   14.30       1.15      63.9     NaN
+149   ARXS    57.99   3.41   14.36      25.0             Industrials                       Aerospace & Defense       11.89  64.8  Bull       0.64   14.79       0.97      63.8     NaN
+150   ZETA    36.29  -2.05   13.51       9.3                     N/A                                       N/A       10.92  58.3  Bull       0.34   14.19       1.08      63.6     NaN
+151     PI   195.73   2.75   26.59       6.0              Technology                            Semiconductors       14.12  64.5  Bull       3.92    8.56       1.56      63.6     NaN
+152   ALKS    52.65   1.39    3.09       8.8                     N/A                                       N/A       12.97  71.0  Bull       0.47   14.73       0.88      63.5     NaN
+153   ADPT    31.16  -0.69    9.80       5.0                     N/A                                       N/A       12.26  62.1  Bull       0.22   16.66       0.68      63.4     NaN
+154   RBLX    57.10  -1.50    2.64      40.9                     N/A                                       N/A       13.91  61.8  Bull       0.90   15.80       0.66      63.3     NaN
+155    ITT   232.93   1.48    7.58      20.8                     N/A                                       N/A       11.43  69.0  Bull       2.21   15.87       0.80      63.3     NaN
+156   VERA    36.31  -0.79   23.08       2.6                     N/A                                       N/A       17.49  68.4  Bull       1.10   13.58       0.71      63.3     NaN
+157   AVPT    18.66   3.15    7.86       3.9                     N/A                                       N/A       16.15  70.4  Bull       0.13   10.41       1.13      62.9     NaN
+158    ALH    26.35   0.38    2.45       5.2                     N/A                                       N/A       11.39  71.8  Bull       0.14   14.76       0.88      62.8     NaN
+159    ZIM    30.80  -0.55    6.75       3.7                     N/A                                       N/A       11.12  71.4  Bull       0.38   16.03       0.72      62.6     NaN
+160   AKTS    18.20   0.50    7.31       1.0                     N/A                                       N/A        2.43  61.4  Bull       0.29   19.74       0.79      62.5     NaN
+161   MYRG   307.27   1.38   17.68       4.8                     N/A                                       N/A        7.82  62.0  Bull       5.44   16.44       0.85      62.4     NaN
+162   MPWR  1458.09   6.31   22.05      71.1                     N/A                                       N/A       11.82  58.3  Bull      15.77   15.62       0.69      62.3     NaN
+163   ARMK    60.67   2.00    4.97      16.0                     N/A                                       N/A        8.33  67.9  Bull       0.57   15.94       0.82      61.9     NaN
+164   KNTK    58.16  -2.89    6.33       9.5                     N/A                                       N/A        7.48  58.1  Bull       0.61   13.66       1.11      61.7     NaN
+165    BEP    34.85   0.99   14.45      23.7                     N/A                                       N/A       13.86  75.4  Bull       0.50   12.75       0.84      61.7     NaN
+166    STN    90.97   0.13    5.08      10.1                     N/A                                       N/A       16.46  72.8  Bull       0.44   15.43       0.47      61.7     NaN
+167   DNLI    23.10   6.26    9.95       3.7                     N/A                                       N/A       14.35  71.9  Bull       0.40   10.21       1.11      61.6     NaN
+168   KRYS   357.98   1.38    3.68      10.6                     N/A                                       N/A        9.43  68.4  Bull       5.33   15.17       0.79      61.5     NaN
+169   EROK    22.57   0.09    5.37       3.0                     N/A                                       N/A        6.84  60.8  Bull       0.25   18.04       0.61      61.5     NaN
+170   ACLS   110.75   5.35   14.26       3.4                     N/A                                       N/A        1.01  54.9  Bull       1.87   20.20       0.68      61.4     NaN
+171    DCI    92.15   1.41   10.74      10.7                     N/A                                       N/A        6.52  65.7  Bull       0.86    7.75       1.84      61.3     NaN
+172   VSAT    74.97   2.52   22.88      10.4                     N/A                                       N/A        9.03  57.8  Bull       1.41   12.25       1.12      61.1     NaN
+173  SENEA    35.98   0.00    2.01       1.2                     N/A                                       N/A        4.10  57.6  Bull       0.16   22.63       0.60      61.0     NaN
+174   ANET   201.15   1.14   22.66     254.1                     N/A                                       N/A        7.79  57.6  Bull       2.51   12.70       1.12      60.9     NaN
+175    WWD   372.25   1.97    8.15      21.7                     N/A                                       N/A       10.89  66.0  Bull       4.63   14.17       0.75      60.9     NaN
+176    JAN    35.00   2.94    3.46      11.9                     N/A                                       N/A       12.25  71.8  Bull       0.16   16.57       0.81      60.9     NaN
+177    NPK   166.58   2.37    3.47       1.2                     N/A                                       N/A       11.70  67.4  Bull       2.53   11.35       1.04      60.8     NaN
+178   CSQR    16.73   0.90   12.21       2.8                     N/A                                       N/A        2.60  56.4  Bull       0.19   17.90       0.74      60.4     NaN
+179    MIR    19.54   3.99   13.28       4.8                     N/A                                       N/A       14.54  63.5  Bull       0.15    8.74       1.10      60.2     NaN
+180    WMB    73.83   2.13   11.11     187.5                     N/A                                       N/A        5.91  64.6  Bull       0.89    8.80       1.61      60.2     NaN
+181     CR   229.53   4.00    7.52      13.3                     N/A                                       N/A       10.12  67.0  Bull       1.66   11.35       1.04      60.1     NaN
+182   VIRT    59.60   4.51    6.09       9.3                     N/A                                       N/A        4.34  56.3  Bull       0.26   12.86       1.76      60.1     NaN
+183    VIK   102.60   1.84    3.41      45.7                     N/A                                       N/A       11.94  67.5  Bull       0.48   12.54       1.00      59.9     NaN
+184   ELVN    53.49  -0.94    5.46       3.9                     N/A                                       N/A       11.13  62.8  Bull       0.48   13.21       0.72      59.8     NaN
+185    ATI   201.75   2.31   15.07      27.4                     N/A                                       N/A        9.86  62.3  Bull       3.08   12.65       0.86      59.8     NaN
+186   RLAY    20.05   2.51    9.92       4.4                     N/A                                       N/A        9.71  62.3  Bull       0.30   11.20       1.03      59.7     NaN
+187    PRM    31.51   2.07    8.58       5.2                     N/A                                       N/A        7.13  64.6  Bull       0.23   12.14       1.07      59.7     NaN
+188   ALMR    31.70  -4.43   11.31       2.2                     N/A                                       N/A        6.16  55.1  Bull       0.30   15.74       0.70      59.6     NaN
+189   JBLU     4.03   2.28    6.61       1.5                     N/A                                       N/A        6.98  61.9  Bull       0.04   13.20       0.94      59.5     NaN
+190     MP    41.82   2.75   18.47       7.4                     N/A                                       N/A        3.18  60.5  Bull       0.94   16.46       0.77      59.5     NaN
+191    ELF   125.23   4.37   14.96       7.4                     N/A                                       N/A       13.64  65.9  Bull       1.13   10.21       0.87      59.3     NaN
+192    MTZ   192.57   1.15   24.91      15.5                     N/A                                       N/A        0.54  57.7  Bull       4.13   14.89       1.08      59.1     NaN
+193   NVMI   341.75   3.96   15.80      10.9                     N/A                                       N/A        3.02  56.7  Bull       5.32   15.71       0.82      59.1     NaN
+194   FLOC    21.99   0.37    6.96       2.0                     N/A                                       N/A        8.28  62.8  Bull       0.15   13.49       0.77      59.1     NaN
+195   CHRW   147.75   2.43    2.02      17.1                     N/A                                       N/A        4.63  62.0  Bull       1.51   10.39       1.36      59.1     NaN
+196   ETON    67.49   0.31    3.46       1.9                     N/A                                       N/A       14.80  62.1  Bull       0.15   33.06       0.73      59.1     NaN
+197     LB    80.70  -0.19    8.13       6.2                     N/A                                       N/A        5.11  61.6  Bull       1.57   16.72       0.56      59.0     NaN
+198    LNG   323.51  -0.79    7.13      66.1                     N/A                                       N/A        9.69  66.2  Bull       2.31   11.03       0.98      59.0     NaN
+199   BEPC    34.95   0.78   13.25      13.2                     N/A                                       N/A       12.50  73.5  Bull       0.45   10.74       0.83      58.9     NaN
+200   JAZZ   258.61   1.68    5.43      16.6                     N/A                                       N/A        9.60  66.0  Bull       1.39   10.21       1.06      58.9     NaN
+201   NYAX    53.90   3.69   15.12       2.0                     N/A                                       N/A        8.15  61.0  Bull       0.37    8.80       1.31      58.8     NaN
+202    PCG    14.64   0.00    2.66      39.2                     N/A                                       N/A        6.04  70.0  Bull       0.09    9.25       1.38      58.8     NaN
+203   CTRI    23.18   2.07    6.38       2.3                     N/A                                       N/A        7.78  58.5  Bull       0.14   12.85       0.85      58.8     NaN
+204   AMLX    33.02  -0.78    7.03       4.2                     N/A                                       N/A       13.17  63.4  Bull       0.54   12.31       0.56      58.6     NaN
+205    DIS   129.95  -1.07    3.46     221.9                     N/A                                       N/A       11.70  71.0  Bull       0.80    9.25       1.02      58.6     NaN
+206   LKFT    37.47   0.56    5.34       2.5                     N/A                                       N/A       14.32  78.9  Bull       0.22    9.91       0.77      58.5     NaN
+207    ACM    83.67  -0.07    0.29      10.8                     N/A                                       N/A       17.24  72.2  Bull       0.24   22.68       0.86      58.5     NaN
+208   GRDN    52.94   3.14    1.59       3.4                     N/A                                       N/A       16.12  66.4  Bull       0.15   25.78       0.57      58.5     NaN
+209   IMCR    32.79   2.82   11.47       1.7                     N/A                                       N/A        7.62  63.6  Bull       0.50   12.18       0.88      58.3     NaN
+210     EE    37.94  -3.16    6.78       4.3                     N/A                                       N/A        5.78  58.5  Bull       0.21   10.91       1.14      58.3     NaN
+211   IQMX     9.22   0.99   39.70       1.7                     N/A                                       N/A        8.31  61.9  Bull       0.39    4.77       1.73      58.3     NaN
+212   NXPI   286.82   8.85   18.05      72.3              Technology                            Semiconductors       14.45  64.1  Bull       2.28    8.23       0.94      58.3    4.07
+213    HEI   366.71   2.99    8.99      51.3                     N/A                                       N/A       11.00  71.5  Bull       1.83    8.60       1.11      58.3     NaN
+214     BE   227.18   0.62   48.59      67.2                     N/A                                       N/A        8.55  58.8  Bull       9.35   13.36       0.67      58.2     NaN
+215    CRL   359.54  -0.83    8.27      17.2                     N/A                                       N/A       10.43  60.2  Bull       1.79   10.19       0.93      58.1     NaN
+216   CELC    76.91   2.06    7.21       3.8                     N/A                                       N/A       10.13  64.6  Bull       2.11   11.08       0.83      58.1     NaN
+217    NOC   585.63   3.54    5.83      83.2                     N/A                                       N/A        8.73  70.5  Bull       2.64   11.97       1.21      58.0     NaN
+218   BWLP    23.44   5.30    9.44       3.7                     N/A                                       N/A        6.18  64.4  Bull       0.34    9.63       1.23      58.0     NaN
+219    IOT    41.82   1.38    7.62      24.5                     N/A                                       N/A        3.16  55.8  Bull       0.23   -2.31       2.57      58.0     NaN
+220    SBS     5.10  -2.49    4.94      18.0                     N/A                                       N/A        0.71  53.0  Bull       0.09   13.55       1.08      57.9     NaN
+221    KGS    47.38  -1.09   14.53       4.8                     N/A                                       N/A        0.74  57.7  Bull       1.01   16.16       0.76      57.9     NaN
+222   SEPN    50.94  -1.62   13.07       2.4                     N/A                                       N/A       18.90  65.9  Bull       0.81    6.39       0.83      57.7     NaN
+223   DIOD    88.57   5.25   17.00       4.0                     N/A                                       N/A        2.97  53.9  Bull       1.10   11.46       1.17      57.7     NaN
+224    APG    48.24   2.53    6.73      20.5                     N/A                                       N/A       12.74  69.6  Bull       0.38    9.56       0.75      57.1     NaN
+225   SONO    18.67  -1.32    6.75       2.2                     N/A                                       N/A        7.92  59.3  Bull       0.13   11.33       0.80      57.0     NaN
+226   TRVI    15.65  -2.07    5.74       2.2                     N/A                                       N/A        8.64  60.8  Bull       0.20   11.91       0.69      57.0     NaN
+227    BDC   113.62   5.25   14.52       4.4                     N/A                                       N/A        7.36  61.8  Bull       1.54    8.06       1.22      56.9     NaN
+228   AXTA    38.43   1.26    6.57       8.2                     N/A                                       N/A        8.31  64.7  Bull       0.19    2.62       1.81      56.9     NaN
+229   MAZE    37.13   0.13    2.97       2.0                     N/A                                       N/A       15.60  64.5  Bull       0.17   11.23       0.56      56.7     NaN
+230   TSLA   424.76   0.04   11.74    1678.6                     N/A                                       N/A       10.59  62.7  Bull       5.15   10.27       0.72      56.6     NaN
+231    TDY   683.78   2.25    8.69      31.5                     N/A                                       N/A        7.62  64.2  Bull       5.42    8.19       1.15      56.6     NaN
+232   ALSN   132.19   4.42    7.34      10.9                     N/A                                       N/A       10.30  63.2  Bull       0.59    9.96       1.24      56.6     NaN
+233   MKSI   223.27   6.08   21.46      15.1                     N/A                                       N/A        0.71  56.1  Bull       3.37   14.68       0.76      56.4     NaN
+234   BNTX    97.03   1.88    7.31      24.4                     N/A                                       N/A        7.24  66.5  Bull       1.60    6.98       1.29      56.4     NaN
+235   GTLB    54.14   0.80   19.86       9.0                     N/A                                       N/A       11.72  67.5  Bull       1.08    3.38       1.44      56.3     NaN
+236   RKLB    60.13   2.68   27.88      38.0                     N/A                                       N/A        2.44  56.0  Bull       1.10   14.82       0.61      56.1     NaN
+237    KSS    27.14   1.95    1.65       3.0                     N/A                                       N/A       17.44  61.6  Bull       0.25    7.02       0.64      56.0     NaN
+238   CELH    33.58   8.57   15.63       8.4                     N/A                                       N/A       11.39  60.6  Bull       0.15    9.20       1.26      56.0     NaN
+239    FNV   262.46   1.13    7.41      50.6                     N/A                                       N/A        7.25  60.8  Bull       2.54    8.58       1.05      55.9     NaN
+240   PTON     5.80  -0.26    2.20       2.6                     N/A                                       N/A        7.03  58.9  Bull       0.03    6.32       1.33      55.9     NaN
+241   TSAT    45.49  -3.62   10.92       1.6                     N/A                                       N/A        3.13  53.5  Bull       0.61   15.28       0.48      55.8     NaN
+242   HONA   172.26   3.27    9.14      54.6                     N/A                                       N/A        5.68  59.6  Bull       1.44   10.41       0.86      55.4     NaN
+243   RHLD   156.75   1.46    9.82       1.2                     N/A                                       N/A       14.46  62.2  Bull       0.43   19.80       1.08      55.3     NaN
+244    RAL    76.21   3.00   17.95       8.4                     N/A                                       N/A       11.20  64.4  Bull       1.04    6.47       0.97      55.1     NaN
+245    FLR    52.07   3.11   13.29       6.7                     N/A                                       N/A        7.06  62.0  Bull       0.58    9.37       0.86      55.0     NaN
+246    BCO   123.97  -0.40    0.62       5.1                     N/A                                       N/A        9.44  65.9  Bull       0.53    9.69       1.25      55.0     NaN
+247   CSCO   109.06   7.51   15.77     430.0                     N/A                                       N/A        5.69  62.1  Bull       1.68    5.26       1.43      55.0     NaN
+248   ATRO    65.11   1.13   13.97       2.8                     N/A                                       N/A        4.53  59.7  Bull       1.13   13.27       0.54      55.0     NaN
+249    WEX   192.37   0.33    4.37       6.3                     N/A                                       N/A        5.45  61.9  Bull       1.26    6.81       1.26      55.0     NaN
+250    TEX    62.19   3.20    5.39       7.0                     N/A                                       N/A        9.17  63.1  Bull       0.74    8.38       0.83      54.9     NaN
+251    ANF   178.06  -4.84    0.62       7.6                     N/A                                       N/A       15.28  60.4  Bull       3.67    4.07       0.99      54.9     NaN
+252   SSMR    14.15   3.59   28.17       2.0                     N/A                                       N/A        6.28  58.4  Bull       0.30   11.33       0.63      54.7     NaN
+253    ONC   438.91   0.59    5.81      50.1                     N/A                                       N/A       12.24  68.6  Bull       1.81   16.18       0.41      54.7     NaN
+254   COMP    10.90  -2.59    2.73       8.4                     N/A                                       N/A        7.79  57.5  Bull       0.10    8.57       0.85      54.5     NaN
+255  BELFA   188.60   3.36   16.16       2.7                     N/A                                       N/A        3.40  56.2  Bull       2.82    8.27       1.14      54.5     NaN
+256   BWXT   131.97   4.17   16.22      12.1                     N/A                                       N/A        1.53  59.3  Bull       2.18    8.87       1.19      54.5     NaN
+257   ANAB    52.42  -0.33    2.53       1.6                     N/A                                       N/A        5.54  63.3  Bull       0.67   10.32       0.73      54.2     NaN
+258   COTY     4.55   2.71    7.06       4.0                     N/A                                       N/A       24.56  72.3  Bull       0.01   31.12       0.71      54.2     NaN
+259   TVTX    57.30   1.40    7.14       5.5                     N/A                                       N/A        6.77  62.3  Bull       0.93    9.31       0.78      54.2     NaN
+260   CDNA    84.71  -2.64   11.67       4.5                     N/A                                       N/A       18.18  61.5  Bull       0.50   -1.34       1.20      54.1     NaN
+261    MFP    48.25   1.56    4.60       2.2                     N/A                                       N/A        7.06  60.0  Bull       0.21   13.02       0.82      54.1     NaN
+262   PRVA    26.84   2.25    3.87       3.4                     N/A                                       N/A       13.93  72.7  Bull       0.08   19.82       0.74      54.1     NaN
+263   AAUC    21.72   4.32   13.42       3.0                     N/A                                       N/A        5.31  58.8  Bull       0.21    6.42       1.17      53.9     NaN
+264    TXR    48.10  -0.29    6.11       4.3                     N/A                                       N/A        0.15  51.0  Bull       0.33   -2.65       2.25      53.9     NaN
+265   CMBT    18.55   0.16    4.68       5.4                     N/A                                       N/A        4.01  60.0  Bull       0.26    8.73       0.96      53.8     NaN
+266   TTWO   229.20  -4.62    0.82      42.9                     N/A                                       N/A        5.71  56.4  Bull       1.96    9.72       0.73      53.7     NaN
+267   TRNS   111.48   1.68   13.12       1.0                     N/A                                       N/A       16.13  64.9  Bull       0.85    3.10       0.89      53.6     NaN
+268   HLIT    11.09   4.03   13.74       1.2                     N/A                                       N/A        4.47  57.6  Bull       0.12    8.62       0.90      53.4     NaN
+269    SYM    40.59  -4.58    6.76      27.0                     N/A                                       N/A        4.96  57.9  Bull       0.99    8.21       0.92      53.3     NaN
+270   TGTX    70.48   0.11    3.09      10.7                     N/A                                       N/A       14.90  66.4  Bull       0.27   14.36       0.52      53.3     NaN
+271   LDOS   140.83   6.71    7.82      17.2                     N/A                                       N/A        8.19  65.2  Bull       0.84    3.80       1.25      53.3     NaN
+272   ALGM    33.57   6.40   23.74       6.3                     N/A                                       N/A        4.04  58.1  Bull       0.71    7.42       1.05      53.2     NaN
+273   VCTR   128.21   1.37   11.52       8.2                     N/A                                       N/A       10.82  64.6  Bull       0.79    6.67       0.73      53.2     NaN
+274   IPGP    72.59   3.42   19.88       3.1                     N/A                                       N/A        1.66  56.3  Bull       1.30    3.54       1.65      53.1     NaN
+275    RBC   522.85   0.79    9.58      16.6                     N/A                                       N/A        5.62  63.8  Bull       5.90    9.60       0.68      53.1     NaN
+276   MDGL   452.89   1.41    5.38      10.5                     N/A                                       N/A        1.47  58.9  Bull       6.71   13.10       0.50      53.0     NaN
+277   COKE   221.18   0.39    1.16      14.7                     N/A                                       N/A        7.36  60.6  Bull       1.07    8.33       0.84      53.0     NaN
+278   AEIS   236.24   3.91   19.90       9.6                     N/A                                       N/A        0.22  55.0  Bull       4.82   11.72       0.72      52.8     NaN
+279   CBLL    29.47  -1.27    0.10       1.1                     N/A                                       N/A       10.15  60.4  Bull       0.19    7.59       0.61      52.8     NaN
+280    BAM    55.41   0.27    7.32      88.5                     N/A                                       N/A       11.27  70.6  Bull       0.39    3.37       1.04      52.6     NaN
+281      P   119.32   6.90   26.01      39.8                     N/A                                       N/A        6.98  57.1  Bull       2.71    6.75       0.87      52.5     NaN
+282   SUNB    84.64   2.00   13.19      34.7                     N/A                                       N/A        7.82  61.7  Bull       0.55    4.84       1.06      52.5     NaN
+283   OSIS   209.34   3.78    7.19       3.3                     N/A                                       N/A        5.27  62.0  Bull       1.71    3.16       1.41      52.5     NaN
+284    ZWS    47.05   1.10    2.06       7.8                     N/A                                       N/A        2.03  59.1  Bull       0.27    4.51       1.42      52.4     NaN
+285   ZYME    29.20  -0.44    2.49       2.0                     N/A                                       N/A        4.89  54.5  Bull       0.17   -5.62       1.80      52.4     NaN
+286    HON   237.32   0.44    5.43      75.3                     N/A                                       N/A        7.31  66.4  Bull       1.44    4.20       1.13      52.3     NaN
+287    KEX   137.41   1.49    8.91       7.1                     N/A                                       N/A        3.97  61.5  Bull       1.55    7.25       0.96      52.3     NaN
+288     AM    21.34  -0.93    3.49      10.1                     N/A                                       N/A        3.39  61.5  Bull       0.18    7.45       0.97      52.2     NaN
+289    HQH    22.30   0.90    6.04       1.1                     N/A                                       N/A        8.94  65.5  Bull       0.22    7.00       0.69      52.2     NaN
+290   LSTR   161.51   1.31    5.98       5.4                     N/A                                       N/A        1.58  60.2  Bull       2.06    7.09       1.10      52.1     NaN
+291    OPK     1.84  -3.16   10.84       1.4                     N/A                                       N/A       11.21  61.6  Bull       0.02    3.95       0.88      51.9     NaN
+292   RARE    18.67   1.58    3.09       1.9                     N/A                                       N/A        7.44  62.7  Bull       0.16    8.80       0.52      51.9     NaN
+293  VSECU    49.67   2.92    9.89       1.4                     N/A                                       N/A        8.10  63.1  Bull       0.27   12.32       0.07      51.9     NaN
+294   VGNT    44.73   5.25    1.02       3.2                     N/A                                       N/A        2.90  55.1  Bull       0.28    6.58       1.07      51.9     NaN
+295    HCC    85.57  -0.36    2.81       4.5                     N/A                                       N/A        1.13  55.9  Bull       0.86    8.43       0.94      51.8     NaN
+296    VMI   442.35   1.29    6.39       8.5                     N/A                                       N/A        1.27  59.1  Bull       5.41    5.14       1.31      51.7     NaN
+297    QSR    79.83   1.85    4.16      36.0                     N/A                                       N/A        6.42  65.8  Bull       0.40    1.85       1.41      51.7     NaN
+298   JBHT   238.93   0.60    4.83      22.3                     N/A                                       N/A        2.57  60.3  Bull       1.90    5.44       1.20      51.7     NaN
+299   STEP    48.91   1.71    3.59       5.9                     N/A                                       N/A        7.07  58.4  Bull       0.37    6.12       0.83      51.6     NaN
+300    URI  1169.00   3.86   15.09      72.4                     N/A                                       N/A        7.99  60.6  Bull       8.87    4.20       1.01      51.6     NaN
+301    TKO   203.96   0.09    6.54      38.4                     N/A                                       N/A        8.24  65.6  Bull       1.41    5.42       0.83      51.5     NaN
+302   PCAR   113.11   3.60    4.78      59.6                     N/A                                       N/A        3.82  62.3  Bull       1.00    6.90       0.93      51.5     NaN
+303   BEAM    28.51   2.63   19.64       3.0                     N/A                                       N/A       13.52  65.2  Bull       0.69    2.59       0.85      51.4     NaN
+304   TMDX    95.77  -0.66    1.49       3.3                     N/A                                       N/A       11.83  61.6  Bull       0.13   31.63       0.71      51.3     NaN
+305    WHD    62.63   0.16    2.20       5.0                     N/A                                       N/A        1.06  54.2  Bull       0.53    8.11       0.91      51.2     NaN
+306   ABSI    10.61  -1.49   17.89       1.8                     N/A                                       N/A       12.54  58.1  Bull       0.26    1.24       1.01      51.0     NaN
+307   NCLH    19.14  -0.05   12.59       8.8                     N/A                                       N/A       11.85  63.8  Bull       0.12    2.90       0.85      50.9     NaN
+308   KLAR    14.79   0.27   10.87      10.5                     N/A                                       N/A        7.43  60.7  Bull       0.16    6.48       0.69      50.9     NaN
+309    SKE    31.05   1.14   19.75       3.9                     N/A                                       N/A        6.24  58.3  Bull       0.53    5.72       0.85      50.9     NaN
+310   PINS    21.53   0.51    9.23      12.4                     N/A                                       N/A        7.56  62.1  Bull       0.48    1.46       1.27      50.8     NaN
+311     IR    88.47   0.44    6.41      34.0                     N/A                                       N/A        8.55  66.0  Bull       0.42    5.12       1.00      50.8     NaN
+312    HWM   231.35   1.50    9.61      92.0                     N/A                                       N/A        4.45  60.1  Bull       1.95    8.41       0.62      50.8     NaN
+313   GRND    14.87   0.81    7.91       2.6                     N/A                                       N/A        4.07  57.3  Bull       0.14    6.14       0.90      50.7     NaN
+314   TRGP   303.10  -1.41    6.15      65.0                     N/A                                       N/A        4.95  58.4  Bull       2.25    6.35       0.83      50.7     NaN
+315    MLM   561.14   3.61    4.75      39.9                     N/A                                       N/A        7.78  66.6  Bull       3.34    0.98       1.27      50.5     NaN
+316   VTOL    41.05  -1.37    6.82       1.2                     N/A                                       N/A        2.15  57.6  Bull       0.38    5.69       1.05      50.5     NaN
+317  RUSHA    48.06   1.48    5.65       5.6                     N/A                                       N/A        4.58  63.3  Bull       0.35    4.06       1.10      50.5     NaN
+318    TRP    66.66  -0.80    6.01      66.7                     N/A                                       N/A        5.74  66.6  Bull       0.32    6.47       0.93      50.5     NaN
+319    HPQ    31.54  -0.76    1.25      28.4                     N/A                                       N/A        4.60  56.8  Bull       0.42    5.38       0.92      50.4     NaN
+320      U    50.52  -4.79    4.73      22.4                     N/A                                       N/A        9.75  56.1  Bull       0.14   18.98       0.88      50.3     NaN
+321   MRNA   245.96  -2.66   11.37      99.5                     N/A                                       N/A       16.89  57.8  Bull       2.46   -4.81       0.81      50.2     NaN
+322    CSW   303.64   0.74    5.38       5.0                     N/A                                       N/A        4.52  59.7  Bull       3.29    2.81       1.22      50.2     NaN
+323   EXPD   207.94   0.26    5.35      26.9                     N/A                                       N/A        7.25  68.6  Bull       1.62    5.61       0.72      50.2     NaN
+324   FTRE    21.92  -1.39   10.82       2.1                     N/A                                       N/A        5.78  55.6  Bull       0.24    5.23       0.85      50.2     NaN
+325   ODTX    21.24   2.21    9.82       1.0                     N/A                                       N/A        7.18  60.2  Bull       0.30    8.92       0.32      50.2     NaN
+326    KMI    33.11  -1.16    4.48      73.8                     N/A                                       N/A        3.77  59.3  Bull       0.26    5.04       1.00      50.2     NaN
+327   ASIC    26.21  -1.65    2.66       1.3                     N/A                                       N/A        3.64  59.0  Bull       0.22    7.15       0.73      50.0     NaN
+328   ITRI   105.98   2.54    5.13       4.6                     N/A                                       N/A       10.56  67.5  Bull       0.50    4.31       0.87      50.0     NaN
+329    CNH    12.36   2.40    4.04      15.3                     N/A                                       N/A        3.98  56.3  Bull       0.12    5.55       0.90      50.0     NaN
+330    OWL    10.09   4.67    9.55      15.8                     N/A                                       N/A        5.36  61.1  Bull       0.06   -3.11       1.48      50.0     NaN
+331    DHT    21.95  -2.62    1.15       3.5                     N/A                                       N/A        4.56  55.9  Bull       0.26    6.72       0.72      50.0     NaN
+332    TME     9.79  -5.41    2.62      15.4                     N/A                                       N/A        8.03  58.2  Bull       0.07    3.27       0.92      49.9     NaN
+333     EL   116.13  -1.35    6.28      42.1                     N/A                                       N/A       10.08  62.7  Bull       0.96    3.98       0.70      49.9     NaN
+334    CXW    32.47   2.53    7.62       2.8                     N/A                                       N/A        4.17  58.5  Bull       0.20    6.39       0.74      49.7     NaN
+335    NEO    17.69  -2.48   20.01       2.3                     N/A                                       N/A        6.90  60.0  Bull       0.32    3.15       0.98      49.7     NaN
+336   CTOS    10.40  -0.10   13.91       2.4                     N/A                                       N/A        6.75  58.7  Bull       0.09    2.67       1.04      49.7     NaN
+337    MSA   186.65   0.25    5.58       7.2                     N/A                                       N/A        4.79  63.1  Bull       1.62    5.42       0.82      49.6     NaN
+338    EME   691.78   0.70   10.03      30.3                     N/A                                       N/A        0.81  56.6  Bull       9.55    8.22       0.72      49.6     NaN
+339  LLYVK   113.24  -0.04    5.06      10.4                     N/A                                       N/A        7.96  67.4  Bull       0.54    2.62       1.15      49.6     NaN
+340  LLYVA   111.05  -0.10    5.27      10.2                     N/A                                       N/A        9.10  69.0  Bull       0.64    4.40       0.66      49.5     NaN
+341    TGT   175.95  -0.18    2.17      79.6                     N/A                                       N/A        9.33  66.2  Bull       0.78    8.64       0.61      49.4     NaN
+342   IRDM    46.55   1.53    8.36       4.9                     N/A                                       N/A        2.52  58.6  Bull       0.34    6.25       0.82      49.4     NaN
+343   COAG    44.83   3.06    6.81       2.1                     N/A                                       N/A       12.17  61.9  Bull       0.23   -0.58       1.00      49.4     NaN
+344    KEN    64.45   4.47   18.98       3.4                     N/A                                       N/A        4.86  60.1  Bull       0.83    2.22       1.16      49.3     NaN
+345   SGHC    11.50   9.21    7.08       5.8       Consumer Cyclical                                  Gambling        1.34  57.4  Bull       0.05   -0.43       2.40      49.3    4.45
+346   BJRI    64.68   3.49    5.41       1.4                     N/A                                       N/A        7.60  61.0  Bull       0.76    4.74       0.69      49.3     NaN
+347   MTSI   247.85   5.73   23.96      19.0                     N/A                                       N/A        0.82  54.4  Bull       5.02    6.31       0.89      49.2     NaN
+348     PH   960.65   0.57    6.99     121.1                     N/A                                       N/A        2.53  56.9  Bull       5.72    5.76       0.86      49.2     NaN
+349    LRN    81.69   2.73    2.24       3.4                     N/A                                       N/A        3.19  58.5  Bull       0.61    3.09       1.15      49.2     NaN
+350   NDSN   338.59   1.47    5.47      18.9                     N/A                                       N/A        4.82  61.6  Bull       2.03    2.39       1.11      49.1     NaN
+351   HURN   180.30  -0.74    1.92       2.9                     N/A                                       N/A        5.08  56.7  Bull       0.97    4.21       0.89      49.1     NaN
+352   SAIA   356.71   3.39    9.66       9.5                     N/A                                       N/A        4.69  60.9  Bull       2.84   -1.39       1.39      49.0     NaN
+353    HCM    14.92  -0.20   10.60       2.6                     N/A                                       N/A        6.52  58.0  Bull       0.10    7.18       0.42      49.0     NaN
+354   ESLT   734.52   2.44   10.95      34.1                     N/A                                       N/A        2.64  56.0  Bull       5.44    4.42       0.98      48.9     NaN
+355     KN    34.30   1.81   10.90       2.9                     N/A                                       N/A        0.97  53.8  Bull       0.31    1.78       1.39      48.9     NaN
+356  DHCNI    17.72  -0.39    4.73       4.3                     N/A                                       N/A        4.02  61.0  Bull       0.14   -0.28       1.43      48.9     NaN
+357    WPM   136.73   3.36   11.53      62.1                     N/A                                       N/A        5.37  58.6  Bull       1.74    4.15       0.83      48.8     NaN
+358   PLTR   181.77  -1.13   11.11     437.8                     N/A                                       N/A        4.27  56.9  Bull       3.67    5.86       0.68      48.7     NaN
+359   LBRX    43.35  -1.70    5.22       1.4                     N/A                                       N/A        6.14  57.5  Bull       0.21    6.12       0.70      48.7     NaN
+360   AMSC    26.84   3.23   26.42       1.3                     N/A                                       N/A        3.63  58.5  Bull       0.68    2.21       1.16      48.7     NaN
+361    UPS   119.13   1.16    6.87     101.4                     N/A                                       N/A       11.95  72.3  Bull       0.51    5.76       0.87      48.7     NaN
+362   ODFL   185.43   0.74    6.33      38.2                     N/A                                       N/A        3.25  61.9  Bull       1.95    3.53       1.01      48.6     NaN
+363    SYY    82.16   0.51    0.48      40.4                     N/A                                       N/A        2.99  57.9  Bull       0.46    6.78       0.64      48.6     NaN
+364    VIV    12.23  -2.63    1.92      19.5                     N/A                                       N/A        1.79  52.3  Bull       0.06    8.13       0.79      48.6     NaN
+365    SXT   127.61   1.87    6.86       5.4                     N/A                                       N/A        3.29  61.1  Bull       1.50    1.77       1.21      48.5     NaN
+366    OGC    26.73   2.06    8.13       5.9                     N/A                                       N/A        1.99  54.7  Bull       0.22    4.04       1.01      48.5     NaN
+367   MTCH    42.05   1.79    2.39       9.6                     N/A                                       N/A        2.01  53.9  Bull       0.27    4.58       0.94      48.5     NaN
+368    WCC   334.26   1.75   14.34      16.3                     N/A                                       N/A        1.98  55.6  Bull       4.59    5.54       0.82      48.4     NaN
+369  BELFB   233.95   2.42   13.65       3.4                     N/A                                       N/A        2.69  54.9  Bull       2.68    7.60       0.52      48.3     NaN
+370   PSMT   175.45  -0.96    1.36       5.4                     N/A                                       N/A        2.95  59.4  Bull       0.95    6.20       0.67      48.3     NaN
+371    XPO   195.00   1.96   10.42      22.7                     N/A                                       N/A        5.06  61.0  Bull       1.29    3.69       0.84      48.2     NaN
+372    IAG    18.01   1.46   12.56      10.2                     N/A                                       N/A        3.76  56.5  Bull       0.25    3.09       0.99      48.2     NaN
+373   GMAB    59.94   1.77    5.53      37.4                     N/A                                       N/A       24.07  72.8  Bull       0.17    8.74       1.19      48.1     NaN
+374    PDS    96.73  -0.74    8.11       1.2                     N/A                                       N/A        6.03  59.1  Bull       0.72    5.68       0.53      48.1     NaN
+375   PLBL     8.19   3.41    3.02       3.0                     N/A                                       N/A       21.46  60.2  Bear      -0.04   50.28       0.96      48.0     NaN
+376   HUBB   454.92   1.38    6.48      24.0                     N/A                                       N/A        2.46  57.9  Bull       4.50    4.17       0.91      48.0     NaN
+377    NHP    15.90   2.51    3.38       1.2                     N/A                                       N/A        3.42  57.8  Bull       0.09    0.63       1.27      47.9     NaN
+378     TT   433.52   1.22    7.45      94.9                     N/A                                       N/A        1.03  57.0  Bull       4.42    5.61       0.82      47.9     NaN
+379   AMRC    24.12  -2.03   16.63       1.3                     N/A                                       N/A        7.66  55.9  Bull       0.09   13.51       0.54      47.8     NaN
+380  FORTY   129.23   0.00   15.60       2.0                     N/A                                       N/A        8.70  62.3  Bull       1.57    8.41       0.00      47.8     NaN
+381   PTEN    11.00  -1.87   11.16       4.2                     N/A                                       N/A        1.84  55.5  Bull       0.20    4.27       0.90      47.7     NaN
+382   NBTX    31.79   2.48    9.06       1.6                     N/A                                       N/A        4.83  59.0  Bull       0.32    7.04       0.39      47.7     NaN
+383   VRSN   326.59  -2.24    2.23      29.3                     N/A                                       N/A        6.15  64.1  Bull       1.67    2.96       0.79      47.6     NaN
+384    AIR   113.94   1.13    9.06       4.6                     N/A                                       N/A        4.25  60.4  Bull       0.85    4.79       0.68      47.6     NaN
+385   RELY    23.31  -0.13    7.52       5.0                     N/A                                       N/A        1.70  54.4  Bull       0.27  -13.92       1.40      47.5     NaN
+386   XENE    41.66   0.85    2.74       4.1                     N/A                                       N/A        1.09  60.2  Bull       0.32    6.30       0.67      47.4     NaN
+387    JCI   147.64   2.72    8.16      88.6                     N/A                                       N/A        2.97  57.5  Bull       1.41    5.06       0.70      47.4     NaN
+388    AMG   401.31   3.01    9.17       9.9                     N/A                                       N/A        5.93  60.2  Bull       1.47   10.10       1.01      47.2     NaN
+389    YMM     9.25  -3.14    3.82       9.6                     N/A                                       N/A        5.92  58.7  Bull       0.06    2.66       0.79      47.2     NaN
+390    GVA   130.47  -1.01    5.12       5.8                     N/A                                       N/A        7.55  61.0  Bull       0.78   -1.45       1.01      47.2     NaN
+391      R   302.12  -0.17    6.87      11.6                     N/A                                       N/A       11.62  70.0  Bull       1.12    7.10       0.99      47.2     NaN
+392   FTAI   184.50   3.73   14.45      18.9                     N/A                                       N/A        4.45  56.2  Bull       1.40    3.00       0.83      47.2     NaN
+393    BST    47.13   2.48   13.05       1.0                     N/A                                       N/A        3.66  57.8  Bull       0.66    2.96       0.87      47.1     NaN
+394     OR    35.50   2.04    7.67       6.6                     N/A                                       N/A        3.90  56.6  Bull       0.28    2.90       0.88      47.1     NaN
+395    DTM   122.85   0.10    6.18      12.5                     N/A                                       N/A        1.46  58.6  Bull       1.06    4.48       0.81      47.0     NaN
+396   ARLO    14.05   3.61   11.60       1.5                     N/A                                       N/A        8.66  61.9  Bull       0.18   -7.69       0.91      47.0     NaN
+397   INSW   103.88  -2.09    1.46       5.3                     N/A                                       N/A        0.17  50.6  Bull       0.94    4.55       0.88      47.0     NaN
+398   KKRS    15.33  -1.10    3.02      13.7                     N/A                                       N/A        0.91  55.0  Bull       0.09   -0.20       1.38      46.9     NaN
+399    APH    82.08   0.27   12.32     202.7                     N/A                                       N/A        3.86  55.6  Bull       0.99    3.89       0.73      46.9     NaN
+400   ATAT    39.95  -1.96    0.25       5.4                     N/A                                       N/A       11.48  64.4  Bull       0.12   15.50       0.65      46.9     NaN
+401   AGIO    32.73   0.71    3.90       2.0                     N/A                                       N/A        1.84  55.0  Bull       0.41    4.30       0.78      46.8     NaN
+402    APO   124.28   1.21    3.15      73.4                     N/A                                       N/A        3.86  58.7  Bull       0.63    1.72       0.98      46.8     NaN
+403    UZE    15.28  -1.86    5.39       1.3                     N/A                                       N/A        1.31  59.0  Bull       0.13    2.02       1.09      46.8     NaN
+404   PVLA   165.99  -0.78    4.56       2.4                     N/A                                       N/A       10.75  61.0  Bull       1.05    2.29       0.48      46.7     NaN
+405    LYV   189.40  -0.58    4.22      44.7                     N/A                                       N/A        6.17  64.7  Bull       0.97    3.40       0.63      46.7     NaN
+406    MFG    10.14  -0.69    9.03     126.2                     N/A                                       N/A        1.34  55.5  Bull       0.10    3.47       0.89      46.5     NaN
+407   EFOR    36.44   5.93    7.94       1.5                     N/A                                       N/A        5.68  56.1  Bull       0.33   -1.46       1.04      46.5     NaN
+408     WT    21.15  -0.38    8.41       3.2                     N/A                                       N/A        0.39  53.9  Bull       0.22    5.90       0.65      46.5     NaN
+409   MAIR    24.82   4.15    6.07      14.7                     N/A                                       N/A        2.28  57.9  Bull       0.21    5.12       0.63      46.5     NaN
+410    LII   363.15   2.51    3.77      12.4                     N/A                                       N/A        1.07  57.2  Bull       2.51    1.17       1.17      46.5     NaN
+411    SNX   242.62   2.77   11.08      19.3                     N/A                                       N/A        0.48  54.8  Bull       2.49    5.31       0.70      46.4     NaN
+412   LFUS   404.35   2.30   10.85      10.3                     N/A                                       N/A        2.85  55.4  Bull       3.89    4.84       0.61      46.4     NaN
+413   NTCT    36.68   8.52   13.49       2.6                     N/A                                       N/A        2.67  60.4  Bull       0.61   -3.73       1.20      46.4     NaN
+414    VNO    35.60  -0.86    1.98       6.7                     N/A                                       N/A        2.13  56.1  Bull       0.17   -1.90       1.33      46.4     NaN
+415    KNX    64.84  -0.43    3.86      10.6                     N/A                                       N/A        1.69  57.5  Bull       0.48    3.98       0.79      46.4     NaN
+416   OUST    34.11   2.46   32.36       2.5                     N/A                                       N/A        3.38  55.4  Bull       0.66    1.70       0.96      46.4     NaN
+417   ARCB   141.90   1.65   10.64       3.1                     N/A                                       N/A        6.97  62.1  Bull       1.20    1.96       0.71      46.3     NaN
+418   VSTM     9.25  -0.11   19.66       1.2                     N/A                                       N/A       12.65  60.4  Bull       0.21   -6.09       0.60      46.3     NaN
+419    DRS    36.06   1.75    8.71       9.6                     N/A                                       N/A        1.22  56.5  Bull       0.33    1.77       1.07      46.3     NaN
+420  TPGXL    21.00  -0.61    3.90       7.7                     N/A                                       N/A        2.66  62.9  Bull       0.10    2.12       1.26      46.2     NaN
+421   VCEL    61.68  -0.36    1.10       3.1                     N/A                                       N/A       20.53  73.4  Bear      -0.20   35.62       0.74      46.2     NaN
+422    PBA    51.61  -0.29    4.54      30.0                     N/A                                       N/A        5.19  63.2  Bull       0.25    5.91       0.52      46.1     NaN
+423    AZZ   134.15   1.13    6.55       4.0                     N/A                                       N/A        1.36  55.9  Bull       1.07    1.45       1.08      46.1     NaN
+424  HBANZ    18.22  -0.92    2.94      36.7                     N/A                                       N/A        1.32  58.0  Bull       0.10    2.04       1.01      46.1     NaN
+425    BGC    11.53  -4.32    0.52       5.4                     N/A                                       N/A        0.94  52.3  Bull       0.09    2.49       0.98      46.1     NaN
+426   SBLK    27.65   1.02    5.37       3.2                     N/A                                       N/A        1.96  58.3  Bull       0.27    5.45       0.55      46.0     NaN
+427   ICLR   211.76   0.12    6.53      16.3                     N/A                                       N/A       11.22  66.5  Bull       0.82    4.26       1.09      46.0     NaN
+428    DHC     7.65   4.51    4.79       1.9                     N/A                                       N/A        1.76  59.3  Bull       0.05    3.80       0.76      46.0     NaN
+429   CIGI    96.85   1.52    1.28       4.9                     N/A                                       N/A        3.27  57.1  Bull       0.47   -1.68       1.29      46.0     NaN
+430   SOBO    35.15  -0.62    5.37       7.3                     N/A                                       N/A        3.37  61.9  Bull       0.37    3.23       0.73      46.0     NaN
+431    HLN     9.49  -0.52    0.64      41.8                     N/A                                       N/A        1.54  55.8  Bull       0.06    2.82       0.87      45.9     NaN
+432   NEXT     6.47  -2.27    6.24       1.7                     N/A                                       N/A        0.17  53.4  Bull       0.07    3.52       0.86      45.8     NaN
+433   AVGO   344.08   1.09   14.37    1642.5                     N/A                                       N/A        1.71  54.4  Bull       2.62    5.71       0.51      45.8     NaN
+434    DYN    18.77  -2.29    5.81       3.5                     N/A                                       N/A        5.88  60.3  Bull       0.25    1.24       0.80      45.8     NaN
+435   CSTL    35.92  -4.52   10.42       1.1                     N/A                                       N/A        5.99  55.7  Bull       0.33    0.48       0.87      45.7     NaN
+436   RSKD    10.20  -4.32    0.39       1.4                     N/A                                       N/A       14.65  58.3  Bull       0.02   15.78       0.80      45.7     NaN
+437   PTGX   143.08  -1.09    7.74       9.3                     N/A                                       N/A        4.77  58.6  Bull       2.04   -0.20       0.98      45.6     NaN
+438    FLS    87.67   1.99    6.32      11.1                     N/A                                       N/A       10.92  66.2  Bull       0.30    7.99       0.94      45.6     NaN
+439    MSM   118.29   0.12   10.47       6.6                     N/A                                       N/A        0.78  54.8  Bull       1.22    2.69       0.90      45.6     NaN
+440   CWEN    33.28   3.39   12.08       6.8                     N/A                                       N/A        6.29  60.2  Bull       0.18   -5.34       0.88      45.5     NaN
+441   IMAX    49.31   6.78    4.96       2.7                     N/A                                       N/A        0.42  55.3  Bull       0.26   -4.73       1.23      45.5     NaN
+442   CAVA    61.97   3.20   11.72       7.2                     N/A                                       N/A        8.66  62.3  Bull       0.75   -0.02       0.73      45.4     NaN
+443   CPNG    16.68   0.54    3.67      29.9                     N/A                                       N/A        8.97  64.3  Bull       0.17   -2.17       0.71      45.4     NaN
+444   SNDA    36.30   0.11    4.43       1.8                     N/A                                       N/A        3.83  61.5  Bull       0.51   -1.92       1.01      45.4     NaN
+445   IMNM    19.88   0.66    8.10       2.3                     N/A                                       N/A        2.29  58.5  Bull       0.37    1.84       0.89      45.4     NaN
+446   TFPM    30.96   1.94    6.71       6.4                     N/A                                       N/A        2.60  56.2  Bull       0.23    2.92       0.73      45.3     NaN
+447   LIFE    36.38   4.87   11.73       2.4                     N/A                                       N/A        3.00  54.6  Bull       0.43   -2.02       1.06      45.3     NaN
+448   PRIM    71.15   0.69   27.53       3.7                     N/A                                       N/A        2.08  55.7  Bull       1.32    3.94       0.63      45.3     NaN
+449    GXO    59.83   3.69    8.70       6.8                     N/A                                       N/A       14.16  69.9  Bull       0.21    5.04       1.03      45.2     NaN
+450   PLAB    27.86   3.26   11.31       1.6                     N/A                                       N/A        0.06  52.5  Bull       0.25    1.75       1.02      45.2     NaN
+451    TPG    49.99   0.99    5.82      19.2                     N/A                                       N/A        6.97  62.2  Bull       0.28    0.85       0.71      45.2     NaN
+452   FELE   101.11  -0.68    2.84       4.5                     N/A                                       N/A        2.43  58.2  Bull       0.49    1.35       1.02      45.2     NaN
+453    MOS    21.88   0.00    7.52       7.0                     N/A                                       N/A        4.65  58.3  Bull       0.14    1.20       0.79      45.1     NaN
+454    IBP   246.17   2.04    3.95       6.9                     N/A                                       N/A       11.99  63.7  Bull       0.97    4.57       0.81      45.0     NaN
+455    TPC    97.90  -0.33    8.09       5.1                     N/A                                       N/A        9.72  60.7  Bull       0.20   17.88       0.97      45.0     NaN
+456    OKE    90.63  -0.79    4.84      57.1                     N/A                                       N/A        1.46  56.0  Bull       0.61    2.29       0.83      44.9     NaN
+457    ORA    93.33   5.82   10.32       5.7                     N/A                                       N/A        2.16  59.4  Bull       0.45   -0.87       1.16      44.8     NaN
+458   VEON    81.63   0.67    1.38       5.6                     N/A                                       N/A        6.19  55.5  Bull       0.35    3.32       0.96      44.8     NaN
+459   TOST    35.63   1.57    5.70      20.7                     N/A                                       N/A        7.63  61.0  Bull       0.15    0.74       1.33      44.8     NaN
+460  FULTP    16.36  -0.12    3.09       3.1                     N/A                                       N/A        0.47  56.9  Bull       0.07    3.48       1.57      44.8     NaN
+461   BHVN    14.44  -6.78    0.63       2.2                     N/A                                       N/A        3.09  51.6  Bull       0.13   -5.25       0.98      44.7     NaN
+462    SRE    81.81   1.55    3.44      53.5                     N/A                                       N/A        1.26  59.4  Bull       0.48   -1.31       1.09      44.7     NaN
+463    MSI   565.67   0.99    4.56      93.5                     N/A                                       N/A       12.15  81.5  Bull       1.56   13.82       0.64      44.6     NaN
+464   AZTA    49.32   0.31    5.43       2.1                     N/A                                       N/A       18.79  60.9  Bull       0.03   26.01       0.59      44.5     NaN
+465   VNOM    42.29  -1.81    3.12      15.3                     N/A                                       N/A        0.44  52.9  Bull       0.36    4.26       0.61      44.5     NaN
+466   SPTX    21.31  -1.48    5.50       1.1                     N/A                                       N/A        5.46  58.2  Bull       0.23    1.67       0.62      44.5     NaN
+467   IMTX     7.22   1.55    3.74       1.1                     N/A                                       N/A        0.59  57.8  Bull       0.15    4.49       0.56      44.5     NaN
+468     OC   122.21   1.25    0.25       9.4                     N/A                                       N/A        1.60  55.1  Bull       0.76   -4.37       1.05      44.5     NaN
+469      Q   121.69   3.88   12.32      25.4                     N/A                                       N/A        2.20  54.9  Bull       0.96    2.52       0.71      44.5     NaN
+470     TX    51.86  -1.39    6.18      10.2                     N/A                                       N/A        0.74  55.1  Bull       0.74    2.75       0.76      44.4     NaN
+471   FRHC   175.62   4.44    0.02      11.3                     N/A                                       N/A        4.44  56.3  Bull       1.52   -6.00       0.86      44.4     NaN
+472    BTG     4.99   4.18   11.86       6.6                     N/A                                       N/A        2.31  54.4  Bull       0.05   -1.93       0.99      44.4     NaN
+473     GE   339.54   0.41    7.12     350.8                     N/A                                       N/A        5.16  60.8  Bull       1.38    3.06       1.24      44.4     NaN
+474   GOLD    40.79   7.23    4.99       1.2                     N/A                                       N/A        4.32  58.3  Bull       0.46   -1.01       0.87      44.4     NaN
+475    KBR    36.67   1.83    7.66       4.6                     N/A                                       N/A        2.12  55.9  Bull       0.28   -7.49       0.98      44.3     NaN
+476   CARR    56.44   3.31    4.71      46.2                     N/A                                       N/A        2.80  59.8  Bull       0.47    1.40       0.78      44.3     NaN
+477   RGLD   259.16   2.46    7.41      21.9                     N/A                                       N/A        6.00  57.5  Bull       1.12    5.32       0.68      44.3     NaN
+478    WTS   372.68   1.78    4.52      12.4                     N/A                                       N/A        4.38  61.6  Bull       1.57    5.67       0.83      44.3     NaN
+479    CBT    74.61   2.26    2.04       3.8                     N/A                                       N/A        0.54  55.9  Bull       0.45   -0.01       1.07      44.2     NaN
+480    EAT   213.70  -0.05    4.69       8.9                     N/A                                       N/A        5.27  58.3  Bull       2.07   -3.06       0.79      44.2     NaN
+481    LTM    49.04   0.00    5.42      14.1                     N/A                                       N/A        1.62  54.8  Bull       0.38    2.64       0.69      44.2     NaN
+482    KYN    13.91  -0.71    5.46       1.9                     N/A                                       N/A        1.18  56.5  Bull       0.10    2.53       0.72      44.1     NaN
+483   XERS    18.48  -0.75    6.39       3.4                     N/A                                       N/A       34.04  80.6  Bear      -0.02   76.67       0.49      44.1     NaN
+484    EMR   169.50   1.01    7.80      93.0                     N/A                                       N/A        5.29  58.8  Bull       0.95   -0.20       0.76      44.0     NaN
+485    CTS    62.28   3.27    9.63       1.8                     N/A                                       N/A        5.48  58.2  Bull       0.30    0.60       0.78      44.0     NaN
+486     GD   374.17   0.72    3.86     101.1                     N/A                                       N/A        4.84  64.7  Bull       1.68    2.55       0.91      44.0     NaN
+487    IVZ    29.36   0.07    4.48      12.9                     N/A                                       N/A        1.61  54.8  Bull       0.21    0.49       0.92      44.0     NaN
+488    PPC    29.83   1.60    2.12       7.1                     N/A                                       N/A        4.30  58.0  Bull       0.13    2.83       0.89      44.0     NaN
+489    UZD    17.11  -2.17    3.27       1.5                     N/A                                       N/A        0.23  55.7  Bull       0.12    1.00       0.93      43.9     NaN
+490  ACGLO    18.21  -1.41    3.64       5.9                     N/A                                       N/A        0.84  55.9  Bull       0.10   -0.65       1.01      43.9     NaN
+491  CGABL    15.32  -1.23    3.58       5.5                     N/A                                       N/A        2.46  59.1  Bull       0.13   -0.52       0.93      43.9     NaN
+492    APP   400.83  -5.10    5.77     132.8                     N/A                                       N/A       14.56  58.7  Bull       0.02   47.50       0.74      43.8     NaN
+493    RTX   205.49   0.85    4.74     277.2                     N/A                                       N/A        4.81  63.8  Bull       0.88    3.95       0.90      43.8     NaN
+494    AEM   178.79   2.52   11.21      90.4                     N/A                                       N/A        1.27  54.1  Bull       1.65   -2.28       0.96      43.7     NaN
+495    AEG     8.60  -1.60    2.75      15.5                     N/A                                       N/A        1.20  54.9  Bull       0.04    0.23       1.54      43.7     NaN
+496   ATMU    57.42   2.12    5.61       4.7                     N/A                                       N/A       13.64  69.1  Bull       0.06   20.18       1.07      43.7     NaN
+497   KNSA   105.10   0.53    4.07       8.3                     N/A                                       N/A       16.17  65.6  Bull       0.28    9.34       0.88      43.6     NaN
+498  HBANP    15.45  -2.95    0.72      31.2                     N/A                                       N/A        1.36  54.5  Bull       0.12    2.86       0.61      43.6     NaN
+499    AME   243.09   0.39    6.86      55.7                     N/A                                       N/A        1.63  55.7  Bull       1.64    2.53       0.63      43.6     NaN
+500   GENB    13.39   3.72   18.39       1.7                     N/A                                       N/A        3.42  57.1  Bull       0.34   -5.44       0.83      43.6     NaN
+501   CALX    34.82  -0.03    2.90       2.2                     N/A                                       N/A        0.50  54.3  Bull       0.32    2.87       0.66      43.6     NaN
+502   ITRN    50.41   2.65   15.35       1.0                     N/A                                       N/A        1.67  56.7  Bull       0.46   -5.16       0.92      43.5     NaN
+503   ABCL    12.13  -0.74   14.54       4.0                     N/A                                       N/A        5.21  55.3  Bull       0.18   -1.22       0.71      43.5     NaN
+504    WAB   301.96   0.88    5.00      50.7                     N/A                                       N/A        4.66  58.5  Bull       1.42    2.48       0.69      43.5     NaN
+505    DTG    14.83  -1.66    2.77       3.1                     N/A                                       N/A        0.27  54.6  Bull       0.08   -1.60       0.98      43.3     NaN
+506   CTSH    64.70   1.28    2.18      28.9                     N/A                                       N/A        4.39  56.6  Bull       0.43   -1.13       0.73      43.2     NaN
+507     GH   167.09  -1.95    8.95      22.6                     N/A                                       N/A        3.55  56.2  Bull       2.60   -0.88       0.76      43.1     NaN
+508     WS    38.85   2.43    5.71       2.0                     N/A                                       N/A        2.17  52.0  Bull       0.17   -4.03       1.33      43.1     NaN
+509   VZLA     3.26   1.87   13.99       1.2                     N/A                                       N/A        0.88  55.2  Bull       0.06   -0.91       0.91      43.1     NaN
+510    XYL   100.12   2.02    3.84      23.0                     N/A                                       N/A        0.56  57.4  Bull       0.78   -0.48       0.93      43.1     NaN
+511    MGA    64.53   3.71    2.20      16.7                     N/A                                       N/A        2.03  55.8  Bull       0.36   -0.89       0.84      43.0     NaN
+512   HYMC    17.86   5.12   30.17       1.7                     N/A                                       N/A        2.47  57.0  Bull       0.42    2.23       0.53      42.9     NaN
+513   LCLN    29.08   1.54    5.62       3.0                     N/A                                       N/A       11.27  66.2  Bull       0.10    6.98       0.81      42.9     NaN
+514    WAT   484.15   0.74    6.42      47.6                     N/A                                       N/A        7.31  61.3  Bull       1.88    3.54       1.01      42.9     NaN
+515    WDS    22.12  -1.69    9.45      42.1                     N/A                                       N/A        1.97  58.1  Bull       0.31    2.84       0.48      42.8     NaN
+516   NLST     5.36  -7.43   30.41       2.1                     N/A                                       N/A        0.65  51.1  Bull       0.14  -10.52       0.89      42.8     NaN
+517   ATHM    22.32   0.04    7.20       2.6                     N/A                                       N/A        5.44  61.6  Bull       0.11   -0.76       0.76      42.7     NaN
+518    BDJ     9.72  -0.61    3.18       1.7                     N/A                                       N/A        2.39  58.4  Bull       0.04    0.54       1.06      42.7     NaN
+519    SGI    65.20   3.26    2.58      15.0                     N/A                                       N/A        3.02  55.6  Bull       0.45   -6.33       0.73      42.6     NaN
+520    FUL    50.67   2.57    1.81       2.7                     N/A                                       N/A        0.56  55.2  Bull       0.25   -3.61       0.92      42.5     NaN
+521    CDW   181.21   4.56    3.57      22.6                     N/A                                       N/A       13.24  61.5  Bull       0.50    7.83       1.04      42.5     NaN
+522   ARQT    30.16   0.63    1.93       3.8                     N/A                                       N/A        6.37  55.7  Bull       0.24  -11.42       0.50      42.4     NaN
+523   MBGL    23.96  -0.99    3.76       7.1                     N/A                                       N/A       13.93  69.1  Bull       0.03   21.38       0.80      42.4     NaN
+524    ESI    33.71   2.59   10.33       8.2                     N/A                                       N/A        0.27  54.3  Bull       0.32    1.06       0.74      42.4     NaN
+525    TDS    34.32   1.42    7.65       3.7                     N/A                                       N/A        3.03  58.4  Bull       0.41   -4.69       0.70      42.4     NaN
+526     BX   124.05   1.27    4.29      93.2                     N/A                                       N/A        4.05  59.0  Bull       0.60   -1.21       0.76      42.2     NaN
+527   RXRX     3.49   1.45   32.45       2.2                     N/A                                       N/A        2.84  55.5  Bull       0.09  -10.05       0.70      42.2     NaN
+528    NUE   262.90   1.61    5.86      59.1                     N/A                                       N/A        2.86  55.3  Bull       1.50   -1.87       0.69      42.2     NaN
+529    GAB     5.45   0.74    4.61       1.6                     N/A                                       N/A        3.14  62.1  Bull       0.03    2.25       0.60      42.2     NaN
+530   ARES   140.14   2.10    4.63      46.3                     N/A                                       N/A        8.20  64.2  Bull       0.61    2.40       0.62      42.2     NaN
+531    RVT    16.98  -0.29    3.85       1.8                     N/A                                       N/A        0.72  55.1  Bull       0.09   -1.05       0.83      42.2     NaN
+532   TIMB    19.33  -1.93    2.60       9.2                     N/A                                       N/A        2.66  53.4  Bull       0.08    6.21       0.86      42.1     NaN
+533   CRVL    93.48   0.44    2.15       4.7                     N/A                                       N/A       12.28  67.3  Bull       0.29    6.98       0.84      42.0     NaN
+534   WLDN    74.72   1.08   10.58       1.1                     N/A                                       N/A        2.10  57.5  Bull       0.72    0.70       0.63      42.0     NaN
+535     WF    72.47   0.53    2.24      17.8                     N/A                                       N/A        2.58  59.3  Bull       0.33    5.29       0.41      42.0     NaN
+536     CG    41.34   0.83    4.82      14.6                     N/A                                       N/A        3.57  58.8  Bull       0.32   -2.44       0.62      42.0     NaN
+537    DTB    15.05  -1.25    2.31       3.1                     N/A                                       N/A        1.10  57.9  Bull       0.07   -0.73       1.14      41.9     NaN
+538  ACGLN    15.17  -1.69    3.34       4.9                     N/A                                       N/A        1.03  56.4  Bull       0.08    0.40       0.70      41.8     NaN
+539    NSC   338.20  -0.02    3.58      75.9                     N/A                                       N/A        3.51  60.2  Bull       1.65   -1.32       0.69      41.7     NaN
+540    PAY    34.46   0.06    1.62       4.3                     N/A                                       N/A        3.43  55.9  Bull       0.13    2.90       1.16      41.6     NaN
+541   CYTK    63.50   0.11    4.82       8.8                     N/A                                       N/A        3.51  61.8  Bull       1.38   -0.16       0.58      41.6     NaN
+542    CPA   148.32   0.35    0.87       6.1                     N/A                                       N/A        7.00  59.4  Bull       0.66    2.81       0.47      41.4     NaN
+543   MIAX    38.05  -2.81    1.33       3.8                     N/A                                       N/A        4.65  59.2  Bull       0.12    8.81       0.95      41.2     NaN
+544    ENB    48.47  -0.49    3.24     108.0                     N/A                                       N/A        1.99  60.8  Bull       0.24    0.79       0.65      41.2     NaN
+545   FLYW    23.29  -1.27    0.13       2.9                     N/A                                       N/A       12.70  63.3  Bull       0.05    6.79       1.47      41.2     NaN
+546   USLM   113.16   3.04    8.10       3.3                     N/A                                       N/A        2.42  56.6  Bull       0.51   -8.23       0.99      41.1     NaN
+547   SNAP     5.61  -3.28   11.31       9.7                     N/A                                       N/A        2.29  53.2  Bull       0.10   -5.24       0.60      41.1     NaN
+548    JBS    12.64  -1.71    3.35      13.5                     N/A                                       N/A        1.87  53.6  Bull       0.07   -2.47       0.62      41.1     NaN
+549   SARO    29.71   2.70    7.61       9.7                     N/A                                       N/A       15.53  73.3  Bull       0.03   15.56       1.25      40.8     NaN
+550   TRMD    35.10  -1.13    5.25       3.6                     N/A                                       N/A        1.11  51.3  Bull       0.30   -3.18       0.63      40.8     NaN
+551   PHVS    34.25  -2.34    0.56       2.4                     N/A                                       N/A        3.00  55.8  Bull       0.18   -0.23       0.50      40.6     NaN
+552    CMG    38.60   1.55    3.21      48.9                     N/A                                       N/A       11.70  68.2  Bull       0.11    9.66       0.70      40.6     NaN
+553    WGS    62.62  -0.45   30.87       1.9                     N/A                                       N/A        0.64  56.3  Bull       2.05   -9.69       0.64      40.6     NaN
+554   BLLN   106.42  -0.57   13.03       5.1                     N/A                                       N/A        2.24  55.0  Bull       1.13   -6.56       0.52      40.5     NaN
+555   NTLA    11.52   0.22   11.74       1.6                     N/A                                       N/A        1.86  56.3  Bull       0.20   -6.42       0.55      40.5     NaN
+556    IEX   238.72   0.41    5.98      17.5                     N/A                                       N/A        2.99  57.3  Bull       1.01    2.15       0.83      40.3     NaN
+557    ULS    82.24   1.23    6.98      16.6                     N/A                                       N/A        8.11  65.5  Bull       0.26    3.34       1.34      40.3     NaN
+558   RBRK   118.74  16.40    9.97      24.9              Technology                 Software - Infrastructure        6.94  54.7  Bull       0.37   -0.21       1.76      40.2    4.79
+559     ST    40.13   1.93    7.93       5.8                     N/A                                       N/A        0.07  54.0  Bull       0.41   -2.12       0.61      40.1     NaN
+560   ARDT    16.26   4.10    2.59       2.3                     N/A                                       N/A       15.11  57.9  Bear      -0.21   25.17       0.82      39.6     NaN
+561   SOJE    15.40  -1.53    2.60      17.0                     N/A                                       N/A        0.26  53.2  Bull       0.07   -0.96       0.73      39.6     NaN
+562   AMRZ    43.45   2.02    0.12      23.1                     N/A                                       N/A        5.11  59.2  Bull       0.19   -1.33       0.81      39.4     NaN
+563   RVMD   186.43   1.01    6.13      40.3                     N/A                                       N/A        1.18  54.8  Bull       2.41   -6.64       0.46      39.4     NaN
+564   CYRX    20.37  -0.34    8.47       1.0                     N/A                                       N/A       10.48  60.6  Bear      -0.00   21.98       1.46      39.4     NaN
+565   JMKE    19.22   0.79    7.98       6.1                     N/A                                       N/A        3.71  57.1  Bull       0.03   -6.97       3.74      39.4     NaN
+566   INNV     9.64   0.52    2.77       1.3                     N/A                                       N/A        2.01  57.3  Bull       0.04   -1.53       0.78      38.8     NaN
+567     CX    10.36   0.00    4.75      15.7                     N/A                                       N/A        0.69  53.7  Bull       0.04   -5.22       0.99      38.7     NaN
+568   MMYT    52.19  -1.97    3.04       4.9                     N/A                                       N/A        5.55  59.4  Bull       0.21    2.84       0.63      38.5     NaN
+569     AR    37.60  -2.69    1.27      11.5                     N/A                                       N/A        0.33  50.3  Bull       0.17    0.45       0.81      38.5     NaN
+570    LMT   618.28   1.92    3.79     142.8                     N/A                                       N/A        7.24  61.6  Bull       1.81    4.52       1.18      38.4     NaN
+571   RGEN   173.47   1.13    3.18      11.1                     N/A                                       N/A        0.81  51.9  Bull       0.77   -2.65       0.78      38.2     NaN
+572    WSO   317.33   2.71    2.28      13.1                     N/A                                       N/A        3.48  58.0  Bull       1.21   -0.69       1.14      37.9     NaN
+573   ULCC     8.58   1.18    8.88       2.0                     N/A                                       N/A       21.09  62.1  Bear      -0.02   21.02       0.81      37.8     NaN
+574     RL   404.56  -1.08    0.96      23.9                     N/A                                       N/A        5.15  57.8  Bull       1.66   -1.82       0.75      37.6     NaN
+575      G    45.23  -0.51    2.19       7.6                     N/A                                       N/A       11.92  66.5  Bull       0.07   10.91       1.09      37.4     NaN
+576    VNT    46.13   0.09    1.36       6.1                     N/A                                       N/A       17.22  74.3  Bear      -0.07   22.82       0.71      37.3     NaN
+577   AMBP     4.55  -0.66    1.34       2.7                     N/A                                       N/A        1.35  54.2  Bull       0.02   -2.19       0.95      37.0     NaN
+578   FDXF   133.05   1.39   12.08      19.9                     N/A                                       N/A        7.25  61.8  Bull       0.44    2.80       0.86      36.8     NaN
+579    WSC    19.60   2.14   13.38       3.6                     N/A                                       N/A        5.07  57.2  Bull       0.08    1.93       0.53      36.5     NaN
+580    VIA    47.00  -1.38    0.62       3.9                     N/A                                       N/A       21.06  66.8  Bear      -0.18   19.90       0.78      36.4     NaN
+581   GRMN   289.22   1.00    3.39      55.7                     N/A                                       N/A        2.41  54.7  Bull       1.15    0.02       0.87      36.4     NaN
+582    PDO    11.75   1.64    3.62       1.7                     N/A                                       N/A        0.94  56.6  Bull       0.04   -1.49       1.56      36.1     NaN
+583    WTW   353.24  -0.20    0.19      32.6                     N/A                                       N/A        7.38  64.0  Bull       1.05    4.70       0.84      36.1     NaN
+584   EPAM   166.57   0.62    1.18       8.5                     N/A                                       N/A       16.47  66.6  Bear      -0.53   21.27       0.79      36.1     NaN
+585   GCMG    13.54   1.88    5.92       2.7                     N/A                                       N/A        4.81  59.0  Bull       0.04    4.86       1.08      36.0     NaN
+586   BBUC    29.78  -1.06    5.72       6.1                     N/A                                       N/A        5.27  61.5  Bull       0.12   -3.57       0.72      35.9     NaN
+587  BPYPP    14.78  -4.15    1.78      18.3                     N/A                                       N/A        0.15  51.5  Bull       0.07    0.70       0.43      35.9     NaN
+588     CF   120.24  -0.92    2.33      17.6                     N/A                                       N/A        0.88  53.0  Bull       0.33    8.18       0.93      35.7     NaN
+589   SWIM     8.74  -1.02    4.92       1.0                     N/A                                       N/A       15.69  69.4  Bull       0.01    6.85       1.56      35.6     NaN
+590    HUM   431.75  -0.11    6.21      51.8                     N/A                                       N/A        4.87  56.4  Bull       1.38    3.43       0.88      35.5     NaN
+591    ENJ    18.31   0.00    3.50       8.7                     N/A                                       N/A        1.07  60.3  Bull       0.09    0.92       0.00      35.5     NaN
+592    SUI   121.90   0.62    3.01      14.6                     N/A                                       N/A        3.90  62.0  Bull       0.40    0.54       1.19      35.1     NaN
+593   MZTI   113.64   0.47    0.34       3.1                     N/A                                       N/A        4.78  58.6  Bull       0.37    1.37       1.00      34.6     NaN
+594    CEG   263.50   0.90   11.99      92.6                     N/A                                       N/A        0.85  53.0  Bull       0.83    7.40       0.57      34.6     NaN
+595   PGNY    36.78   0.38    1.41       2.7                     N/A                                       N/A       13.64  65.9  Bear      -0.24   22.19       0.65      34.5     NaN
+596     PK    16.87   1.44    6.17       3.4                     N/A                                       N/A        5.59  61.0  Bull       0.05   -0.53       1.18      34.5     NaN
+597   SHEL    97.73  -1.30    3.82     276.1                     N/A                                       N/A        0.34  50.6  Bull       0.39   -3.29       0.78      34.3     NaN
+598   ANIP    72.27   0.84    3.73       1.6                     N/A                                       N/A        0.93  55.3  Bull       0.27    0.87       0.79      34.1     NaN
+599   MGNI    28.14  -0.60    6.43       4.0                     N/A                                       N/A        9.71  59.6  Bear      -0.01   23.48       0.69      34.1     NaN
+600    QXO    12.22   1.58    2.09      12.7                     N/A                                       N/A        2.39  54.2  Bull       0.05   -3.48       0.66      34.0     NaN
+601    CNP    41.79   0.87    3.47      27.7                     N/A                                       N/A        4.03  63.5  Bull       0.14    2.44       0.79      33.7     NaN
+602    IBN    36.66  -1.82    0.44     131.2                     N/A                                       N/A       12.49  73.1  Bull       0.00   17.27       1.18      33.6     NaN
+603   GDYN    14.72   0.82    4.25       1.2                     N/A                                       N/A       27.71  69.4  Bear      -0.05    7.05       1.96      33.4     NaN
+604     HR    20.57   1.08    0.59       7.0                     N/A                                       N/A        8.23  71.1  Bull       0.04    7.14       0.84      32.9     NaN
+605    HII   311.08   1.49    4.41      12.3                     N/A                                       N/A        6.74  61.6  Bull       0.85    2.82       0.86      32.6     NaN
+606   BILL    62.06   0.23    0.83       5.3                     N/A                                       N/A       14.77  68.6  Bear      -0.22   19.65       0.67      32.6     NaN
+607    CSL   420.47   2.27    2.15      16.2                     N/A                                       N/A       12.22  68.1  Bull       0.78    5.77       0.88      32.2     NaN
+608   NXST   212.60  -1.93    1.65       6.6                     N/A                                       N/A       12.37  66.0  Bull       0.04   15.89       1.02      31.9     NaN
+609    BMY    63.13   0.08    2.55     129.0                     N/A                                       N/A        2.44  56.3  Bull       0.21   -1.65       0.83      31.9     NaN
+610    DRI   243.98  -0.33    1.17      27.6                     N/A                                       N/A        8.56  66.1  Bull       0.52    5.80       0.81      31.8     NaN
+611    EVR   303.13   0.96    5.09      11.5                     N/A                                       N/A        6.09  60.4  Bull       0.84   -2.24       1.12      31.8     NaN
+612    PFH    14.70  -0.34    1.52       5.3                     N/A                                       N/A        0.12  53.0  Bull       0.04   -2.97       1.45      31.7     NaN
+613    GSK    51.35   1.48    1.16     103.9                     N/A                                       N/A        3.57  58.7  Bull       0.14    1.30       1.14      31.6     NaN
+614   RWTN    22.76   0.02    1.81       3.0                     N/A                                       N/A        0.90  56.2  Bull       0.06    0.41       1.46      31.6     NaN
+615     DD   160.27   2.21    4.73      21.2                     N/A                                       N/A       10.68  67.3  Bull       0.29    6.74       0.83      31.6     NaN
+616    NVO    41.58   0.90    1.49     184.2                     N/A                                       N/A        2.28  57.4  Bull       0.14   -1.42       0.87      31.5     NaN
+617    FSK    11.53   0.96    3.19       3.1                     N/A                                       N/A        4.45  60.4  Bull       0.03    2.38       1.07      31.3     NaN
+618   TMUS   168.72  -2.82    1.49     178.7                     N/A                                       N/A        2.37  55.4  Bull       0.43    6.75       0.65      31.3     NaN
+619   NBIX   172.54  -0.26    3.94      17.5                     N/A                                       N/A        9.31  63.6  Bull       0.39    3.91       0.83      31.3     NaN
+620   MNKD     4.27   0.71    5.17       1.4                     N/A                                       N/A       11.47  66.2  Bull       0.01    8.65       0.87      31.3     NaN
+621   ASND   280.47  -0.01    1.33      18.5                     N/A                                       N/A        9.15  63.4  Bull       0.52    8.74       0.60      31.3     NaN
+622   PCOR    81.31   0.77    9.05      12.2                     N/A                                       N/A       19.55  74.7  Bull       0.03    7.55       1.38      31.1     NaN
+623   SIBN    25.94  -0.61    4.64       1.2                     N/A                                       N/A       15.03  67.8  Bull       0.04    3.97       0.95      30.9     NaN
+624    OMC    92.27  -0.83    1.73      25.2                     N/A                                       N/A        8.60  64.6  Bull       0.23    5.44       0.46      30.8     NaN
+625   ALGT    96.42  -0.10    5.07       2.6                     N/A                                       N/A       11.46  59.9  Bear      -0.34   18.26       0.80      30.7     NaN
+626   SHAK    77.50   0.40    1.28       3.3                     N/A                                       N/A        8.81  58.6  Bull       0.13    6.43       0.92      30.6     NaN
+627    LPX    79.72   1.48    0.15       5.6                     N/A                                       N/A        8.06  61.5  Bull       0.21    1.56       0.74      30.1     NaN
+628   CHEF   106.97   2.90    5.74       4.7                     N/A                                       N/A        1.02  54.6  Bull       0.32    0.12       1.01      30.1     NaN
+629   CSWC    23.83   0.76    1.53       1.6                     N/A                                       N/A        2.82  60.5  Bull       0.07    1.00       0.70      29.9     NaN
+630    TIC    10.62   3.81   12.50       2.3                     N/A                                       N/A        9.46  58.4  Bull       0.03   -0.75       0.66      29.9     NaN
+631   PLMR   167.91   0.38    0.10       4.4                     N/A                                       N/A       12.09  69.7  Bear      -0.20   16.90       0.83      29.9     NaN
+632   FSCO     5.16  -0.19    1.78       1.0                     N/A                                       N/A        2.63  56.6  Bull       0.02    2.38       0.67      29.9     NaN
+633    CSX    52.68   0.19    3.25      97.1                     N/A                                       N/A        4.81  61.8  Bull       0.14    1.49       0.93      29.8     NaN
+634   LMRI    15.07   3.29    4.87       1.4                     N/A                                       N/A       16.06  65.8  Bear      -0.07   15.04       0.79      29.7     NaN
+635    FOX    60.14  -1.26    3.71      34.1                     N/A                                       N/A        2.86  54.5  Bull       0.16   -2.40       1.11      29.5     NaN
+636      A   181.73  -1.19    1.84      51.2                     N/A                                       N/A        5.33  56.2  Bull       0.46    2.57       0.76      29.4     NaN
+637    APD   323.63   0.82    2.98      72.1                     N/A                                       N/A        5.89  63.2  Bull       0.84    1.49       0.78      29.1     NaN
+638  LILAP    19.59   2.73    5.04       3.6                     N/A                                       N/A        1.87  61.3  Bull       0.06    1.40       0.76      28.8     NaN
+639    WKC    36.97   1.48    2.87       1.9                     N/A                                       N/A        2.33  57.4  Bull       0.10   -2.71       1.13      28.8     NaN
+640    OLN    17.17   3.12    3.25       2.0                     N/A                                       N/A        2.88  55.6  Bull       0.05   -3.89       0.86      28.8     NaN
+641   APPN    56.31  -2.39    2.23       4.0                     N/A                                       N/A       15.69  60.8  Bear      -0.12   13.03       0.94      28.7     NaN
+642    VVX    81.21   3.82   12.92       2.5                     N/A                                       N/A        6.63  60.3  Bull       0.18    4.83       0.62      28.6     NaN
+643   GATX   195.28   1.60    4.83       6.8                     N/A                                       N/A        7.62  64.9  Bull       0.30    2.39       1.40      28.5     NaN
+644   SEZL   156.67   0.98    7.52       5.3                     N/A                                       N/A       11.93  60.1  Bear      -0.28   14.62       0.93      28.3     NaN
+645   FRPT    68.05   2.32    5.67       3.3                     N/A                                       N/A        4.84  56.5  Bull       0.17   -4.54       0.97      28.1     NaN
+646     TS    57.68  -1.18    4.28      30.5                     N/A                                       N/A        1.77  53.2  Bull       0.14    5.41       0.58      28.1     NaN
+647   MAIN    58.34   0.76    1.13       5.5                     N/A                                       N/A        4.46  63.4  Bull       0.15    1.72       0.77      28.0     NaN
+648   AAMI    89.75   1.83    7.86       3.2                     N/A                                       N/A        0.10  51.9  Bull       0.28   -2.04       0.70      27.9     NaN
+649    FSS   116.69   0.09    0.66       7.1                     N/A                                       N/A        1.17  52.7  Bull       0.35   -0.92       0.75      27.9     NaN
+650   ACHC    37.19   5.15    5.15       3.5                     N/A                                       N/A       11.35  60.6  Bear      -0.29   15.32       0.81      27.8     NaN
+651  FWONA   105.88  -0.40    2.65      26.5                     N/A                                       N/A       10.54  70.0  Bear      -0.18   16.31       0.73      27.7     NaN
+652    SCL    68.46   3.01    5.09       1.6                     N/A                                       N/A        5.56  61.6  Bull       0.14   -2.51       1.23      27.5     NaN
+653   NDAQ   111.58  -1.13    4.21      61.9                     N/A                                       N/A        7.98  64.7  Bull       0.22    1.71       0.96      27.5     NaN
+654    DOV   211.75  -0.19    3.38      28.2                     N/A                                       N/A        4.38  59.5  Bull       0.53   -0.17       0.87      27.0     NaN
+655   TXRH   195.54   2.00    6.12      12.8                     N/A                                       N/A        7.96  64.1  Bull       0.42   -0.06       0.98      27.0     NaN
+656    CAE    28.88   0.42    4.49       9.2                     N/A                                       N/A        8.97  69.2  Bull       0.03    6.10       1.08      26.5     NaN
+657   ECCV    24.69   0.73    2.28       1.5                     N/A                                       N/A        2.00  64.2  Bull       0.04    2.02       1.38      26.4     NaN
+658    OGS    85.55  -0.09    2.32       5.4                     N/A                                       N/A        7.26  66.6  Bull       0.10    4.90       1.13      26.4     NaN
+659   AMGN   477.52  -1.01    1.76     258.4                     N/A                                       N/A        7.40  61.2  Bull       1.18    0.38       0.58      26.3     NaN
+660    OIG    10.37  -1.89    4.85       1.0                     N/A                                       N/A        2.79  54.4  Bull       0.02    2.93       1.40      26.3     NaN
+661   VRNS    50.02   1.69    1.21       5.8                     N/A                                       N/A        3.48  62.7  Bull       0.01    2.50       2.48      26.2     NaN
+662  LBTYK    10.35  -1.62    1.27       3.4                     N/A                                       N/A        8.25  63.5  Bull       0.00   10.81       1.07      25.9     NaN
+663    DXC    15.38   3.01    2.81       2.4                     N/A                                       N/A       10.50  59.0  Bull       0.02    3.36       0.82      25.6     NaN
+664   REYN    25.91   1.41    1.29       5.5                     N/A                                       N/A        7.69  63.1  Bull       0.02    4.07       1.31      25.3     NaN
+665   LGND   309.14  -1.66    0.49       6.2                     N/A                                       N/A        1.87  52.0  Bull       0.77   -2.21       0.82      25.1     NaN
+666   NSIT   165.18   3.40    4.06       4.8                     N/A                                       N/A        2.90  52.8  Bull       0.22   -5.94       1.70      25.1     NaN
+667   MSGK   320.16  -1.26    0.99       7.7                     N/A                                       N/A        3.28  56.5  Bull       0.70   -1.49       0.97      25.0     NaN
+668   STGW    11.62  -1.11    5.54       2.9                     N/A                                       N/A       13.85  63.0  Bull       0.01    5.64       0.90      25.0     NaN
+669    PEG    76.80   0.31    2.14      38.3                     N/A                                       N/A        4.24  65.7  Bull       0.08    4.89       1.29      25.0     NaN
+670   ELAN    27.27   1.64    3.93      13.6                     N/A                                       N/A        9.17  64.9  Bear      -0.03    7.74       1.50      24.8     NaN
+671    CLX   111.99   1.66    0.95      13.6                     N/A                                       N/A       13.17  68.7  Bear      -0.23   12.94       0.64      24.8     NaN
+672    GDV    28.62  -0.38    3.36       2.6                     N/A                                       N/A        0.70  54.2  Bull       0.08   -1.48       0.58      24.6     NaN
+673   SYRE   103.60  -2.61    1.21       9.8                     N/A                                       N/A        6.41  54.5  Bull       0.14    4.60       0.88      24.5     NaN
+674   SBRA    21.56   2.18    1.89       5.6                     N/A                                       N/A        6.66  66.1  Bull       0.03    3.74       0.77      24.5     NaN
+675    CNX    36.18  -2.03    0.58       5.2                     N/A                                       N/A        1.55  51.7  Bull       0.08    0.70       0.78      24.4     NaN
+676   TRUP    37.70  -0.16    3.37       1.6                     N/A                                       N/A       16.45  66.1  Bear      -0.07   11.95       0.50      24.4     NaN
+677    NSP    49.51  -0.64    1.63       1.9                     N/A                                       N/A        1.11  51.7  Bull       0.09   -3.01       1.31      24.3     NaN
+678     DE   665.79   3.14    3.86     179.5                     N/A                                       N/A        1.98  54.2  Bull       1.63   -1.58       0.72      24.1     NaN
+679   GKOS   263.79  -0.61    1.50      15.6                     N/A                                       N/A       20.41  69.5  Bear      -0.26    6.93       0.85      24.0     NaN
+680    HUN     9.42   3.29    2.37       1.7                     N/A                                       N/A        2.75  55.3  Bull       0.02   -4.42       0.84      23.9     NaN
+681    TEL   216.41   1.61    2.33      62.1                     N/A                                       N/A        1.62  52.3  Bull       0.56   -1.37       0.60      23.8     NaN
+682    CXT    57.82   5.18    8.92       3.3                     N/A                                       N/A        6.55  57.4  Bull       0.08   -5.86       1.22      23.6     NaN
+683    TRN    30.85  -0.71    2.19       2.4                     N/A                                       N/A        6.34  59.7  Bull       0.05   -3.32       0.96      23.5     NaN
+684  WTFCN    25.87  -0.31    1.85       1.7                     N/A                                       N/A        1.17  59.3  Bull       0.06    1.41       0.70      23.5     NaN
+685     VZ    47.43  -0.82    0.32     196.5                     N/A                                       N/A        2.85  58.9  Bull       0.09    2.73       0.68      23.5     NaN
+686    KKR    96.76   0.62    2.83      86.3                     N/A                                       N/A        1.53  54.7  Bull       0.20   -4.32       0.95      23.4     NaN
+687    OSW    32.56   0.87    4.73       3.3                     N/A                                       N/A       13.70  66.1  Bear      -0.09    4.27       1.48      23.4     NaN
+688    ESQ   132.40  -1.17    1.18       1.6                     N/A                                       N/A        4.55  57.9  Bull       0.11    4.12       1.30      23.2     NaN
+689    BHC     8.87   0.91    4.11       3.3                     N/A                                       N/A       16.95  64.0  Bear      -0.04    6.35       0.99      23.1     NaN
+690     CP    96.00  -0.01    3.02      83.5                     N/A                                       N/A        4.99  63.5  Bull       0.18    1.68       0.69      23.1     NaN
+691    AQN     5.83   0.34    1.39       4.5                     N/A                                       N/A        5.28  65.8  Bull       0.01    3.37       0.92      23.0     NaN
+692    ELS    63.37   0.06    0.25      12.3                     N/A                                       N/A        2.96  59.5  Bull       0.11    1.39       0.97      22.9     NaN
+693   MRVI     7.56   0.00   10.12       2.0                     N/A                                       N/A        3.27  53.2  Bull       0.02   -2.07       0.84      22.9     NaN
+694     WY    20.77   0.78    1.22      15.0                     N/A                                       N/A        0.92  55.2  Bull       0.05   -4.51       0.83      22.9     NaN
+695    POR    46.84   0.49    0.52       5.6                     N/A                                       N/A        1.87  60.3  Bull       0.08    1.83       0.94      22.8     NaN
+696   CDRE    32.77   3.77    6.57       1.4                     N/A                                       N/A        7.98  58.7  Bear      -0.09    6.26       1.50      22.7     NaN
+697      D    69.83  -0.16    2.71      61.4                     N/A                                       N/A        5.06  67.6  Bull       0.11    0.11       1.04      22.5     NaN
+698    AHR    60.65   2.21    0.68      14.1                     N/A                                       N/A        7.96  64.8  Bear      -0.04    7.59       1.28      22.3     NaN
+699    CET    53.57  -0.96    1.67      13.0                     N/A                                       N/A        1.30  53.8  Bull       0.13   -0.22       0.61      22.2     NaN
+700   FOXA    67.13  -1.26    3.87      38.0                     N/A                                       N/A        2.59  53.9  Bull       0.17   -3.62       0.41      22.2     NaN
+701    EPD    36.90  -2.38    2.33      79.6                     N/A                                       N/A        0.25  51.3  Bull       0.07    0.52       0.86      22.0     NaN
+702   APLE    20.10   1.46    3.07       4.7                     N/A                                       N/A        9.67  67.7  Bear      -0.03    7.24       1.18      21.9     NaN
+703   CPAY   463.55   0.13    2.03      29.7                     N/A                                       N/A        7.95  63.0  Bear      -0.22   10.74       0.86      21.9     NaN
+704  LBTYB    12.71  -2.23    3.50       4.3                     N/A                                       N/A        2.65  53.1  Bull       0.02    8.08       0.08      21.8     NaN
+705    PVH   100.11   6.06    3.27       4.6                     N/A                                       N/A       12.33  61.5  Bear      -0.05    2.93       1.52      21.8     NaN
+706   PRMB    23.48   1.34    1.21       8.5                     N/A                                       N/A        6.76  61.4  Bear      -0.14   12.27       0.72      21.6     NaN
+707    PDI    14.20  -1.11    1.36       3.5                     N/A                                       N/A        0.31  52.1  Bull       0.03   -2.82       0.70      21.6     NaN
+708   USFD   113.43   1.23    1.59      24.4                     N/A                                       N/A        7.52  65.6  Bull       0.12    3.18       0.86      21.5     NaN
+709   HWKN   159.15   0.36    2.80       3.3                     N/A                                       N/A        9.42  67.9  Bull       0.14    2.17       0.98      21.4     NaN
+710    DEO   104.19   0.57    2.39      63.4                     N/A                                       N/A        8.65  65.2  Bull       0.02    6.64       1.07      21.4     NaN
+711     KD    17.28   3.16    4.35       3.8                     N/A                                       N/A       15.84  63.6  Bear      -0.01    2.61       1.29      21.3     NaN
+712   SEIC   107.97   1.58    4.87      12.8                     N/A                                       N/A        2.65  57.4  Bull       0.16   -0.60       1.10      21.1     NaN
+713    COP   137.51  -2.25    1.84     162.6                     N/A                                       N/A        0.61  49.1  Bull       0.26    1.08       0.78      21.1     NaN
+714    UDR    37.07   1.06    1.09      11.7                     N/A                                       N/A        3.59  62.5  Bull       0.03   -0.01       1.70      21.0     NaN
+715  VLYPN    25.13  -0.99    0.80      13.8                     N/A                                       N/A        0.12  52.0  Bull       0.04   -0.42       1.29      20.9     NaN
+716    NEE    87.44  -0.03    3.13     183.5                     N/A                                       N/A        5.19  68.4  Bull       0.14   -0.42       0.80      20.8     NaN
+717    EQH    53.99  -1.24    1.52      14.4                     N/A                                       N/A        1.46  51.2  Bull       0.10   -3.22       0.79      20.8     NaN
+718  LILAK     9.55  -3.73    1.65       1.8                     N/A                                       N/A        6.17  54.1  Bear      -0.02   10.92       0.81      20.8     NaN
+719   RPRX    72.30   0.36    2.45      41.5                     N/A                                       N/A       10.02  69.5  Bear      -0.02    7.38       0.99      20.7     NaN
+720   CRCT     9.20  -0.22    4.55       1.9                     N/A                                       N/A       20.92  68.7  Bear      -0.01    3.60       0.85      20.7     NaN
+721    WWW    25.47  -0.16    0.51       2.1                     N/A                                       N/A       13.14  61.2  Bear      -0.05    8.38       0.68      20.6     NaN
+722   MANE   136.12   0.20    8.00       5.7                     N/A                                       N/A        6.64  54.2  Bull       0.25   -0.29       0.49      20.5     NaN
+723   SPOT   629.89  -0.77    2.18     132.8                     N/A                                       N/A        9.10  63.2  Bull       0.89    0.36       0.68      20.5     NaN
+724  FWONK   109.79  -0.64    2.45      27.6                     N/A                                       N/A        8.01  66.1  Bear      -0.11   10.98       0.64      20.4     NaN
+725   CRBG    35.03  -1.35    1.16      15.4                     N/A                                       N/A        1.22  50.6  Bull       0.06   -3.34       1.02      20.4     NaN
+726  POWWP    24.09   0.00    0.44       2.7                     N/A                                       N/A        2.30  59.9  Bull       0.06    2.76       0.00      20.3     NaN
+727   AVNT    46.42   1.95    2.22       4.3                     N/A                                       N/A        7.05  59.6  Bull       0.07   -3.01       0.68      20.2     NaN
+728    ARX    20.00   0.15    0.45       4.3                     N/A                                       N/A        2.20  69.0  Bear      -0.00    0.76       2.20      20.2     NaN
+729    AER   177.62   0.26    5.24      27.4                     N/A                                       N/A        9.85  68.4  Bear      -0.11    7.43       0.94      20.1     NaN
+730    RPC     9.98   1.53    2.98       1.1                     N/A                                       N/A        9.88  64.9  Bull       0.00    3.52       1.17      20.0     NaN
+731    TDG  1219.12   1.32    5.94      66.5                     N/A                                       N/A        4.26  60.0  Bull       2.42    0.18       0.44      19.9     NaN
+732    FER    62.33  -0.62    5.43      44.8                     N/A                                       N/A        7.96  65.1  Bull       0.01    7.44       0.91      19.9     NaN
+733   IBTA    58.45  -0.81    7.70       1.4                     N/A                                       N/A       13.78  61.9  Bear      -0.19   -7.27       1.56      19.9     NaN
+734   LION    14.03  -1.54    2.86       4.2                     N/A                                       N/A        8.04  59.0  Bear      -0.03   10.30       0.67      19.9     NaN
+735    CNI   128.80  -0.39    1.90      77.2                     N/A                                       N/A        3.30  59.9  Bull       0.21   -0.13       0.80      19.8     NaN
+736   REGN  1001.37   0.28    1.99     103.6                     N/A                                       N/A       12.75  67.2  Bear      -0.15    7.71       0.68      19.8     NaN
+737   VTMX    35.45  -0.03    2.75       3.1                     N/A                                       N/A        0.39  49.4  Bear      -0.14   -4.22       2.35      19.7     NaN
+738    RCL   333.10   0.74    6.05      89.1                     N/A                                       N/A        9.31  60.6  Bull       0.44   -0.02       0.69      19.7     NaN
+739    MMM   190.97  -0.49    0.60      98.7                     N/A                                       N/A        6.73  63.3  Bull       0.29   -1.12       0.69      19.6     NaN
+740    TTD    14.78   1.37    4.90       7.0                     N/A                                       N/A        5.28  55.9  Bear      -0.04   11.72       0.62      19.6     NaN
+741   EXPO    92.63  -0.76    0.95       4.4                     N/A                                       N/A       13.27  73.7  Bear      -0.18    5.95       0.80      19.3     NaN
+742     AS    31.09   0.10    0.58      17.3                     N/A                                       N/A        3.13  55.3  Bull       0.05   -3.00       0.65      19.3     NaN
+743   RYTM   120.39   0.35    0.86       8.3                     N/A                                       N/A       12.74  62.5  Bear      -0.03    8.77       0.50      19.3     NaN
+744   ENSG   187.81   0.30    3.19      11.0                     N/A                                       N/A        4.26  59.0  Bull       0.27   -0.27       0.85      19.3     NaN
+745    FDX   324.91   0.28    5.19      76.1                     N/A                                       N/A        4.25  60.0  Bull       0.40   -1.36       1.03      19.3     NaN
+746   APOS    25.06  -0.79    1.31      14.3                     N/A                                       N/A        0.94  55.5  Bull       0.04    0.23       0.77      19.2     NaN
+747   RVTY   155.86  -0.52    3.34      17.4                     N/A                                       N/A        3.65  53.1  Bull       0.27   -2.24       0.65      19.2     NaN
+748  UMBFO    25.57  -0.51    1.23       1.9                     N/A                                       N/A        0.48  56.1  Bull       0.06    0.59       0.36      19.1     NaN
+749   CALY    17.28   2.86    7.73       3.0                     N/A                                       N/A        8.41  60.5  Bear      -0.04    4.10       1.30      19.1     NaN
+750    GIC    45.85  -0.41    3.94       1.7                     N/A                                       N/A        6.11  60.9  Bull       0.06   -0.90       0.79      18.9     NaN
+751  BRKRP   444.80  -0.60    7.81      67.9                     N/A                                       N/A        2.19  52.4  Bull       0.35   -3.41       1.47      18.9     NaN
+752   LIVN    97.08  -0.11    3.21       5.3                     N/A                                       N/A       11.50  68.6  Bull       0.06    3.07       0.66      18.7     NaN
+753    LHX   269.82   1.26    3.03      50.2                     N/A                                       N/A        3.43  58.2  Bull       0.30    3.88       0.65      18.7     NaN
+754    LOW   238.08   0.68    1.03     133.6                     N/A                                       N/A       10.00  69.9  Bull       0.15    3.79       0.66      18.6     NaN
+755    CVX   212.33  -1.55    0.65     417.3                     N/A                                       N/A        0.06  48.5  Bull       0.40   -1.32       0.61      18.4     NaN
+756   ESAB    83.68   0.54    4.37       5.2                     N/A                                       N/A        8.51  60.8  Bull       0.02    6.79       0.61      18.2     NaN
+757    SMA    40.82   1.64    1.57       2.3                     N/A                                       N/A       10.61  66.9  Bear      -0.09    7.38       0.66      18.2     NaN
+758   AQNB    25.76  -0.27    1.42      19.8                     N/A                                       N/A        0.61  54.2  Bull       0.06    0.74       0.25      18.2     NaN
+759   ABNB   182.18  -1.16    5.83     107.0                     N/A                                       N/A        4.51  55.5  Bull       0.21    3.29       0.54      18.1     NaN
+760     PG   175.15   0.48    1.11     405.9                     N/A                                       N/A        7.58  68.7  Bear      -0.16    4.68       1.14      18.0     NaN
+761   COST  1095.26   0.46    0.78     485.4                     N/A                                       N/A        8.14  67.3  Bear      -2.56    7.60       0.75      17.9     NaN
+762   AMPH    29.50  -3.09    1.30       1.3                     N/A                                       N/A        7.66  55.3  Bear      -0.04    5.28       1.03      17.7     NaN
+763    LTH    49.62   2.29    3.79      11.1                     N/A                                       N/A       10.11  64.2  Bull       0.01    4.71       0.83      17.7     NaN
+764   WTRG    46.89   1.30    1.43      13.4                     N/A                                       N/A        8.03  65.1  Bear      -0.03    4.74       1.07      17.6     NaN
+765   CCEP   121.00   2.15    2.55      53.0                     N/A                                       N/A        7.97  66.9  Bear      -0.05    5.90       0.92      17.5     NaN
+766    EPC    29.06   1.64    1.29       1.3                     N/A                                       N/A        3.51  56.1  Bull       0.04   -1.51       0.78      17.4     NaN
+767   LILA     9.54  -3.93    1.38       1.8                     N/A                                       N/A        5.75  53.4  Bear      -0.02   10.16       0.53      17.4     NaN
+768   CBOE   369.73   0.24    5.35      41.3                     N/A                                       N/A       10.30  63.5  Bear      -1.52    7.37       0.57      17.3     NaN
+769   EXLS    45.11   0.89    0.02       6.8                     N/A                                       N/A        9.65  62.5  Bull       0.01    4.62       0.83      17.3     NaN
+770   PYPL    58.03  -1.63    0.38      48.2                     N/A                                       N/A        1.80  51.3  Bull       0.07   -3.60       0.91      17.1     NaN
+771    IQV   260.73  -0.16    3.83      43.0                     N/A                                       N/A        0.24  50.6  Bull       0.36   -1.16       0.88      17.1     NaN
+772    AEP   130.30   0.01    2.12      71.0                     N/A                                       N/A        3.11  62.2  Bull       0.17    1.59       0.54      17.0     NaN
+773    EYE    18.40   2.51    5.93       1.4                     N/A                                       N/A        5.02  56.6  Bull       0.01    2.56       0.94      17.0     NaN
+774   PCTY   183.14  -0.31    2.12       9.5                     N/A                                       N/A        8.72  62.0  Bear      -0.10    7.12       0.67      17.0     NaN
+775    RTO    25.00   0.24    0.48      12.6                     N/A                                       N/A        6.25  66.4  Bull       0.01    3.43       0.76      16.8     NaN
+776   CROX   164.61   0.72    2.93       7.5                     N/A                                       N/A       13.51  66.2  Bear      -0.80    2.98       0.82      16.6     NaN
+777   VMRK    65.44   0.46    0.17      50.7                     N/A                                       N/A        2.82  58.6  Bull       0.04    2.70       0.97      16.5     NaN
+778   FERG   260.63   0.31    1.42      50.5                     N/A                                       N/A        7.53  60.9  Bull       0.11    5.25       0.55      16.5     NaN
+779   MPLX    56.96  -0.51    1.21      57.7                     N/A                                       N/A        0.46  52.5  Bull       0.06    3.48       0.62      16.5     NaN
+780    RPM   107.85   1.19    0.37      13.8                     N/A                                       N/A        4.02  59.8  Bull       0.13   -1.10       0.69      16.5     NaN
+781  FTAIM    26.40   0.04    0.20       2.7                     N/A                                       N/A        0.93  55.2  Bull       0.04   -0.02       0.69      16.5     NaN
+782    ACN   249.70   6.06    3.83     166.9                     N/A                                       N/A        9.49  57.4  Bear      -0.61   -5.51       1.39      16.4     NaN
+783  OXLCL    23.87   0.04    0.55       4.1                     N/A                                       N/A        0.36  55.2  Bull       0.04    0.29       0.61      16.2     NaN
+784    RXO    29.61   1.16    1.06       4.9                     N/A                                       N/A        8.04  66.4  Bull       0.00    4.26       0.93      16.2     NaN
+785   HCXY    24.29   0.04    0.33       4.4                     N/A                                       N/A        0.17  51.9  Bull       0.03   -0.25       0.86      16.2     NaN
+786    GIB    84.29   1.13    1.15      17.4                     N/A                                       N/A        7.15  64.8  Bull       0.03    2.63       0.89      16.2     NaN
+787      V   430.33  -0.64    1.40     775.6                     N/A                                       N/A        5.92  60.2  Bull       0.41   -1.25       0.77      16.1     NaN
+788   APOG    48.50   2.13    2.19       1.0                     N/A                                       N/A        9.43  61.9  Bull       0.02    1.06       0.97      16.1     NaN
+789   PRCH    21.80  -2.02    1.44       2.9                     N/A                                       N/A       11.25  57.2  Bear      -0.02    1.11       1.12      16.1     NaN
+790    SHO    13.28   0.99    3.27       2.3                     N/A                                       N/A        6.90  64.5  Bear      -0.01    2.08       1.26      16.0     NaN
+791    EIX    64.20   1.05    1.28      24.7                     N/A                                       N/A        5.88  68.4  Bull       0.02    4.42       0.77      16.0     NaN
+792    NYT    71.86   1.41    0.22      11.5                     N/A                                       N/A        3.32  55.8  Bear      -0.08    8.06       0.76      16.0     NaN
+793   HEPS     2.72   4.21    7.51       1.2                     N/A                                       N/A        1.55  55.0  Bull       0.00   -2.86       1.45      15.9     NaN
+794    CHH   124.97   0.32    2.55       5.6                     N/A                                       N/A        8.52  65.3  Bear      -0.02    3.86       0.93      15.8     NaN
+795    UNP   301.96  -0.52    1.20     179.4                     N/A                                       N/A        2.64  55.9  Bull       0.31   -2.13       0.87      15.8     NaN
+796   AHCO     7.74  -0.13    3.48       1.1                     N/A                                       N/A       10.68  64.9  Bear      -0.02    5.88       0.54      15.7     NaN
+797  ADAMI    24.62  -0.55    2.05       2.2                     N/A                                       N/A        0.17  54.0  Bull       0.05   -0.66       0.21      15.6     NaN
+798    RHP   140.02   1.55    2.98       9.7                     N/A                                       N/A        6.16  63.6  Bear      -0.03    2.68       1.19      15.6     NaN
+799   IDXX   712.05  -1.23    0.37      56.1                     N/A                                       N/A       11.76  63.0  Bear      -3.53    1.93       0.92      15.5     NaN
+800    AIN    68.29   0.41    4.15       1.9                     N/A                                       N/A        4.61  57.9  Bull       0.05   -5.18       0.94      15.4     NaN
+801    MIY    12.20   1.41    2.26       1.8                     N/A                                       N/A        2.28  58.1  Bull       0.01   -1.00       0.76      15.3     NaN
+802     TW   131.90  -0.00    3.12      30.6                     N/A                                       N/A        8.76  70.8  Bear      -0.34    3.98       0.82      15.2     NaN
+803    CHD   113.48   0.54    0.15      26.8                     N/A                                       N/A        5.89  61.2  Bear      -0.31    1.57       1.27      15.1     NaN
+804     SO    96.15   0.27    1.21     111.9                     N/A                                       N/A        4.82  65.0  Bull       0.04    4.10       0.68      15.0     NaN
+805   ALLE   192.74   0.50    0.28      16.3                     N/A                                       N/A        8.23  63.4  Bear      -0.75    0.03       1.29      14.9     NaN
+806    XHR    22.46   0.31    3.69       2.1                     N/A                                       N/A        8.38  67.9  Bear      -0.05    2.56       0.97      14.8     NaN
+807    GEN    31.32  -0.41    3.81      18.6                     N/A                                       N/A       10.42  63.7  Bear      -0.04    1.81       0.93      14.7     NaN
+808   MSEX    58.70   0.63    0.82       1.1                     N/A                                       N/A        3.71  62.2  Bull       0.04   -0.18       1.00      14.7     NaN
+809   TBBB    67.51  -0.40    2.94       8.0                     N/A                                       N/A       10.29  61.1  Bear      -0.41    3.75       0.68      14.6     NaN
+810   PRGO    16.11   0.31    0.62       2.2                     N/A                                       N/A        5.32  53.9  Bear      -0.03    3.61       0.99      14.5     NaN
+811   POOL   219.29   0.81    0.81       7.8                     N/A                                       N/A        9.67  62.5  Bear      -0.92    0.61       1.08      14.5     NaN
+812    BBY   104.43   0.59    1.80      21.8                     N/A                                       N/A        7.46  59.2  Bull       0.03    3.03       0.70      14.4     NaN
+813    HTO    60.39   1.46    1.70       2.9                     N/A                                       N/A        1.05  54.7  Bull       0.06   -2.93       0.88      14.4     NaN
+814   CASY   710.59   1.24    1.77      26.3                     N/A                                       N/A        2.59  56.9  Bear      -0.35    5.30       0.91      14.2     NaN
+815    IHG   180.79   1.32    3.05      26.6                     N/A                                       N/A        5.53  62.1  Bear      -0.22    2.72       1.04      14.2     NaN
+816    AWK   155.28   1.24    1.60      30.9                     N/A                                       N/A        7.80  64.9  Bear      -0.05    4.40       0.69      14.1     NaN
+817   HLNE    89.05   0.47    4.36       5.0                     N/A                                       N/A        0.76  52.0  Bull       0.07   -6.25       0.93      14.0     NaN
+818    OGE    52.09   0.37    1.36      10.8                     N/A                                       N/A        5.33  66.6  Bear      -0.08    2.88       1.02      14.0     NaN
+819   HTHT    52.53  -1.68    1.55      16.2                     N/A                                       N/A        7.64  59.0  Bear      -0.13    4.58       0.68      14.0     NaN
+820   ARCC    19.13   0.42    0.95      13.8                     N/A                                       N/A        0.88  54.0  Bull       0.02   -1.70       0.91      14.0     NaN
+821   LYFT    17.02  -2.30    0.29       6.4                     N/A                                       N/A        1.81  50.7  Bull       0.02   -9.18       0.71      13.9     NaN
+822   SMPL    12.75   2.00    4.34       1.1                     N/A                                       N/A        9.06  59.4  Bear      -0.02   -4.06       1.10      13.7     NaN
+823   SAFT   103.91   0.00    0.27       1.5                     N/A                                       N/A        1.38  72.9  Bull       0.01    0.46       1.45      13.7     NaN
+824    ADT     9.93   0.00    0.40       7.3                     N/A                                       N/A       13.33  79.0  Bear      -0.11    0.30       0.81      13.7     NaN
+825     LH   376.57  -1.17    2.07      30.6                     N/A                                       N/A        7.43  63.2  Bear      -1.00    2.59       0.88      13.6     NaN
+826  WSBCO    25.33  -1.09    0.40       2.4                     N/A                                       N/A        0.27  50.6  Bull       0.01    0.52       1.17      13.6     NaN
+827   HAYW    16.89   0.84    1.32       3.5                     N/A                                       N/A       11.14  64.2  Bear      -0.08   -0.53       0.97      13.6     NaN
+828    AYI   333.43   5.47    5.20       9.9                     N/A                                       N/A        3.98  58.6  Bear      -0.37   -1.19       1.36      13.3     NaN
+829   LOAR    72.30   3.42    9.33       6.8                     N/A                                       N/A        6.39  58.9  Bear      -0.06    3.70       0.76      13.2     NaN
+830    RYZ    29.02   3.97    5.70       1.5                     N/A                                       N/A        4.09  53.1  Bull       0.00   -7.87       1.24      13.2     NaN
+831     MA   666.83  -0.80    1.04     580.9                     N/A                                       N/A        6.16  60.5  Bull       0.30   -0.87       0.82      13.1     NaN
+832    TPR   131.94   0.24    1.81      25.9                     N/A                                       N/A        5.01  58.1  Bull       0.01    5.29       0.57      13.0     NaN
+833   MSCI   656.21  -1.75    3.67      46.9                     N/A                                       N/A        6.47  59.1  Bear      -0.29   -2.38       1.16      12.9     NaN
+834   WING   163.02  -0.95    9.54       4.4                     N/A                                       N/A       13.20  58.8  Bear      -0.48   -2.54       0.76      12.9     NaN
+835   BRKR    61.46  -0.21    8.51       9.4                     N/A                                       N/A        2.78  52.7  Bull       0.04   -3.65       0.79      12.9     NaN
+836     RS   419.52  -0.74    0.89      21.3                     N/A                                       N/A        1.06  50.4  Bear      -0.08   -4.79       1.49      12.9     NaN
+837    MAS    87.01   0.74    0.09      16.8                     N/A                                       N/A        8.78  64.7  Bear      -0.21    0.60       0.93      12.7     NaN
+838   MGRC   127.58   1.33    6.85       3.1                     N/A                                       N/A        5.63  58.7  Bull       0.09   -3.97       0.59      12.5     NaN
+839    CME   317.08  -2.02    1.71     113.5                     N/A                                       N/A        5.81  59.6  Bear      -0.03    2.86       0.81      12.5     NaN
+840    AWR    89.61   0.63    0.76       3.6                     N/A                                       N/A        3.55  65.4  Bull       0.01    1.75       0.96      12.4     NaN
+841   ALRM    67.14  -1.15    1.62       3.3                     N/A                                       N/A        6.68  58.2  Bear      -0.18   -1.21       1.08      12.4     NaN
+842   SIRI    33.37   0.12    2.65      11.2                     N/A                                       N/A       10.13  67.5  Bear      -0.03    0.73       0.79      12.4     NaN
+843   BRZE    46.61   0.02    0.43       5.3                     N/A                                       N/A       13.72  79.0  Bear      -0.53    1.11       0.53      12.4     NaN
+844   XMTR   114.22  -1.46    6.50       6.6                     N/A                                       N/A        7.16  53.8  Bear      -0.30    0.62       0.97      12.3     NaN
+845    AGL    98.85   7.08   12.91       1.7                     N/A                                       N/A        5.09  54.5  Bear      -0.91    2.72       0.84      12.3     NaN
+846    HRI   157.36   4.46   15.16       5.3                     N/A                                       N/A        6.26  55.4  Bear      -0.32   -0.66       1.09      12.2     NaN
+847   FIGS    21.56  -4.05    3.26       3.6                     N/A                                       N/A       10.50  53.6  Bear      -0.07   -1.73       0.83      12.2     NaN
+848   HNGE   117.14  -1.05    7.41       9.5                     N/A                                       N/A        8.05  56.4  Bear      -0.22   -3.09       0.95      11.9     NaN
+849   WDFC   228.34   1.21    0.41       3.1                     N/A                                       N/A        4.74  57.7  Bear      -0.22   -2.00       1.12      11.7     NaN
+850   MGEE    79.79  -0.05    0.36       3.0                     N/A                                       N/A        4.22  63.9  Bear      -0.11    3.49       0.73      11.7     NaN
+851   HCSG    25.58  -0.58    0.59       1.7                     N/A                                       N/A        6.41  58.8  Bear      -0.06   -3.62       1.02      11.7     NaN
+852     CE    47.66   5.49    4.89       5.2                     N/A                                       N/A        1.07  51.5  Bear      -0.16   -4.20       1.34      11.7     NaN
+853    ETR   110.13   0.42    2.62      52.6                     N/A                                       N/A        2.75  58.3  Bull       0.02   -0.98       1.08      11.6     NaN
+854    OGN    13.93   0.00    0.51       3.7                     N/A                                       N/A        0.85  62.5  Bear      -0.00    0.87       1.23      11.6     NaN
+855    XEL    82.41   0.48    1.60      52.9                     N/A                                       N/A        4.75  66.0  Bear      -0.04    2.37       0.79      11.4     NaN
+856    SJM   132.58   0.52    1.94      14.2                     N/A                                       N/A        3.83  55.2  Bear      -0.41    0.97       1.00      11.3     NaN
+857    SWK   109.36  -2.23    0.90      16.3                     N/A                                       N/A        5.55  53.9  Bear      -0.63   -6.87       1.03      11.3     NaN
+858    LUV    47.13   1.88    2.57      23.1                     N/A                                       N/A        6.57  59.1  Bear      -0.04    1.53       0.77      11.3     NaN
+859   CERT    11.13  -5.44    3.15       1.7                     N/A                                       N/A        6.69  52.3  Bear      -0.05    0.36       0.90      11.2     NaN
+860   FTDR    95.23   0.18    1.45       6.4                     N/A                                       N/A        7.71  60.5  Bear      -0.39    2.55       0.57      11.2     NaN
+861   VTRS    19.87   0.56    0.20      22.8                     N/A                                       N/A        4.71  54.1  Bear      -0.12    4.02       0.58      11.2     NaN
+862    TTC   106.61   0.35    0.65      10.1                     N/A                                       N/A        3.52  58.1  Bear      -0.02   -0.82       1.12      11.1     NaN
+863   EVRG    88.26   0.09    0.56      20.7                     N/A                                       N/A        4.01  64.5  Bear      -0.08    3.24       0.70      11.1     NaN
+864    HLT   368.93  -1.25    0.79      82.1                     N/A                                       N/A        4.05  55.1  Bear      -1.12   -1.98       1.09      11.1     NaN
+865    IHS     8.49   0.47    0.59       2.8                     N/A                                       N/A        0.71  60.6  Bull       0.00    0.12       0.93      11.0     NaN
+866   SLAB   222.43   0.06    0.61       7.4                     N/A                                       N/A        0.48  56.4  Bull       0.13    0.19       0.77      10.9     NaN
+867      H   190.36  -0.74    2.11      17.8                     N/A                                       N/A        5.37  58.0  Bear      -0.43    0.18       0.96      10.9     NaN
+868    RLJ    12.93  -1.15    3.19       2.0                     N/A                                       N/A        5.23  57.8  Bear      -0.03    1.65       0.79      10.8     NaN
+869    HST    25.66   0.27    3.14      17.6                     N/A                                       N/A        4.61  58.9  Bear      -0.01   -1.72       1.02      10.8     NaN
+870   AMZN   258.78  -1.41    5.87    2797.8                     N/A                                       N/A        0.85  51.0  Bull       0.16   -2.73       0.73      10.7     NaN
+871   SPGI   461.07  -1.48    0.07     133.6                     N/A                                       N/A        3.35  54.3  Bear      -0.74   -4.08       1.08      10.7     NaN
+872   TRNI    25.25   0.04    0.96       1.8                     N/A                                       N/A        0.81  64.7  Bull       0.02    0.40       0.56      10.7     NaN
+873   MEOH    66.14   0.69    5.35       5.1                     N/A                                       N/A        4.09  55.1  Bear      -0.01    1.41       0.87      10.7     NaN
+874    TXN   294.63   3.43    9.05     269.2                     N/A                                       N/A        2.83  52.5  Bull       0.17   -5.41       0.62      10.6     NaN
+875   PMTU    25.30  -0.14    0.76       2.2                     N/A                                       N/A        0.33  54.7  Bull       0.03    0.15       0.39      10.6     NaN
+876    GHC  1260.49   0.48    0.18       5.3                     N/A                                       N/A        3.53  57.8  Bear      -2.05    1.51       0.86      10.5     NaN
+877   SLDE    24.70   4.00    2.24       2.9                     N/A                                       N/A        1.94  50.4  Bear      -0.10   -3.69       1.15      10.5     NaN
+878    TMO   694.51  -1.14    1.31     257.3                     N/A                                       N/A        2.61  52.0  Bear      -0.88   -1.65       1.10      10.5     NaN
+879    LIN   528.14   1.26    0.98     242.6                     N/A                                       N/A        4.07  60.0  Bull       0.02    0.96       0.86      10.4     NaN
+880   ECCC    25.00  -0.02    0.12       1.5                     N/A                                       N/A        2.02  62.6  Bull       0.02    3.25       0.07      10.4     NaN
+881   WELL   250.74   2.24    1.85     183.8                     N/A                                       N/A        4.65  60.8  Bear      -0.11    1.46       0.79      10.4     NaN
+882   SOMN    49.57   0.08    0.83      57.7                     N/A                                       N/A        2.95  60.3  Bull       0.03    1.81       0.32      10.4     NaN
+883   EVER    28.64   0.49    4.87       1.0                     N/A                                       N/A       10.83  58.3  Bear      -0.21   -6.41       0.60      10.4     NaN
+884   FIZZ    38.09   1.49    2.26       3.6                     N/A                                       N/A        7.41  62.6  Bear      -0.11    1.17       0.66      10.3     NaN
+885    FTV    68.00   0.10    2.97      20.2                     N/A                                       N/A        6.98  64.6  Bear      -0.12   -0.39       0.81      10.3     NaN
+886    WMG    32.60  -0.85    0.43      17.1                     N/A                                       N/A        5.66  61.1  Bear      -0.08    0.77       0.79      10.2     NaN
+887    KTB    82.96   0.07    0.31       4.5                     N/A                                       N/A        6.92  58.1  Bear      -0.13    1.22       0.65      10.1     NaN
+888    BLK  1158.36  -0.79    1.45     178.7                     N/A                                       N/A        1.22  49.9  Bear      -3.43   -5.39       1.13      10.0     NaN
+889    WEC   119.33   0.49    0.20      39.3                     N/A                                       N/A        5.52  65.2  Bear      -0.24    1.86       0.64      10.0     NaN
+890    PTC   196.60  -0.14    0.31      21.4                     N/A                                       N/A        6.04  67.8  Bear      -0.80    0.73       0.75      10.0     NaN
+891    RQI    11.62   0.09    0.35       1.6                     N/A                                       N/A        1.36  54.5  Bull       0.00   -2.51       0.83       9.9     NaN
+892    LNT    73.86   0.68    0.98      19.2                     N/A                                       N/A        4.48  62.8  Bear      -0.10    0.12       0.91       9.9     NaN
+893    STZ   144.61   0.50    3.31      24.5                     N/A                                       N/A        6.21  60.2  Bear      -0.45   -0.60       0.82       9.9     NaN
+894    BEN    34.70   0.00    3.27      17.7                     N/A                                       N/A        3.72  55.8  Bear      -0.00    2.45       0.65       9.8     NaN
+895    RZC    25.28  -0.90    0.68       1.6                     N/A                                       N/A        0.27  50.8  Bull       0.01   -1.21       0.80       9.8     NaN
+896   LECO   269.09   1.55    5.34      14.6                     N/A                                       N/A        0.31  51.2  Bear      -0.20   -3.67       1.15       9.7     NaN
+897     FA    22.05  -1.74    2.08       3.8                     N/A                                       N/A        4.52  56.4  Bull       0.01   -1.87       0.41       9.7     NaN
+898    EMA    52.05   0.19    0.87      16.1                     N/A                                       N/A        3.92  63.3  Bear      -0.09    1.46       0.76       9.7     NaN
+899    EPR    60.70   1.45    0.85       4.7                     N/A                                       N/A        4.06  59.4  Bear      -0.07    0.45       0.86       9.7     NaN
+900    HLI   139.09   0.38    2.83       9.7                     N/A                                       N/A        2.36  53.7  Bear      -0.35   -9.25       1.01       9.6     NaN
+901    FDS   324.19  -1.61    0.25      11.4                     N/A                                       N/A        4.15  53.8  Bear      -0.51   -4.92       0.90       9.6     NaN
+902   PACS    46.93   3.53    4.75       7.4                     N/A                                       N/A        2.05  52.1  Bear      -0.14   -6.63       1.03       9.6     NaN
+903    OSK   140.79   3.09    0.28       8.6                     N/A                                       N/A        1.67  52.5  Bull       0.01   -1.42       0.97       9.4     NaN
+904    ROP   485.50  -0.61    0.50      48.1                     N/A                                       N/A        9.34  64.5  Bear      -1.65   -1.37       0.57       9.4     NaN
+905    YUM   166.93   1.07    0.34      44.8                     N/A                                       N/A        6.90  65.8  Bear      -0.10    0.83       0.60       9.3     NaN
+906   AGYS   117.82  -1.46    0.01       3.3                     N/A                                       N/A        2.52  51.1  Bear      -0.31   -3.93       0.97       9.3     NaN
+907    DRH    14.67   0.00    2.30       3.0                     N/A                                       N/A        5.91  60.7  Bear      -0.02    0.27       0.72       9.3     NaN
+908    AZN   186.27  -0.08    1.12     288.9                     N/A                                       N/A        5.50  60.7  Bear      -0.16   -1.45       0.78       9.3     NaN
+909    HAE   122.90  -1.46    2.04       5.6                     N/A                                       N/A        5.38  56.4  Bear      -0.14   -3.55       0.79       9.3     NaN
+910   CVNA    71.04  -2.22    4.72      78.4                     N/A                                       N/A        4.25  53.5  Bull       0.01   -8.41       0.70       9.2     NaN
+911    KAI   288.84   0.15    3.72       3.4                     N/A                                       N/A        2.31  54.2  Bull       0.06   -6.39       0.79       9.2     NaN
+912    TXT    83.67   0.49    3.45      14.2                     N/A                                       N/A        2.21  55.3  Bear      -0.06   -3.44       0.98       9.2     NaN
+913   RELX    40.32  -1.30    0.42      70.4                     N/A                                       N/A        4.58  55.8  Bear      -0.02   -1.85       0.82       9.1     NaN
+914   GSAT    86.49  -0.54    0.72      11.2                     N/A                                       N/A        2.14  57.9  Bear      -0.03    2.26       0.69       9.1     NaN
+915   MANH   256.65  -0.60    1.86      14.9                     N/A                                       N/A        7.97  60.5  Bear      -0.63   -1.44       0.62       9.1     NaN
+916    PNW   104.67   0.47    1.39      12.7                     N/A                                       N/A        2.32  55.1  Bear      -0.16   -0.85       0.94       9.0     NaN
+917    CCL    29.40   0.68    5.00      39.5                     N/A                                       N/A        6.03  55.5  Bear      -0.02   -5.65       0.72       9.0     NaN
+918    RNW     6.93   0.29    0.58       2.5                     N/A                                       N/A        0.81  53.4  Bear      -0.00    0.00       1.03       9.0     NaN
+919    RRX   170.01   2.30    5.93      11.3                     N/A                                       N/A        2.53  53.3  Bear      -0.04   -1.94       0.93       9.0     NaN
+920  HBANL    24.75  -0.60    0.20      49.7                     N/A                                       N/A        0.15  50.5  Bull       0.02    0.24       0.50       9.0     NaN
+921    FMX   127.97   1.06    0.04      43.6                     N/A                                       N/A        1.87  52.6  Bear      -0.47   -1.70       0.96       9.0     NaN
+922    ITW   285.65   0.40    0.20      81.2                     N/A                                       N/A        2.25  55.4  Bear      -0.15   -2.66       0.94       8.9     NaN
+923     ED   120.39   0.85    0.02      44.7                     N/A                                       N/A        4.88  60.6  Bear      -0.38    0.83       0.67       8.9     NaN
+924    HHH    78.86  -1.89    0.32       4.7                     N/A                                       N/A        4.20  52.0  Bear      -0.49   -0.25       0.81       8.9     NaN
+925   QNST    18.83  -3.58    1.62       1.1                     N/A                                       N/A        4.71  53.6  Bear      -0.06   -2.23       0.77       8.8     NaN
+926   ECHO    93.53  -1.41    9.09      27.2                     N/A                                       N/A        0.23  50.6  Bear      -0.06   -5.16       1.04       8.8     NaN
+927    PEB    21.89  -1.62    2.91       2.4                     N/A                                       N/A        5.58  56.7  Bear      -0.03   -1.40       0.71       8.7     NaN
+928   PHIN    70.49   2.55    1.72       2.5                     N/A                                       N/A        4.84  55.5  Bear      -0.61   -1.30       0.75       8.7     NaN
+929    MTD  1697.70   0.28    1.99      33.8                     N/A                                       N/A        3.74  52.2  Bear      -8.74   -1.48       0.81       8.6     NaN
+930    FHI    62.45   1.76    3.88       4.6                     N/A                                       N/A        3.98  57.9  Bear      -0.09   -4.42       0.80       8.6     NaN
+931   PFGC   111.67   0.43    0.75      17.6                     N/A                                       N/A        6.71  61.3  Bear      -0.36    1.92       0.40       8.6     NaN
+932   SBUX   109.40  -0.55    1.54     124.7                     N/A                                       N/A        5.16  59.6  Bear      -0.02    0.32       0.68       8.6     NaN
+933   TXNM    59.21   0.03    0.53       6.5                     N/A                                       N/A        1.25  67.2  Bull       0.01    1.23       0.65       8.6     NaN
+934   BTSG    67.38  -0.38    4.92      13.4                     N/A                                       N/A        3.92  54.2  Bear      -0.27   -3.47       0.79       8.5     NaN
+935    PPL    35.74   0.31    1.02      26.9                     N/A                                       N/A        2.12  58.4  Bear      -0.00    0.06       0.89       8.5     NaN
+936   JBTM   124.99   0.45    1.87       6.4                     N/A                                       N/A        4.77  59.4  Bear      -0.42   -1.01       0.73       8.5     NaN
+937    VAC   111.62  -0.70    4.58       3.8                     N/A                                       N/A        1.28  50.3  Bear      -0.29   -2.44       0.94       8.5     NaN
+938    VTR    88.89   0.68    1.75      47.0                     N/A                                       N/A        1.77  56.5  Bear      -0.05   -0.35       0.90       8.4     NaN
+939    OHI    47.56   1.73    0.44      14.5                     N/A                                       N/A        2.41  56.1  Bear      -0.04   -1.92       0.87       8.4     NaN
+940    DTE   138.73  -0.42    0.70      28.9                     N/A                                       N/A        2.70  59.9  Bear      -0.17    0.87       0.72       8.2     NaN
+941   DUOL   155.98   2.85    1.65       7.4                     N/A                                       N/A        4.57  53.0  Bear      -0.39   -3.28       0.71       8.2     NaN
+942     WU     6.42   1.90    1.10       2.0                     N/A                                       N/A        0.21  52.0  Bear      -0.00   -2.58       0.97       8.2     NaN
+943    MAR   424.05  -0.73    1.99     109.2                     N/A                                       N/A        5.88  60.3  Bear      -1.11   -0.02       0.63       8.2     NaN
+944      J   154.18   1.74    6.22      17.9                     N/A                                       N/A        3.62  54.1  Bear      -0.74   -3.47       0.75       8.1     NaN
+945   EQIX  1016.84   0.66    3.95     100.6                     N/A                                       N/A        0.39  51.9  Bear      -0.78   -3.05       0.94       8.1     NaN
+946    PAG   213.45   0.09    0.15      14.0                     N/A                                       N/A        1.59  63.0  Bear      -0.10    1.23       0.73       8.1     NaN
+947   CPRI    18.01   1.18    0.11       1.9                     N/A                                       N/A        2.12  48.0  Bear      -0.32  -15.17       0.85       8.1     NaN
+948   BEKE    18.46  -1.91    1.21      20.9                     N/A                                       N/A        3.35  54.0  Bull       0.01   -0.59       0.51       8.0     NaN
+949    NGG    82.65   0.54    0.13      83.1                     N/A                                       N/A        2.61  56.1  Bear      -0.09   -1.63       0.80       7.9     NaN
+950    KMB   109.56   0.27    0.10      67.3                     N/A                                       N/A        2.82  54.8  Bear      -0.13    0.71       0.68       7.8     NaN
+951    NRP   119.30   0.00    4.67       1.6                     N/A                                       N/A        4.74  59.1  Bear      -0.04    2.66       0.34       7.8     NaN
+952   PAYO     7.22   0.14    0.42       2.5                     N/A                                       N/A        0.96  61.1  Bull       0.00    0.84       0.54       7.8     NaN
+953     MO    77.13  -0.27    1.11     128.3                     N/A                                       N/A        3.68  55.9  Bear      -0.11   -1.13       0.72       7.8     NaN
+954   YSWY    22.68   1.66   12.61       1.4                     N/A                                       N/A        0.50  51.7  Bear      -0.01  -10.00       0.89       7.7     NaN
+955   PAYC   248.94   0.75    0.59      11.2                     N/A                                       N/A        3.47  53.1  Bear      -0.15   -7.02       0.71       7.7     NaN
+956    HAS   111.86  -1.01    1.16      15.6                     N/A                                       N/A        2.87  48.0  Bear      -1.26   -7.45       0.75       7.7     NaN
+957    ECL   312.30   0.60    1.10      87.6                     N/A                                       N/A        5.07  60.7  Bull       0.02   -0.86       0.55       7.7     NaN
+958    OUT    32.53   0.43    1.34       5.7                     N/A                                       N/A        3.34  54.9  Bear      -0.09    0.15       0.69       7.6     NaN
+959   MKTX   165.72   0.00    0.13       5.8                     N/A                                       N/A        1.57  73.1  Bear      -0.05    0.54       0.75       7.6     NaN
+960    IDA   145.06   0.49    0.90       8.5                     N/A                                       N/A        2.69  58.1  Bear      -0.28   -1.04       0.75       7.6     NaN
+961   FAST    53.61   0.66    1.28      61.5                     N/A                                       N/A        2.68  54.2  Bear      -0.10    0.75       0.64       7.5     NaN
+962   LNTH   102.33   0.52    0.20       6.7                     N/A                                       N/A        1.08  63.3  Bear      -0.03    1.18       0.68       7.4     NaN
+963    MMS    61.97   3.35    1.31       3.3                     N/A                                       N/A        1.06  49.4  Bear      -0.51   -9.08       0.81       7.3     NaN
+964   EXEL    68.80   1.65    2.30      16.8                     N/A                                       N/A        5.65  57.2  Bear      -0.25   -5.43       0.54       7.3     NaN
+965    HZN    81.44   0.88    0.09      11.1                     N/A                                       N/A        2.96  52.6  Bear      -0.39   -2.46       0.70       7.3     NaN
+966   SCCD    24.95  -0.50    0.48       1.2                     N/A                                       N/A        0.49  54.7  Bull       0.01   -0.04       0.40       7.3     NaN
+967    ASH    72.16   0.14    2.83       3.3                     N/A                                       N/A        0.05  48.6  Bear      -0.26   -5.04       0.87       7.3     NaN
+968  OXLCM    24.85   0.00    0.49       4.3                     N/A                                       N/A        0.76  58.5  Bull       0.02    0.90       0.19       7.3     NaN
+969   HLMN     8.19   0.74    0.49       1.6                     N/A                                       N/A        4.53  57.6  Bear      -0.00   -6.72       0.61       7.3     NaN
+970    FTS    59.56   0.15    0.29      30.7                     N/A                                       N/A        3.60  60.9  Bear      -0.14   -1.48       0.64       7.1     NaN
+971   VOYA    99.36  -1.30    0.09       8.9                     N/A                                       N/A        0.70  50.3  Bear      -0.05   -4.49       0.81       7.1     NaN
+972   REAL    11.90   1.88    9.48       1.5                     N/A                                       N/A        2.09  49.1  Bear      -0.17  -12.31       0.69       6.8     NaN
+973   HASI    38.58   0.23    2.58       5.0                     N/A                                       N/A        2.21  56.0  Bear      -0.01   -4.46       0.66       6.6     NaN
+974    DAL    84.00   1.56    1.27      55.3                     N/A                                       N/A        0.71  50.3  Bear      -0.37   -5.87       0.74       6.5     NaN
+975    SPH    17.10  -0.75    3.26       1.2                     N/A                                       N/A        0.56  52.8  Bull       0.00   -0.70       0.53       6.3     NaN
+976   MICC    19.64  -0.36    0.77      12.0                     N/A                                       N/A        2.15  53.7  Bear      -0.01   -2.48       0.62       6.3     NaN
+977   BOOT   138.32   1.65    0.11       4.1                     N/A                                       N/A        2.98  54.0  Bear      -0.20   -4.97       0.55       6.1     NaN
+978    ZGN    13.78   0.58    1.25       3.7                     N/A                                       N/A        1.90  51.7  Bear      -0.05   -7.39       0.59       5.9     NaN
+979    GWW  1448.99   0.27    2.34      67.9                     N/A                                       N/A        4.36  57.5  Bear      -3.84   -2.54       0.45       5.9     NaN
+980   STAA    25.13   1.17    2.28       1.3                     N/A                                       N/A        3.55  53.8  Bear      -0.15   -7.51       0.48       5.8     NaN
+981   ERIC    10.43   1.56    0.87      35.1                     N/A                                       N/A        1.08  51.7  Bear      -0.01   -5.70       0.64       5.8     NaN
+982   APAM    36.07   2.38    5.25       2.9                     N/A                                       N/A        1.15  53.2  Bear      -0.07   -8.76       0.63       5.8     NaN
+983    MOH   210.08   1.51    2.16      11.0                     N/A                                       N/A        2.01  52.4  Bear      -0.19   -7.22       0.57       5.7     NaN
+984    UAL   108.95   1.83    4.24      35.4                     N/A                                       N/A        0.34  51.4  Bear      -0.16   -5.88       0.59       5.1     NaN
+985    HMC    33.76  -0.41    0.30      43.8                     N/A                                       N/A        0.98  49.7  Bear      -0.02   -4.15       0.55       5.0     NaN
+986    DHR   228.38  -0.13    0.45     160.7                     N/A                                       N/A        1.44  50.5  Bear      -0.37   -2.79       0.51       5.0     NaN
+987  FRMEP    25.18   0.00    0.74       1.6                     N/A                                       N/A        1.05  64.3  Bull       0.01    1.06       0.00       4.9     NaN
+988  CNOBP    25.11   0.04    0.72       1.3                     N/A                                       N/A        0.97  64.3  Bull       0.01    0.70       0.21       4.8     NaN
+989   PPLC    46.49  -0.17    0.80      35.0                     N/A                                       N/A        1.39  57.1  Bull       0.02   -0.28       0.05       3.8     NaN
+990   TRNZ    25.37   0.12    0.16       1.8                     N/A                                       N/A        0.72  61.1  Bull       0.00    0.55       0.31       3.7     NaN
+991  BTSGU   221.45  -0.47    5.08      44.1                     N/A                                       N/A        4.23  54.4  Bear      -0.89   -3.63       0.12       3.1     NaN
+992  OXLCO    23.69   0.00    0.02       4.1                     N/A                                       N/A        0.54  53.6  Bear      -0.00    0.06       0.32       3.0     NaN
+
+CSV saved to /home/ec2-user/output.csv
