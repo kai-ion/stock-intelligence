@@ -1,5 +1,5 @@
 {
-  "cash": 242.785243253325,
+  "cash": 0.0,
   "positions": {
     "ANF": {
       "shares": 6.7957,
@@ -25,14 +25,6 @@
       "entry_date": "2026-12-02",
       "cost": 1164.45
     },
-    "NCLH": {
-      "shares": 54.0975,
-      "entry_price": 19.05,
-      "exit_target": 20.08,
-      "stop_loss": 18.94,
-      "entry_date": "2026-12-02",
-      "cost": 1030.56
-    },
     "RBRK": {
       "shares": 10.395,
       "entry_price": 118.74,
@@ -40,6 +32,14 @@
       "stop_loss": 110.1,
       "entry_date": "2026-12-04",
       "cost": 1234.31
+    },
+    "S": {
+      "shares": 38.6259,
+      "entry_price": 31.89,
+      "exit_target": 36.55,
+      "stop_loss": 27.84,
+      "entry_date": "2026-12-07",
+      "cost": 1231.78
     }
   },
   "start_date": "2026-06-02",
