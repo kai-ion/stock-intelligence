@@ -17,22 +17,6 @@
       "entry_date": "2026-11-25",
       "cost": 1142.35
     },
-    "PWR": {
-      "shares": 1.7848,
-      "entry_price": 652.43,
-      "exit_target": 685.42,
-      "stop_loss": 18.94,
-      "entry_date": "2026-12-02",
-      "cost": 1164.45
-    },
-    "RBRK": {
-      "shares": 10.395,
-      "entry_price": 118.74,
-      "exit_target": 154.44,
-      "stop_loss": 110.1,
-      "entry_date": "2026-12-04",
-      "cost": 1234.31
-    },
     "S": {
       "shares": 38.6259,
       "entry_price": 31.89,
@@ -40,6 +24,22 @@
       "stop_loss": 27.84,
       "entry_date": "2026-12-07",
       "cost": 1231.78
+    },
+    "CRTO": {
+      "shares": 47.9168,
+      "entry_price": 22.36,
+      "exit_target": 25.76,
+      "stop_loss": 21.13,
+      "entry_date": "2026-12-08",
+      "cost": 1071.42
+    },
+    "CELH": {
+      "shares": 28.8861,
+      "entry_price": 35.69,
+      "exit_target": 38.93,
+      "stop_loss": 32.121,
+      "entry_date": "2026-12-08",
+      "cost": 1030.94
     }
   },
   "start_date": "2026-06-02",

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "total_value": 5819.17,
+  "cash": 0.0,
+  "positions_count": 5,
+  "positions": {
+    "ANF": 1224.65,
+    "VRDN": 1247.63,
+    "S": 1244.53,
+    "CRTO": 1071.42,
+    "CELH": 1030.94
+  }
+}
