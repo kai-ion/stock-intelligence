@@ -105,7 +105,7 @@ ssh $SSH_OPTS -i "$KEY_PATH" ec2-user@"$EC2_IP" "
 0 14 * * 1-5 ec2-user . /home/ec2-user/.env && cd /home/ec2-user && python3.11 screener.py > output.log 2>&1 && python3.11 news_agent.py >> news_run.log 2>&1 && python3.11 send_email.py >> email.log 2>&1' | sudo tee /etc/cron.d/stock-screener > /dev/null
 
     echo 'SHELL=/bin/bash
-50 13 * * 1-5 ec2-user . /home/ec2-user/.env && cd /home/ec2-user/portfolio && python3.11 fetch_portfolio.py > fetch.log 2>&1 && python3.11 analyze_portfolio.py >> analyze.log 2>&1' | sudo tee /etc/cron.d/portfolio-analysis > /dev/null
+# disabled 2026-12-07 (Robinhood login failing): 50 13 * * 1-5 ec2-user . /home/ec2-user/.env && cd /home/ec2-user/portfolio && python3.11 fetch_portfolio.py > fetch.log 2>&1 && python3.11 analyze_portfolio.py >> analyze.log 2>&1' | sudo tee /etc/cron.d/portfolio-analysis > /dev/null
 
     sudo chmod 644 /etc/cron.d/stock-screener /etc/cron.d/portfolio-analysis
 "

@@ -85,11 +85,13 @@ mkdir -p /home/ec2-user/events/data
 echo 'SHELL=/bin/bash
 45 13 * * 1-5 ec2-user . /home/ec2-user/.env && cd /home/ec2-user && python3.11 screener.py > /home/ec2-user/output.log 2>&1 && python3.11 news_agent.py >> /home/ec2-user/news_run.log 2>&1 && python3.11 send_email.py >> /home/ec2-user/email.log 2>&1' | sudo tee /etc/cron.d/stock-screener
 
-# Portfolio Analysis — 9:50 AM ET (13:50 UTC) + 5 PM EOD (21:00 UTC) + weekend keep-alive
+# Portfolio Analysis — DISABLED 2026-12-07 (Robinhood login fails: device approval rate-limited, 429).
+# The lines stay in the file, commented out. Re-enable only after fetch_portfolio.py logs in by hand.
+# Was: 9:50 AM ET (13:50 UTC) + 5 PM EOD (21:00 UTC) + weekend keep-alive
 echo 'SHELL=/bin/bash
-50 13 * * 1-5 ec2-user . /home/ec2-user/.env && cd /home/ec2-user/portfolio && python3.11 fetch_portfolio.py > /home/ec2-user/portfolio/fetch.log 2>&1 && python3.11 analyze_portfolio.py >> /home/ec2-user/portfolio/analyze.log 2>&1
-0 21 * * 1-5 ec2-user . /home/ec2-user/.env && cd /home/ec2-user/portfolio && python3.11 fetch_portfolio.py > /home/ec2-user/portfolio/fetch_eod.log 2>&1
-0 14 * * 0,6 ec2-user . /home/ec2-user/.env && cd /home/ec2-user/portfolio && python3.11 fetch_portfolio.py > /home/ec2-user/portfolio/fetch.log 2>&1' | sudo tee /etc/cron.d/portfolio-analysis
+# disabled 2026-12-07 (Robinhood login failing): 50 13 * * 1-5 ec2-user . /home/ec2-user/.env && cd /home/ec2-user/portfolio && python3.11 fetch_portfolio.py > /home/ec2-user/portfolio/fetch.log 2>&1 && python3.11 analyze_portfolio.py >> /home/ec2-user/portfolio/analyze.log 2>&1
+# disabled 2026-12-07 (Robinhood login failing): 0 21 * * 1-5 ec2-user . /home/ec2-user/.env && cd /home/ec2-user/portfolio && python3.11 fetch_portfolio.py > /home/ec2-user/portfolio/fetch_eod.log 2>&1
+# disabled 2026-12-07 (Robinhood login failing): 0 14 * * 0,6 ec2-user . /home/ec2-user/.env && cd /home/ec2-user/portfolio && python3.11 fetch_portfolio.py > /home/ec2-user/portfolio/fetch.log 2>&1' | sudo tee /etc/cron.d/portfolio-analysis
 
 # Paper Trading — 10:02 AM + 3:55 PM ET
 echo 'SHELL=/bin/bash
@@ -253,7 +255,7 @@ s3://BUCKET/
 
 1. Launch new EC2, run `scripts/deploy.sh`
 2. Copy `.env` and portfolio `.env` with credentials
-3. For Robinhood: run `fetch_portfolio.py` once and approve device
+3. For Robinhood (disabled since 2026-12-07): run `fetch_portfolio.py` once and approve the device, then uncomment the jobs in `/etc/cron.d/portfolio-analysis`
 4. For GitHub push: generate new deploy key, add to repo
 5. Paper trading state: restore `portfolio.json` and `trade_history.json` from S3
 6. Trump monitor: `seen_posts.json` from S3 (or start fresh — will re-process recent posts once)

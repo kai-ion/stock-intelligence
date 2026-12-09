@@ -180,12 +180,17 @@ yfinance pandas requests lxml boto3 robin_stocks python-dotenv pyotp
 
 ### Cron Jobs (EC2, UTC)
 ```
-# Portfolio analysis — 9:50 AM ET (13:50 UTC)
-50 13 * * 1-5  fetch_portfolio.py && analyze_portfolio.py
+# Portfolio analysis — DISABLED 2026-12-07: Robinhood login fails (device approval rate-limited, 429).
+# Was: 13:50 UTC weekdays, 21:00 UTC weekdays (EOD), 14:00 UTC weekends.
+# 50 13 * * 1-5  fetch_portfolio.py && analyze_portfolio.py
 
 # Stock screener + news — 10:00 AM ET (14:00 UTC)
 0 14 * * 1-5   screener.py && news_agent.py && send_email.py
 ```
+
+The Robinhood jobs are commented out in `/etc/cron.d/portfolio-analysis` on the instance; the original file is backed up
+at `/home/ec2-user/portfolio-analysis.cron.bak-2026-12-07`. To turn them back on, fix the login first (run
+`fetch_portfolio.py` by hand and approve the device), then restore that backup.
 
 ### Local Sync (launchd)
 ```
