@@ -1,5 +1,5 @@
 {
-  "cash": 186.14920472583708,
+  "cash": 0.0,
   "positions": {
     "ANF": {
       "shares": 6.7957,
@@ -33,13 +33,13 @@
       "entry_date": "2026-12-08",
       "cost": 994.26
     },
-    "RPD": {
-      "shares": 62.8405,
-      "entry_price": 19.35,
-      "exit_target": 22.89,
-      "stop_loss": 17.415000000000003,
-      "entry_date": "2026-12-09",
-      "cost": 1215.96
+    "AVAV": {
+      "shares": 7.3914,
+      "entry_price": 140.05,
+      "exit_target": 154.29,
+      "stop_loss": 128.52,
+      "entry_date": "2026-12-10",
+      "cost": 1035.16
     }
   },
   "start_date": "2026-06-02",
