@@ -1,13 +1,13 @@
 {
   "date": "2026-12-10",
-  "total_value": 5732.02,
+  "total_value": 5479.12,
   "cash": 0.0,
   "positions_count": 5,
   "positions": {
-    "ANF": 1186.05,
-    "VRDN": 1232.27,
-    "CRTO": 1198.88,
-    "RBLX": 1079.66,
-    "AVAV": 1035.17
+    "ANF": 1198.97,
+    "VRDN": 1228.75,
+    "CRTO": 1095.86,
+    "RBLX": 1078.43,
+    "CHWY": 877.12
   }
 }
