@@ -1,0 +1,294 @@
+Ticker,Price,Day%,Week%,MCap($B),Sector,Industry,Above EMA%,RSI,MACD,MACD Hist,ROC20%,Vol Ratio,Momentum,Rating
+BRVE,27.53,-1.64,1.59,2.4,Healthcare,Biotechnology,16.94,65.4,Bull,0.43,34.29,5.17,98.5,
+MBX,78.91,-4.87,30.06,3.9,Healthcare,Biotechnology,34.13,65.8,Bull,2.46,44.76,2.7,97.5,4.75
+MAAS,15.17,-2.13,7.59,6.7,Technology,Information Technology Services,20.62,67.4,Bull,0.58,48.14,2.25,93.7,
+NAVN,32.21,2.29,8.34,8.5,Technology,Software - Application,19.32,64.9,Bull,0.42,22.96,2.77,90.7,4.73
+VKTX,38.15,-5.55,10.84,4.9,Healthcare,Biotechnology,24.46,65.2,Bull,0.78,38.32,1.72,89.3,4.57
+BBNX,20.72,14.03,25.05,1.1,Healthcare,Medical Devices,20.76,66.6,Bull,0.56,25.5,2.23,89.0,4.33
+MGRT,170.61,21.86,28.44,2.1,Technology,Information Technology Services,33.37,74.4,Bull,0.77,46.45,1.77,86.3,
+MMYT,60.2,13.18,17.79,5.7,Consumer Cyclical,Travel Services,19.48,76.7,Bull,0.48,18.02,2.81,86.2,
+RBLX,71.58,2.76,19.82,51.2,Communication Services,Electronic Gaming & Multimedia,32.92,77.6,Bull,1.72,39.21,1.28,85.7,3.75
+CRTO,24.59,7.9,23.63,1.2,Communication Services,Advertising Agencies,31.7,68.9,Bull,0.43,41.08,1.26,85.5,3.73
+MOD,253.0,0.0,77.43,13.5,Industrials,Building Products & Equipment,56.5,81.7,Bull,14.25,138.45,1.19,84.9,3.44
+IQMX,9.36,9.47,3.54,1.9,Technology,Computer Hardware,8.99,61.4,Bull,0.21,31.46,1.78,84.3,
+AGLT,10.42,14.13,22.01,2.8,Technology,Computer Hardware,11.0,62.0,Bull,0.43,37.47,1.63,84.1,4.5
+LSCC,149.03,8.98,3.47,21.2,Technology,Semiconductors,24.87,67.1,Bull,3.16,25.39,1.62,83.9,4.57
+AVEX,17.0,-2.52,5.52,2.2,Industrials,Aerospace & Defense,18.54,61.9,Bull,0.36,23.55,1.86,83.3,4.5
+CHTR,175.76,0.69,16.95,20.1,Communication Services,Telecom Services,26.52,71.0,Bull,2.77,32.49,0.95,82.9,2.95
+ATEN,37.98,2.87,7.87,3.0,Technology,Software - Infrastructure,23.63,67.3,Bull,0.38,29.9,0.91,82.4,4.29
+CHWY,26.72,3.65,32.21,10.3,Consumer Cyclical,Internet Retail,24.54,73.4,Bull,0.75,18.23,2.1,80.8,4.07
+VOR,23.96,3.1,4.9,1.5,Healthcare,Biotechnology,16.31,64.8,Bull,0.34,24.02,1.52,79.9,4.64
+SPHR,151.81,4.66,8.38,5.5,Communication Services,Entertainment,17.1,76.4,Bull,1.39,22.76,1.52,79.0,4.38
+BAH,107.48,-2.08,4.87,12.7,Industrials,Consulting Services,22.89,74.9,Bull,1.93,24.34,1.09,78.4,3.44
+LIFE,38.32,7.91,2.19,2.5,Financial Services,Insurance Brokers,7.33,58.2,Bull,0.58,14.32,4.51,78.0,4.56
+ATRO,70.1,5.13,9.0,3.0,Industrials,Aerospace & Defense,11.11,67.0,Bull,1.04,16.23,2.42,76.9,4.4
+AKAM,109.33,1.29,0.47,15.8,Technology,Software - Infrastructure,11.35,63.3,Bull,2.18,26.31,1.03,75.5,4.0
+SHOP,161.28,10.31,13.84,207.7,Technology,Software - Application,9.31,61.0,Bull,2.83,9.88,7.43,74.5,4.3
+RHLD,169.58,1.28,0.16,1.3,Industrials,Specialty Business Services,18.49,65.3,Bull,1.08,8.74,2.57,74.4,
+LTM,53.57,9.8,9.89,15.4,Industrials,Airlines,10.24,64.7,Bull,0.43,12.99,2.54,74.3,4.58
+AD,34.65,2.88,8.45,3.0,Communication Services,Telecom Services,9.26,67.9,Bull,0.84,26.78,0.93,74.2,4.25
+FFIV,398.95,3.02,0.77,22.7,Technology,Software - Infrastructure,6.95,62.3,Bull,10.87,25.6,1.2,74.1,3.23
+GRND,17.13,5.29,12.11,3.0,Technology,Software - Application,17.04,73.4,Bull,0.26,18.63,1.38,73.7,
+AXON,394.08,2.28,7.34,32.1,Industrials,Aerospace & Defense,2.64,58.5,Bull,9.85,28.32,0.94,72.5,4.27
+BIIB,301.84,0.14,0.1,44.6,Healthcare,Drug Manufacturers - General,16.86,69.2,Bull,3.18,20.5,0.95,71.9,4.22
+BATRA,61.92,1.81,8.37,4.0,Communication Services,Entertainment,8.01,67.8,Bull,0.41,7.86,3.13,71.9,
+IMC,9.76,-4.5,4.16,1.0,Basic Materials,Other Industrial Metals & Mining,15.62,58.7,Bull,0.26,21.54,0.84,71.4,
+ARQT,32.15,8.98,7.67,4.1,Healthcare,Biotechnology,11.5,60.6,Bull,0.24,16.78,1.63,71.1,4.5
+PSN,60.37,0.08,3.04,6.4,Technology,Information Technology Services,15.82,73.5,Bull,0.48,21.05,0.82,70.8,4.4
+BZ,15.81,7.19,13.66,7.5,Communication Services,Internet Content & Information,6.1,59.8,Bull,0.25,26.58,0.71,70.5,4.59
+PUBM,22.76,-0.39,5.81,1.0,Technology,Software - Application,17.83,65.9,Bull,0.21,19.66,0.8,70.2,4.17
+SXT,130.29,4.1,2.35,5.5,Basic Materials,Specialty Chemicals,4.76,62.3,Bull,1.19,12.34,2.44,70.1,
+UNFI,55.13,-2.04,8.57,3.3,Consumer Defensive,Food Distribution,12.15,62.8,Bull,0.61,15.8,1.55,69.8,3.7
+IRTC,113.18,3.99,12.06,3.8,Healthcare,Medical Devices,6.84,62.5,Bull,2.27,20.97,1.18,69.2,4.69
+QNST,21.61,0.79,10.31,1.2,Communication Services,Advertising Agencies,15.62,65.7,Bull,0.24,13.02,1.4,67.5,
+VAC,127.36,1.63,15.28,4.4,Consumer Cyclical,Resorts & Casinos,13.9,69.0,Bull,1.66,10.76,1.69,66.8,3.92
+SNDA,37.53,2.88,0.21,1.8,Healthcare,Medical Care Facilities,5.98,61.8,Bull,0.35,13.18,1.78,66.0,
+FRHC,184.26,-2.6,40.65,11.7,Financial Services,Financial Conglomerates,9.69,56.8,Bull,3.07,16.61,1.06,65.3,
+KLAR,15.38,4.2,8.16,10.9,Financial Services,Credit Services,10.05,62.3,Bull,0.15,21.01,0.5,65.2,3.82
+CELH,35.41,1.67,4.64,8.9,Consumer Defensive,Beverages - Non-Alcoholic,13.4,62.0,Bull,0.39,11.04,1.47,65.0,4.28
+CPNG,17.34,1.11,7.1,31.1,Consumer Cyclical,Internet Retail,10.63,64.6,Bull,0.14,13.41,1.34,64.9,4.24
+CSCO,117.58,1.29,7.42,463.6,Technology,Communication Equipment,11.18,65.9,Bull,2.57,15.26,1.07,64.8,4.18
+IBM,275.3,-1.11,1.73,260.4,Technology,Information Technology Services,10.66,63.8,Bull,3.47,12.52,1.43,64.8,3.77
+BATRK,58.7,2.8,9.49,3.8,Communication Services,Entertainment,11.3,72.3,Bull,0.51,12.13,1.42,64.6,4.0
+RELY,25.34,4.28,4.84,5.4,Technology,Software - Infrastructure,8.84,63.9,Bull,0.38,11.19,1.66,64.5,4.83
+CACI,722.9,-0.08,1.31,16.1,Technology,Information Technology Services,11.51,69.2,Bull,9.85,12.27,1.31,63.9,4.53
+ZIM,32.0,-1.75,2.33,3.9,Industrials,Marine Shipping,11.61,70.2,Bull,0.3,17.13,0.69,63.7,3.25
+AVAV,135.82,-2.87,30.52,6.9,Industrials,Aerospace & Defense,13.67,64.2,Bull,5.69,12.4,1.11,63.4,4.36
+AMC,3.68,-2.65,11.85,3.3,Communication Services,Entertainment,18.7,64.1,Bull,0.07,10.18,1.02,63.1,3.29
+LBTYK,11.48,4.27,9.65,3.8,Communication Services,Telecom Services,16.17,73.8,Bull,0.06,10.6,1.11,62.9,
+CVNA,77.97,4.98,6.55,86.0,Consumer Cyclical,Auto & Truck Dealerships,11.83,61.7,Bull,0.52,10.06,1.41,62.7,4.04
+LBTYA,11.58,4.23,9.66,3.9,Communication Services,Telecom Services,15.27,71.8,Bull,0.06,8.83,1.39,62.5,3.58
+PRCH,23.39,-0.34,7.79,3.1,Financial Services,Insurance - Property & Casualty,15.23,63.5,Bull,0.1,9.76,1.83,62.1,4.71
+MGNI,31.15,0.68,7.93,4.5,Communication Services,Advertising Agencies,16.62,70.3,Bull,0.29,6.17,1.43,61.4,4.47
+ESLT,791.51,3.85,7.87,36.8,Industrials,Aerospace & Defense,9.42,65.6,Bull,10.75,9.48,1.46,61.3,
+TKO,214.55,2.97,2.97,40.5,Communication Services,Entertainment,11.01,68.9,Bull,1.47,10.55,1.23,61.3,4.59
+META,687.34,5.85,9.85,1757.9,Communication Services,Internet Content & Information,7.03,62.5,Bull,7.95,10.22,1.46,60.9,4.6
+BEAM,27.94,1.79,0.61,2.9,Healthcare,Biotechnology,8.72,58.1,Bull,0.41,16.27,0.6,60.7,4.67
+TME,10.59,2.62,8.06,16.6,Communication Services,Internet Content & Information,13.83,69.6,Bull,0.04,17.41,0.9,60.7,4.04
+TDG,1285.67,1.9,5.66,70.2,Industrials,Aerospace & Defense,8.48,66.4,Bull,9.94,6.87,1.6,59.5,3.91
+DYN,18.78,0.27,1.13,3.5,Healthcare,Biotechnology,5.0,58.0,Bull,0.09,10.41,1.63,59.0,4.53
+GMED,78.14,6.21,3.77,10.3,Healthcare,Medical Devices,3.85,59.2,Bull,0.72,8.08,1.66,58.8,4.29
+MSGE,87.97,1.66,4.07,4.2,Communication Services,Entertainment,8.26,68.9,Bull,0.57,11.64,0.96,58.8,3.8
+MRCY,91.1,-0.12,5.04,5.5,Industrials,Aerospace & Defense,10.63,63.9,Bull,1.4,9.19,1.09,58.6,4.08
+SPCX,144.76,3.98,9.66,1967.6,Industrials,Aerospace & Defense,3.21,56.3,Bull,1.35,3.44,2.23,58.6,4.26
+OC,130.6,0.32,6.1,10.1,Industrials,Building Products & Equipment,6.93,59.3,Bull,1.51,11.12,1.04,58.3,4.0
+PI,191.87,1.07,4.11,5.9,Technology,Semiconductors,9.89,59.8,Bull,2.9,9.44,1.02,57.9,
+CHEF,109.22,3.2,0.9,4.7,Consumer Defensive,Food Distribution,2.67,56.8,Bull,0.72,2.97,2.22,57.8,4.33
+ENSG,196.19,1.75,1.43,11.4,Healthcare,Medical Care Facilities,7.24,67.4,Bull,0.97,5.17,1.71,57.7,4.4
+PDD,91.52,4.64,9.03,130.3,Consumer Cyclical,Internet Retail,9.47,64.6,Bull,0.31,18.04,1.37,57.6,4.26
+JOYY,83.95,2.53,6.64,4.1,Communication Services,Internet Content & Information,6.07,64.8,Bull,0.68,6.62,1.52,57.3,4.67
+ATHM,22.59,2.68,2.54,2.6,Communication Services,Internet Content & Information,5.75,63.4,Bull,0.09,4.87,2.66,57.3,
+ATI,204.74,2.58,1.21,27.8,Industrials,Metal Fabrication,8.96,59.6,Bull,2.18,7.67,1.19,57.1,4.9
+MAIR,25.11,0.64,0.97,14.9,Industrials,Building Products & Equipment,2.82,57.0,Bull,0.2,5.68,1.78,56.9,4.73
+FOX,63.19,-0.43,3.07,35.8,Communication Services,Entertainment,6.31,62.2,Bull,0.41,7.63,1.31,56.7,
+CMBT,18.5,-3.5,1.3,5.4,Energy,Oil & Gas Midstream,4.92,56.2,Bull,0.23,8.67,1.24,56.5,
+SWIM,9.37,5.52,4.93,1.1,Industrials,Building Products & Equipment,19.42,71.1,Bull,0.02,14.41,2.43,56.4,3.43
+MDGL,471.77,2.01,3.95,11.0,Healthcare,Biotechnology,5.19,61.9,Bull,6.29,10.95,0.93,56.3,4.72
+UPBD,31.78,3.79,4.85,1.9,Technology,Software - Application,30.5,76.2,Bull,0.04,33.08,0.98,56.3,4.0
+CAVA,61.22,1.83,2.22,7.2,Consumer Cyclical,Restaurants,5.58,57.8,Bull,0.54,6.75,1.38,56.1,4.22
+LYV,195.93,1.32,2.23,46.2,Communication Services,Entertainment,7.89,71.7,Bull,0.85,8.77,1.53,56.0,4.36
+MANU,24.01,1.57,15.6,4.1,Communication Services,Entertainment,10.55,64.0,Bull,0.34,5.17,1.26,55.9,4.0
+FOIL,16.0,0.0,26.88,1.3,Industrials,Electrical Equipment & Parts,1.52,57.5,Bull,0.53,11.97,0.96,55.8,
+APP,448.53,2.32,15.75,148.6,Communication Services,Advertising Agencies,22.78,66.9,Bull,1.51,13.93,0.99,55.7,4.49
+COHR,255.83,6.96,4.72,50.4,Technology,Scientific & Technical Instruments,5.4,56.1,Bull,3.19,10.23,0.93,55.7,
+LDOS,141.58,-1.2,0.65,17.3,Technology,Information Technology Services,6.8,61.9,Bull,1.3,7.99,1.1,55.6,3.56
+BKD,9.97,5.61,4.62,2.4,Healthcare,Medical Care Facilities,0.39,55.1,Bull,0.12,11.27,1.04,55.1,4.67
+AAON,85.62,3.54,9.15,7.1,Industrials,Building Products & Equipment,8.08,57.0,Bull,0.68,8.8,0.86,55.0,4.33
+GFI,38.18,2.33,3.38,34.1,Basic Materials,Gold,3.92,55.7,Bull,0.45,6.71,1.34,54.9,4.12
+DUOL,166.38,5.58,3.15,7.8,Technology,Software - Application,9.24,57.6,Bull,0.72,5.69,1.65,54.3,3.42
+RVLV,20.48,3.59,7.56,1.5,Consumer Cyclical,Internet Retail,0.71,54.8,Bull,0.22,9.23,1.16,54.2,
+DNTH,100.71,6.63,16.63,5.7,Healthcare,Biotechnology,11.55,59.9,Bull,0.32,8.9,2.1,54.2,4.94
+FOXA,70.47,-0.45,3.07,39.9,Communication Services,Entertainment,6.02,61.7,Bull,0.46,7.24,1.06,54.1,4.19
+BR,196.97,1.25,9.66,22.3,Technology,Information Technology Services,8.55,66.0,Bull,1.18,3.45,1.32,53.8,3.73
+SLG,50.2,3.0,4.04,3.6,Real Estate,REIT - Office,2.02,55.6,Bull,0.28,3.0,1.72,53.4,3.53
+SBGI,16.66,0.79,3.93,1.2,Communication Services,Broadcasting,14.45,64.3,Bull,0.03,16.08,1.85,53.2,3.0
+AVGO,350.8,8.72,10.6,1674.1,Technology,Semiconductors,4.82,57.4,Bull,1.95,-3.72,1.84,52.8,4.72
+AGIO,33.88,-0.26,2.54,2.0,Healthcare,Biotechnology,4.7,58.7,Bull,0.38,6.68,1.04,52.7,4.4
+FORTY,129.5,2.57,0.21,2.0,Technology,Information Technology Services,7.4,61.8,Bull,0.79,7.02,0.84,52.7,
+CPA,158.18,7.39,5.52,6.5,Industrials,Airlines,12.01,65.0,Bull,0.46,12.0,1.73,52.7,4.5
+EYE,19.44,2.29,3.93,1.5,Consumer Cyclical,Specialty Retail,9.25,61.2,Bull,0.19,4.71,0.98,52.5,4.36
+MMED,19.5,0.88,5.58,5.5,Healthcare,Medical Instruments & Supplies,4.26,56.1,Bull,0.18,9.06,0.74,52.4,4.56
+DRS,36.74,0.57,3.61,9.8,Industrials,Aerospace & Defense,2.98,58.2,Bull,0.37,3.03,1.54,52.3,4.55
+RLX,1.69,2.42,10.46,2.1,Consumer Defensive,Tobacco,3.64,59.6,Bull,0.02,8.33,0.85,52.2,4.67
+MMSI,89.16,3.59,7.71,5.3,Healthcare,Medical Instruments & Supplies,2.66,55.1,Bull,0.51,2.85,1.45,51.3,4.18
+PRSU,53.41,2.01,6.56,1.5,Consumer Cyclical,Travel Services,2.57,56.1,Bull,0.26,-0.87,1.93,51.3,4.86
+MTCH,43.48,3.06,3.62,9.9,Communication Services,Internet Content & Information,4.79,60.4,Bull,0.24,4.07,1.16,51.1,3.7
+HWM,234.27,5.52,2.46,93.1,Industrials,Aerospace & Defense,4.95,58.7,Bull,1.09,5.0,1.31,51.0,4.73
+MSGK,334.7,0.34,3.76,8.1,Communication Services,Entertainment,6.44,67.2,Bull,1.6,6.28,0.94,50.7,4.5
+CASY,739.94,-0.19,2.41,27.3,Consumer Cyclical,Specialty Retail,5.47,64.8,Bull,3.62,4.71,1.06,50.5,4.26
+IMAX,50.89,-0.12,1.46,2.8,Communication Services,Entertainment,3.15,60.5,Bull,0.59,6.26,0.9,50.3,4.42
+TCOM,44.26,3.87,11.32,27.9,Consumer Cyclical,Travel Services,6.44,63.1,Bull,0.2,2.43,1.46,50.2,4.54
+PRLB,72.85,3.27,6.63,1.7,Industrials,Metal Fabrication,0.19,56.4,Bull,1.77,6.18,1.04,49.9,
+LFTO,26.88,3.38,10.75,4.5,Communication Services,Advertising Agencies,25.02,64.9,Bull,0.01,43.67,1.0,49.6,4.39
+LOAR,75.89,3.17,4.88,7.1,Industrials,Aerospace & Defense,9.84,63.0,Bull,0.62,1.13,1.02,49.6,
+RARE,18.96,-0.16,0.74,1.9,Healthcare,Biotechnology,6.87,59.1,Bull,0.07,16.53,0.43,49.3,3.91
+SRAD,13.1,2.42,2.58,4.1,Technology,Software - Application,3.76,57.4,Bull,0.09,1.47,1.28,49.0,4.29
+PD,16.35,-1.62,5.21,1.3,Technology,Software - Application,4.85,54.4,Bull,0.2,4.01,0.87,48.7,3.33
+UZD,17.3,0.76,0.29,1.5,N/A,N/A,1.07,57.7,Bull,0.08,4.54,1.34,48.7,
+PLTR,179.83,-0.57,1.07,433.3,Technology,Software - Infrastructure,2.29,53.3,Bull,2.27,4.81,0.92,48.6,4.28
+IDT,79.58,0.76,8.23,2.0,Communication Services,Telecom Services,3.37,57.1,Bull,0.76,-3.89,1.36,48.0,5.0
+WD,45.82,5.92,4.4,1.6,Financial Services,Mortgage Finance,14.7,69.0,Bull,0.06,20.72,1.28,47.9,
+VNO,36.57,2.24,3.6,6.8,Real Estate,REIT - Diversified,4.21,58.9,Bull,0.17,5.36,1.01,47.7,3.23
+CMG,40.01,1.55,3.52,50.6,Consumer Cyclical,Restaurants,12.42,66.1,Bull,0.09,13.76,1.31,47.2,4.17
+PKX,51.73,-0.25,3.54,16.7,Basic Materials,Steel,0.17,54.1,Bull,0.71,2.82,1.07,46.8,
+WLDN,73.95,0.76,0.01,1.1,Industrials,Engineering & Construction,0.85,53.9,Bull,0.48,5.82,0.66,46.8,
+ULCC,9.17,13.91,7.38,2.1,Industrials,Airlines,24.53,62.7,Bear,-0.02,19.09,2.11,46.7,2.92
+OSIS,206.06,2.15,0.81,3.2,Technology,Electronic Components,3.05,55.7,Bull,0.87,5.16,1.18,46.0,
+PSMT,180.81,4.74,3.8,5.6,Consumer Defensive,Discount Stores,5.43,62.9,Bull,0.47,9.93,1.73,45.4,
+ALKS,53.45,5.63,0.56,9.0,Healthcare,Drug Manufacturers - Specialty & Generic,11.9,63.7,Bull,0.05,13.77,2.23,45.3,4.3
+OUT,33.0,-2.83,1.26,5.8,Real Estate,REIT - Specialty,4.29,56.2,Bull,0.09,0.45,2.87,45.2,
+TOP,17.56,3.42,3.66,2.2,Financial Services,Capital Markets,11.55,59.1,Bear,-0.08,13.8,11.02,44.6,
+DOLE,13.36,-0.6,3.89,1.3,Consumer Defensive,Farm Products,0.84,53.5,Bull,0.08,-5.85,1.08,44.4,
+UTI,21.94,3.93,9.7,1.2,Consumer Defensive,Education & Training Services,2.61,57.0,Bull,0.28,-1.08,0.95,44.3,4.83
+GPGI,16.15,2.74,1.13,4.7,Industrials,Metal Fabrication,14.44,62.5,Bull,0.03,15.22,0.96,44.1,3.0
+VVX,80.77,-0.63,0.07,2.5,Industrials,Aerospace & Defense,4.55,57.2,Bull,0.53,-0.21,0.77,43.7,3.33
+YMM,9.56,3.69,5.17,9.9,Technology,Software - Application,8.02,61.6,Bull,0.03,12.6,0.99,43.5,
+JD,27.25,3.3,8.39,36.7,Consumer Cyclical,Internet Retail,2.32,56.7,Bull,0.13,-0.87,1.04,43.3,4.51
+TSAT,45.72,-3.46,3.37,1.7,Technology,Communication Equipment,2.7,52.3,Bull,0.38,0.73,0.64,42.4,
+ABNB,189.61,3.01,5.07,111.4,Consumer Cyclical,Travel Services,7.27,60.0,Bull,0.69,4.68,1.04,42.3,4.18
+BMRN,68.09,2.21,2.34,13.2,Healthcare,Biotechnology,9.95,63.6,Bull,0.09,20.09,0.85,41.9,4.32
+FTAI,179.43,1.05,0.16,18.4,Industrials,Aerospace & Defense,1.31,52.3,Bull,1.25,-1.88,0.72,41.7,4.67
+MLM,561.0,3.33,0.9,39.9,Basic Materials,Building Materials,6.55,60.6,Bull,1.37,8.61,1.52,41.7,4.25
+CCEC,20.38,1.44,2.72,1.2,N/A,N/A,1.34,56.1,Bull,0.2,1.29,0.48,41.0,
+GE,346.19,3.34,2.78,357.7,N/A,N/A,6.08,60.3,Bull,1.07,4.63,1.39,40.9,
+ZTO,21.05,0.48,5.67,16.2,N/A,N/A,3.17,61.1,Bull,0.09,4.83,0.63,40.8,
+ZLAB,24.14,2.29,2.12,2.7,N/A,N/A,1.31,51.8,Bull,0.13,-7.3,0.6,40.7,
+AWR,92.2,2.03,2.55,3.7,N/A,N/A,5.49,74.6,Bull,0.16,4.37,2.51,40.4,
+BIP,47.46,-0.21,2.04,37.6,N/A,N/A,14.17,67.8,Bull,0.04,22.44,0.56,39.4,
+NCLH,19.09,1.87,2.41,8.8,N/A,N/A,9.41,60.0,Bull,0.06,5.7,1.01,39.4,
+TGLS,57.07,2.53,2.04,2.5,N/A,N/A,19.36,63.9,Bear,-0.17,24.42,0.51,38.4,
+ECHO,94.14,-0.05,3.92,27.4,N/A,N/A,0.82,51.2,Bull,0.38,-4.07,1.08,37.4,
+LLYVA,113.03,1.55,0.98,10.4,N/A,N/A,8.68,70.4,Bull,0.28,8.51,0.8,37.0,
+PRCT,27.81,9.4,0.62,1.6,Healthcare,Medical Devices,19.54,63.7,Bear,-0.1,18.29,1.06,36.9,3.47
+VGNT,45.31,3.64,0.22,3.2,N/A,N/A,4.06,55.7,Bull,0.13,7.02,0.92,36.6,
+NYT,73.87,1.09,1.26,11.8,N/A,N/A,5.0,59.7,Bull,0.19,3.37,1.54,36.4,
+MGA,64.88,4.16,0.73,16.8,N/A,N/A,2.49,56.2,Bull,0.21,4.86,0.81,35.5,
+AERO,17.75,7.97,6.86,2.6,Industrials,Airlines,9.0,59.1,Bear,-0.01,6.03,3.42,35.5,4.3
+LLYVK,114.33,0.8,0.03,10.5,N/A,N/A,6.94,67.4,Bull,0.22,6.23,1.45,35.5,
+ELAN,28.11,0.29,1.81,14.0,N/A,N/A,9.6,65.7,Bull,0.06,6.08,1.03,35.4,
+CAAP,23.83,3.38,3.12,3.9,N/A,N/A,0.09,52.4,Bull,0.1,-5.02,0.64,35.3,
+BEKE,19.16,1.91,3.79,21.6,N/A,N/A,5.97,60.9,Bull,0.04,8.56,1.13,35.2,
+CNK,40.26,0.47,3.84,4.7,N/A,N/A,4.24,57.8,Bull,0.12,-2.67,1.49,34.8,
+RYAAY,59.54,6.95,6.78,31.3,Industrials,Airlines,6.03,61.7,Bull,0.1,2.87,2.01,34.2,4.67
+VRSK,211.05,-0.11,4.21,27.1,N/A,N/A,6.51,59.6,Bull,0.31,2.29,2.19,34.1,
+REGN,1041.1,0.53,2.18,107.7,N/A,N/A,13.08,67.8,Bull,1.69,9.56,0.78,34.0,
+WWD,366.84,4.25,0.28,21.4,N/A,N/A,7.5,58.5,Bull,0.65,10.64,0.81,33.6,
+VSNT,37.04,-1.79,5.27,5.1,N/A,N/A,6.48,59.8,Bull,0.08,4.23,1.22,33.4,
+ATAT,41.87,2.62,5.02,5.7,N/A,N/A,13.59,71.8,Bear,-0.05,15.1,1.27,32.4,
+MICC,20.21,2.8,1.46,12.4,N/A,N/A,4.24,59.1,Bull,0.03,2.75,1.87,32.1,
+RYTM,125.67,1.91,3.73,8.7,N/A,N/A,14.12,66.8,Bear,-0.09,14.39,1.24,31.8,
+ALH,26.57,4.36,1.33,5.2,N/A,N/A,9.91,66.6,Bear,-0.06,11.83,1.78,31.6,
+FSS,118.86,3.37,1.92,7.3,N/A,N/A,2.98,55.7,Bull,0.18,3.44,1.88,31.5,
+RCL,330.94,1.37,0.4,88.5,N/A,N/A,6.72,56.6,Bear,-0.12,2.78,4.41,31.1,
+HAS,118.85,1.3,5.53,16.6,N/A,N/A,7.59,59.4,Bull,0.29,-1.58,1.15,30.6,
+LILA,10.16,0.1,3.67,1.9,N/A,N/A,9.63,59.7,Bull,0.02,4.42,1.29,30.5,
+CMCSA,26.38,0.38,7.89,93.6,N/A,N/A,7.43,59.8,Bull,0.05,6.37,0.98,30.4,
+MSEX,58.95,0.82,0.2,1.1,N/A,N/A,3.37,61.6,Bear,-0.02,3.6,3.16,30.3,
+PRVA,27.0,0.45,1.01,3.4,N/A,N/A,11.44,70.0,Bear,-0.01,14.07,1.22,30.0,
+LILAK,10.13,0.0,3.9,1.9,N/A,N/A,9.59,59.8,Bull,0.01,3.68,1.41,29.9,
+COR,361.72,0.84,0.81,68.9,N/A,N/A,5.7,61.1,Bull,0.53,3.73,1.52,29.5,
+DIS,131.7,-0.54,1.28,224.9,N/A,N/A,9.99,69.4,Bull,0.14,11.39,0.67,29.2,
+UAL,113.19,10.81,5.82,36.8,Industrials,Airlines,4.84,56.7,Bull,0.14,1.74,1.97,29.1,4.68
+CHT,51.52,0.06,4.69,40.0,N/A,N/A,5.73,65.7,Bull,0.1,4.95,0.85,29.0,
+CAE,29.29,0.86,1.56,9.4,N/A,N/A,8.06,63.7,Bull,0.04,4.05,1.29,29.0,
+RCI,36.29,0.72,0.52,19.6,N/A,N/A,6.2,64.2,Bull,0.05,11.61,0.55,28.6,
+OLLI,98.26,3.21,4.71,5.8,N/A,N/A,7.98,59.5,Bull,0.15,3.68,1.14,27.5,
+UFPT,319.76,6.56,3.91,2.5,Healthcare,Medical Devices,6.44,57.5,Bull,0.48,4.53,1.1,27.5,
+CRCT,9.37,-3.0,0.54,1.9,N/A,N/A,16.51,60.6,Bear,-0.02,10.24,1.06,27.3,
+DOCS,30.37,3.9,3.62,5.4,N/A,N/A,1.29,50.7,Bull,0.06,-8.52,1.36,26.8,
+AMT,189.2,0.63,0.76,87.8,N/A,N/A,3.13,55.7,Bull,0.4,-0.31,1.24,26.6,
+GVA,130.28,2.69,0.56,5.8,N/A,N/A,5.97,57.2,Bull,0.19,3.62,1.14,26.4,
+ALK,39.09,11.49,6.14,4.4,Industrials,Airlines,3.44,56.2,Bull,0.06,0.1,1.6,26.1,4.5
+ALV,122.53,2.71,1.59,8.8,N/A,N/A,3.48,57.2,Bull,0.16,3.97,1.32,26.0,
+DPZ,368.7,0.73,3.08,12.1,N/A,N/A,8.43,68.7,Bull,0.2,10.64,0.83,25.5,
+RKT,15.54,4.51,2.1,44.1,N/A,N/A,11.85,60.8,Bear,-0.01,13.35,0.71,25.2,
+ADAMI,24.64,0.0,0.53,2.2,N/A,N/A,0.27,54.0,Bull,0.05,-0.44,1.27,25.0,
+RRX,170.37,3.07,3.53,11.3,N/A,N/A,2.44,52.6,Bull,0.36,-5.63,1.07,25.0,
+AWK,157.89,-0.14,0.54,31.4,N/A,N/A,7.41,65.6,Bull,0.11,6.99,1.13,24.8,
+AHR,62.0,1.13,0.02,14.4,N/A,N/A,8.07,65.5,Bull,0.03,5.73,1.36,24.7,
+ABG,210.54,1.71,7.87,3.8,N/A,N/A,6.75,59.3,Bull,0.2,5.48,0.99,23.7,
+HTHT,53.87,0.45,2.12,16.6,N/A,N/A,8.2,63.2,Bear,-0.08,7.85,1.36,23.3,
+UMBFO,25.55,-1.35,0.35,1.9,N/A,N/A,0.14,50.8,Bull,0.05,0.99,1.0,23.2,
+U,52.69,0.38,5.34,23.4,N/A,N/A,11.37,58.8,Bull,0.04,5.0,0.78,22.4,
+PFGC,113.17,1.87,1.35,17.9,N/A,N/A,6.58,62.5,Bear,-0.28,2.92,1.93,22.3,
+FWONA,109.85,1.13,2.86,27.6,N/A,N/A,11.51,73.5,Bull,0.02,5.1,1.2,21.9,
+SKY,99.49,3.07,0.49,5.4,N/A,N/A,8.87,60.3,Bear,-0.22,7.8,1.16,21.9,
+LIVN,98.61,1.17,0.52,5.4,N/A,N/A,10.13,65.6,Bear,-0.11,9.32,0.89,21.8,
+WTRG,47.58,-0.17,0.02,13.6,N/A,N/A,7.39,64.7,Bull,0.01,6.56,1.27,21.8,
+EVER,28.98,-0.17,0.59,1.0,N/A,N/A,9.13,57.5,Bear,-0.11,3.91,1.46,20.6,
+AZO,3165.59,0.11,0.62,51.0,N/A,N/A,0.16,47.9,Bear,-22.69,-2.66,2.42,20.3,
+CHH,125.11,2.99,0.67,5.6,N/A,N/A,6.95,60.5,Bear,-0.35,5.77,1.27,19.9,
+TNL,82.76,1.65,1.75,5.0,N/A,N/A,8.92,61.8,Bear,-0.44,6.56,1.06,19.8,
+GLIBA,26.0,-0.99,0.35,1.0,N/A,N/A,3.41,50.7,Bear,-0.25,-6.83,2.15,19.7,
+ARDT,16.96,-0.41,2.05,2.4,N/A,N/A,15.4,61.5,Bear,-0.05,-4.07,1.41,19.5,
+SPOT,633.95,-0.29,0.54,133.6,N/A,N/A,7.36,60.3,Bear,-0.05,5.92,1.18,19.4,
+NDAQ,111.33,-0.75,0.08,61.8,N/A,N/A,5.81,57.0,Bull,0.07,2.75,1.06,19.2,
+YUM,169.13,0.7,0.31,45.4,N/A,N/A,6.5,65.5,Bear,-0.08,6.62,1.11,19.1,
+SLAB,224.76,-0.2,1.23,7.5,N/A,N/A,1.34,67.4,Bull,0.32,1.19,0.86,19.1,
+ECCC,24.94,0.26,0.14,1.5,N/A,N/A,1.86,64.3,Bear,-0.02,4.79,1.6,19.1,
+ALGT,95.34,10.58,2.98,2.6,Industrials,Airlines,9.44,56.1,Bear,-1.14,3.06,1.29,18.6,4.43
+SAM,222.08,3.25,2.08,2.3,N/A,N/A,7.78,61.3,Bear,-0.67,1.12,1.61,18.5,
+PENN,18.91,1.12,1.78,2.5,N/A,N/A,6.87,59.7,Bear,-0.06,7.87,0.81,18.1,
+CCL,29.46,1.2,1.52,39.6,N/A,N/A,5.06,54.6,Bull,0.0,0.41,1.7,17.7,
+WMG,33.71,0.87,1.57,17.7,N/A,N/A,7.29,66.3,Bull,0.0,7.1,0.7,17.6,
+SAFT,103.93,-0.09,0.04,1.5,N/A,N/A,1.07,63.2,Bull,0.0,0.49,1.98,17.6,
+DAL,85.58,6.76,2.64,56.3,Industrials,Airlines,2.96,54.6,Bear,-0.17,-1.12,1.9,17.4,4.68
+GLIBK,26.58,-0.52,1.06,1.1,N/A,N/A,4.94,53.6,Bear,-0.22,-5.16,1.68,16.5,
+LMRI,15.01,2.95,0.27,1.4,N/A,N/A,12.32,62.0,Bear,-0.11,0.47,1.18,16.5,
+CLX,113.39,0.91,0.6,13.7,N/A,N/A,11.08,65.6,Bear,-0.36,4.8,0.74,16.5,
+AHG,1.27,0.0,5.37,1.1,N/A,N/A,4.1,52.2,Bull,0.0,-5.2,0.0,16.4,
+FWONK,112.41,0.64,1.5,28.2,N/A,N/A,8.28,68.8,Bear,-0.01,2.71,1.12,16.2,
+OPK,1.76,0.0,1.15,1.3,N/A,N/A,4.85,53.1,Bear,-0.0,5.39,0.97,15.9,
+WING,158.85,6.43,0.15,4.3,Consumer Cyclical,Restaurants,8.29,54.3,Bear,-1.32,-0.05,1.38,15.6,4.44
+HSY,179.65,0.54,0.61,36.1,N/A,N/A,3.26,55.4,Bear,-0.18,4.54,1.14,15.6,
+LFST,14.44,0.42,0.07,5.5,N/A,N/A,6.39,55.0,Bull,0.0,2.05,1.21,15.4,
+BYD,77.42,1.75,1.32,5.5,N/A,N/A,2.19,56.1,Bear,-0.13,0.4,1.66,15.3,
+SMPL,12.86,4.38,0.39,1.1,N/A,N/A,7.68,56.1,Bear,-0.03,1.66,1.15,15.1,
+ARX,20.04,0.1,0.15,4.4,N/A,N/A,1.94,67.5,Bull,0.0,0.75,1.47,15.0,
+THC,283.36,1.75,0.77,22.6,N/A,N/A,3.76,55.3,Bull,0.15,-1.22,1.09,14.6,
+SNN,31.77,4.2,0.63,13.3,N/A,N/A,5.01,59.3,Bear,-0.01,2.48,1.15,14.6,
+SEZL,151.5,9.9,0.42,5.1,Financial Services,Credit Services,6.72,53.3,Bear,-1.32,-2.05,1.32,14.4,4.22
+LION,13.85,0.8,0.14,4.1,N/A,N/A,5.37,55.8,Bear,-0.09,-1.7,1.4,14.3,
+ICE,180.04,-0.59,2.01,100.6,N/A,N/A,5.61,58.9,Bear,-0.08,1.23,1.14,13.6,
+MPWR,1361.21,5.56,1.6,66.4,N/A,N/A,4.04,52.7,Bull,0.77,-5.95,0.9,13.5,
+ECCV,24.65,-0.2,0.16,1.5,N/A,N/A,1.43,58.3,Bull,0.03,1.99,0.35,13.4,
+GPI,258.45,2.74,5.18,3.1,N/A,N/A,1.26,53.7,Bear,-0.74,0.66,1.44,13.3,
+CPRT,32.02,0.22,12.83,27.9,N/A,N/A,5.22,57.4,Bull,0.01,0.06,0.95,13.2,
+PMTU,25.5,0.19,1.03,2.2,N/A,N/A,0.96,63.4,Bull,0.03,1.39,0.3,13.1,
+DG,138.26,2.54,0.07,30.2,N/A,N/A,3.99,55.4,Bear,-0.18,2.71,0.99,13.0,
+SCCD,25.18,0.12,0.56,1.2,N/A,N/A,1.16,66.8,Bull,0.03,1.1,0.51,12.9,
+HSIC,86.68,2.07,2.28,9.6,N/A,N/A,1.02,53.0,Bull,0.05,0.63,0.92,12.5,
+REAL,12.33,6.02,4.23,1.5,Consumer Cyclical,Luxury Goods,5.08,52.7,Bear,-0.04,-13.84,1.19,12.5,
+AAL,12.92,9.31,5.38,8.6,Industrials,Airlines,0.96,53.8,Bear,-0.02,-2.93,1.42,12.3,3.8
+IHS,8.5,0.24,0.71,2.9,N/A,N/A,0.71,60.3,Bull,0.0,1.07,0.81,12.3,
+ACEL,13.57,0.89,0.3,1.1,N/A,N/A,5.76,56.5,Bear,-0.07,-1.88,1.11,12.2,
+OPCH,31.56,0.06,0.06,4.7,N/A,N/A,4.11,60.3,Bear,-0.1,-0.38,1.21,12.1,
+CBOE,374.47,0.24,0.87,41.8,N/A,N/A,8.66,59.4,Bear,-0.4,1.76,0.66,11.6,
+RACE,409.04,2.32,0.94,95.7,N/A,N/A,1.23,52.2,Bull,0.25,0.88,0.67,11.4,
+MDLN,40.2,1.06,2.63,52.9,N/A,N/A,5.9,55.7,Bear,-0.06,0.55,0.93,11.3,
+WYNN,84.7,1.49,2.23,8.7,N/A,N/A,2.18,54.4,Bear,-0.19,2.32,0.86,10.6,
+SCCE,24.36,0.04,1.2,1.2,N/A,N/A,0.14,53.6,Bull,0.03,-0.09,0.33,10.4,
+CARG,33.47,3.77,2.56,3.0,N/A,N/A,1.77,53.0,Bull,0.0,-2.32,1.01,10.3,
+HCXY,24.42,0.45,0.78,4.4,N/A,N/A,0.65,54.9,Bull,0.02,1.03,0.35,9.8,
+HCA,481.3,0.87,2.27,100.5,N/A,N/A,2.6,52.0,Bear,-1.03,-3.87,1.01,9.7,
+AS,30.43,3.08,0.07,17.0,N/A,N/A,0.9,51.0,Bear,-0.1,0.79,1.0,9.6,
+IHG,180.14,0.11,0.13,26.5,N/A,N/A,3.85,57.0,Bear,-0.09,0.96,0.8,9.5,
+WH,79.02,2.12,0.57,5.8,N/A,N/A,1.73,50.6,Bear,-0.46,0.11,1.0,9.3,
+RWTN,22.65,-0.66,0.07,2.9,N/A,N/A,0.36,53.0,Bull,0.02,1.39,0.09,8.8,
+AN,182.03,1.6,0.44,5.8,N/A,N/A,2.03,54.2,Bear,-0.56,0.84,0.82,8.7,
+BXP,63.02,1.3,0.49,10.1,N/A,N/A,0.14,50.6,Bear,-0.1,0.21,0.99,8.6,
+ABBV,290.78,-0.77,0.42,514.0,N/A,N/A,2.28,52.5,Bear,-0.26,-1.25,0.88,8.5,
+CTAS,223.09,1.27,0.32,88.6,N/A,N/A,2.42,52.2,Bear,-0.69,-1.72,0.87,8.5,
+ICUI,169.79,2.33,0.59,4.2,N/A,N/A,0.03,48.3,Bear,-1.08,-4.24,0.98,8.1,
+ROL,37.26,2.19,0.27,17.8,N/A,N/A,1.84,50.8,Bear,-0.25,-1.71,0.81,7.7,
+VIV,12.08,1.0,0.25,19.3,N/A,N/A,0.31,49.8,Bear,-0.03,1.51,0.72,7.7,
+CART,56.6,0.43,0.66,13.4,N/A,N/A,2.89,50.3,Bear,-0.33,-3.21,0.68,7.1,
+MKTX,165.87,0.01,0.05,5.8,N/A,N/A,1.3,70.8,Bear,-0.04,0.43,0.64,6.4,
+LBTYB,12.7,-0.39,2.67,4.2,N/A,N/A,2.18,52.8,Bear,-0.03,3.42,0.15,5.8,
+LUXE,10.56,4.76,0.48,1.5,N/A,N/A,4.03,51.1,Bear,-0.12,-0.38,0.44,5.7,
+CCC,7.71,0.0,0.13,4.6,N/A,N/A,2.66,59.2,Bear,-0.02,0.26,0.49,5.6,
+SYNA,116.52,0.89,1.1,4.6,N/A,N/A,1.25,52.2,Bear,-0.19,-1.24,0.57,5.4,
+BPOPM,25.1,0.0,0.2,1.6,N/A,N/A,0.23,51.4,Bear,-0.0,0.27,0.52,4.8,
+NMFCZ,25.13,-0.36,0.08,2.7,N/A,N/A,0.42,51.8,Bear,-0.0,0.32,0.47,4.5,
+OXSQG,24.15,0.0,0.17,1.5,N/A,N/A,0.37,53.2,Bear,-0.0,-0.19,0.0,0.2,
+OXLCN,24.3,0.0,0.45,4.2,N/A,N/A,0.09,49.8,Bear,-0.01,-0.38,0.0,0.0,
