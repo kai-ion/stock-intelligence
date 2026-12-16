@@ -1,14 +1,6 @@
 {
-  "cash": -1.1368683772161603e-13,
+  "cash": 42.98286693023692,
   "positions": {
-    "ANF": {
-      "shares": 6.7957,
-      "entry_price": 168.1,
-      "exit_target": 197.29,
-      "stop_loss": 148.36,
-      "entry_date": "2026-11-25",
-      "cost": 1142.35
-    },
     "VRDN": {
       "shares": 31.9986,
       "entry_price": 35.7,
@@ -33,13 +25,21 @@
       "entry_date": "2026-12-08",
       "cost": 994.26
     },
-    "MAAS": {
-      "shares": 53.3589,
-      "entry_price": 17.13,
-      "exit_target": 18.39,
-      "stop_loss": 15.417,
+    "FRVO": {
+      "shares": 70.0893,
+      "entry_price": 12.89,
+      "exit_target": 18.75,
+      "stop_loss": 9.37,
       "entry_date": "2026-12-15",
-      "cost": 914.04
+      "cost": 903.45
+    },
+    "BB": {
+      "shares": 102.5095,
+      "entry_price": 11.16,
+      "exit_target": 14.24,
+      "stop_loss": 10.044,
+      "entry_date": "2026-12-16",
+      "cost": 1144.01
     }
   },
   "start_date": "2026-06-02",
