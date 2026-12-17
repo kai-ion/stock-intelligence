@@ -1,13 +1,13 @@
 {
   "date": "2026-12-16",
-  "total_value": 5720.01,
-  "cash": 42.98,
+  "total_value": 5909.73,
+  "cash": 97.87,
   "positions_count": 5,
   "positions": {
-    "VRDN": 1282.5,
-    "CRTO": 1199.84,
-    "RBLX": 1104.48,
-    "FRVO": 946.21,
-    "BB": 1144.01
+    "VRDN": 1291.46,
+    "RBLX": 1074.26,
+    "FRVO": 1169.79,
+    "BB": 1171.68,
+    "PRAX": 1104.66
   }
 }
