@@ -1,5 +1,5 @@
 {
-  "cash": 22.420230987644118,
+  "cash": 115.28716937240574,
   "positions": {
     "VRDN": {
       "shares": 31.9986,
@@ -25,21 +25,21 @@
       "entry_date": "2026-12-15",
       "cost": 903.45
     },
-    "BB": {
-      "shares": 102.5095,
-      "entry_price": 11.16,
-      "exit_target": 14.24,
-      "stop_loss": 10.044,
-      "entry_date": "2026-12-16",
-      "cost": 1144.01
-    },
-    "XENE": {
-      "shares": 22.2498,
-      "entry_price": 52.86,
-      "exit_target": 62.12,
-      "stop_loss": 52.23,
+    "WDC": {
+      "shares": 3.527,
+      "entry_price": 347.8,
+      "exit_target": 446.1,
+      "stop_loss": 328.0,
       "entry_date": "2026-12-17",
-      "cost": 1176.13
+      "cost": 1226.69
+    },
+    "ENTG": {
+      "shares": 8.145,
+      "entry_price": 151.25,
+      "exit_target": 165.6,
+      "stop_loss": 154.39,
+      "entry_date": "2026-12-17",
+      "cost": 1231.93
     }
   },
   "start_date": "2026-06-02",
