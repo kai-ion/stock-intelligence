@@ -1,12 +1,11 @@
 {
   "date": "2026-12-21",
-  "total_value": 6335.26,
-  "cash": 1236.49,
-  "positions_count": 4,
+  "total_value": 6306.17,
+  "cash": 2481.45,
+  "positions_count": 3,
   "positions": {
-    "VRDN": 1276.1,
-    "FRVO": 1232.17,
-    "WDC": 1287.71,
-    "ENTG": 1302.79
+    "VRDN": 1268.58,
+    "FRVO": 1268.27,
+    "WDC": 1287.87
   }
 }

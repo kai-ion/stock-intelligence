@@ -1,5 +1,5 @@
 {
-  "cash": 1236.489930280914,
+  "cash": 2481.453229994049,
   "positions": {
     "VRDN": {
       "shares": 31.9986,
@@ -24,14 +24,6 @@
       "stop_loss": 328.0,
       "entry_date": "2026-12-17",
       "cost": 1226.69
-    },
-    "ENTG": {
-      "shares": 8.145,
-      "entry_price": 151.25,
-      "exit_target": 165.6,
-      "stop_loss": 154.39,
-      "entry_date": "2026-12-17",
-      "cost": 1231.93
     }
   },
   "start_date": "2026-06-02",
